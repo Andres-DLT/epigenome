@@ -1,0 +1,12 @@
+# Contraste documental · 20 dic 2026
+Se cotejaron estadísticas agregadas. No se accedió a registros individuales.
+- [Stupp, ensayo original](https://www.nejm.org/doi/abs/10.1056/NEJMoa043330) confirma 573 aleatorizados. [Hegi](https://www.nejm.org/doi/10.1056/NEJMoa043331) describe 206 evaluables. Conservar p = 0,007 en el grupo metilado según el original, aunque el resumen secundario de NIHR usa <0,007.
+- [Ashkan, tablas A1 y A2](https://pmc.ncbi.nlm.nih.gov/articles/PMC10302387/#jpm-13-00999-t0A1) concuerda en los brazos de 54 y 60 sin metilación y 46 y 46 con metilación. A2 consigna 307 en la columna donde A1 registra 573. Se mantiene el total del ensayo primario.
+- [NIHR, tabla de supervivencia](https://njl-admin.nihr.ac.uk/document/download/2001499#page=62) coincide en las cuatro medianas, los ocho límites de IC y p = 0,06 para el grupo sin metilación. Se usó como contraste adicional porque no se pudo leer de forma fiable el contenido de Yu y Pham en esta sesión.
+- [Horvath, figura 2](https://pmc.ncbi.nlm.nih.gov/articles/PMC4015143/#F2) coincide en los nueve pares de correlación y error. El panel P dice músculo. La aplicación lo especifica como esquelético. Confirmar esa precisión con la tabla de origen antes de ampliar. [Corrección](https://pmc.ncbi.nlm.nih.gov/articles/PMC4427927/) preserva los resultados de tejidos no tumorales.
+Las diferencias de medianas de 6,4 y 0,9 meses son descriptivas. No demuestran interacción ni predicen supervivencia individual. La estimación de edad cronológica no mide rejuvenecimiento.
+Ejecutar python EpiGenome/test_datos.py desde la raíz. Son controles de regresión sobre los valores cotejados. Falta extracción ciega por otra persona y evaluar un ensayo independiente según el plan.
+
+## Segunda revisión · 20 de diciembre de 2026
+El texto de resultados de [Horvath, figura 2](https://pmc.ncbi.nlm.nih.gov/articles/PMC4015143/#F2) especifica que el panel P corresponde a músculo esquelético en la discusión de los tejidos con peor calibración. Se mantiene la etiqueta local, con error absoluto mediano de 18 años y correlación 0,70. Este cotejo resuelve la etiqueta. No sustituye la extracción independiente.
+Se incorporó [Perry et al. 2017](https://pubmed.ncbi.nlm.nih.gov/28296618/) únicamente al análisis local exploratorio. Ver Informes/EpiGenome-MGMT-2026-12-20.md y EpiGenome/datos/perry_2017.json. Repetir los cinco controles con python -m unittest discover -s EpiGenome -p 'test*.py'.

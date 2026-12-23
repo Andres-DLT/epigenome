@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+<title>EpiGenome | Revisión local</title><link rel="icon" href="data:,">
+<style>*{box-sizing:border-box}
+:root{--ink:#113936;--muted:#476460;--teal:#006d60;--line:#d7e3db;--mint:#dcf4e9;--bg:#f4f7f3}
+body{margin:0;color:var(--ink);background:var(--bg);font:16px/1.58 "Segoe UI",system-ui,sans-serif}
+.wrap{width:min(1120px,92%);margin:auto}
+header{background:white;border-bottom:1px solid var(--line);padding:15px 0}
+.row{display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap}
+.brand{font-size:24px;letter-spacing:-1px;color:var(--teal)}
+small,footer,.hint{color:var(--muted);font-size:14px}
+footer.wrap{padding:26px 0 48px}
+h1,h2,h3{line-height:1.16;margin:0 0 14px;letter-spacing:-.03em}
+h1{font:normal clamp(34px,4vw,51px)/1.08 Georgia,serif;letter-spacing:-.04em}
+h2{font-size:23px}h3{font-size:18px}
+p{margin:9px 0}
+a,summary{color:var(--teal);font-weight:650;text-underline-offset:3px}
+button,label.pick,select,input{border-radius:9px;padding:10px 14px;border:1px solid #afc8bf;line-height:1.45;font-family:inherit;font-size:15px;color:var(--ink);background:white;max-width:100%;min-height:43px}
+button,label.pick,summary,select{cursor:pointer}
+button,.pick{font-weight:650}
+button:hover:not(:disabled),label.pick:hover{filter:brightness(.93)}
+input:focus-visible,button:focus-visible,select:focus-visible,a:focus-visible,summary:focus-visible,label.pick:focus-within{outline:3px solid #d7833d;outline-offset:3px}
+button:disabled{opacity:.5}
+button.primary{background:var(--teal);color:white;border-color:var(--teal)}
+label.pick{position:relative;display:inline-flex;align-items:center;gap:10px}
+.pick input{position:absolute;opacity:0;width:1px;height:1px;padding:0;min-height:0}
+section,details.panel,article{background:white;border:1px solid var(--line);border-radius:16px;padding:clamp(16px,2.5vw,28px);margin:16px 0;min-width:0}
+.hero{color:#fff;background:#103f3d;padding:clamp(21px,3vw,36px);margin:26px 0 18px}
+.hero p{max-width:77ch;color:#deeee9}
+.hero .tag{color:#bbefbb}
+.tag{color:var(--teal);letter-spacing:.09em;font-size:12px;font-weight:700;text-transform:uppercase;margin:0 0 12px}
+.actions{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.sides{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
+.sides section{margin:0}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+td,th{text-align:right;padding:10px 8px;border-bottom:1px solid var(--line)}
+td:first-child,th:first-child{text-align:left}
+th{color:var(--muted);font-size:14px}
+tr:last-child td{font-weight:700}
+.highlight,.status:not(:empty){background:var(--mint);padding:12px 16px;border-radius:9px;margin:12px 0}
+.status.error{background:#ffeadf;color:#853516}
+.filter{display:flex;gap:9px;align-items:center;flex-wrap:wrap}
+.filter input{width:200px;min-width:125px;flex:1}
+#list{max-height:665px;overflow:auto;margin-top:12px}
+#list article{margin:0 0 14px;border:1px solid var(--line);border-radius:10px;padding:17px;overflow-wrap:anywhere}
+#list h3{margin:10px 0;font-size:18px}
+.badge{font-size:13px;font-weight:650;background:#e7f2ee;color:#116053;padding:3px 9px;border-radius:6px}
+.flag{background:#fff2d5;color:#765016}
+#list p{font-size:15px}
+progress{width:100%;accent-color:var(--teal);height:14px}
+#title{max-width:62ch;overflow-wrap:anywhere}
+#abstract{max-height:340px;overflow:auto;font-family:Georgia,serif;line-height:1.65;font-size:17px}
+[hidden]{display:none!important}
+@media(max-width:740px){.sides{display:block}.sides section{margin:14px 0}td,th{font-size:12px;padding:7px 3px;overflow-wrap:anywhere}table{table-layout:fixed}td:first-child,th:first-child{width:15%}.brand{font-size:20px}header small{font-size:12px}#list{max-height:600px}.actions>*{flex-grow:1}button,select,input,label.pick{font-size:14px;padding:9px}.filter select{flex:1;min-width:150px}}
+@media print{header,.actions,button,.filter,label.pick,input,select{display:none!important}body,.hero,.hero p,.hero .tag{background:white;color:#123836}#list,#abstract{max-height:none;overflow:visible}#list article,tr{break-inside:avoid}.wrap{width:100%}h2,h3{break-after:avoid}body{font-size:11pt}}
+
+</style></head>
+<body><header><div class="wrap row"><strong class="brand">EpiGenome</strong><small>Investigación &nbsp; / &nbsp; X1 &nbsp; / &nbsp; 21 dic 2026</small></div></header>
+<main class="wrap"><noscript>Abre este archivo en Edge con JavaScript habilitado para revisar las referencias.</noscript>
+<script>
+'use strict';
+const {rows,version,fp}={"fp": "e2291242979261659423d7c2c6cc30152e6963f6695cf03a3a52d0327b296d5f", "version": "EPI-REV-01", "rows": [{"id": "41213084", "title": "Epigenetic Regulation of Regulated Cell Death in Aging-Related Diseases: Clinical Perspectives."}, {"id": "42307031", "title": "The Landscape of Prostate Tumor Methylation."}, {"id": "42391445", "title": "Accelerated Biological Aging Increases the Risk of Head and Neck Cancer: Insights From Genetic Instruments of Epigenetic Clocks."}, {"id": "42442510", "title": "Molecular Subtypes of Cholangiocarcinoma and Their Translational Implications."}, {"id": "42494923", "title": "Distinct DNA hydroxymethylation landscape and mitochondrial DNA rearrangement signatures induced by single- and multi-fraction alpha particle radiation in lung fibroblasts."}, {"id": "42544784", "title": "Epigenetic aging during adjuvant chemotherapy for colon cancer and modification by a resistance training intervention."}, {"id": "42549039", "title": "A Vegan Diet Epigenetically Modulates Inflammatory Pathways and Biological Aging: Genome-Wide DNA Methylation Analysis of a One-Month Isocaloric Vegan Versus Meat-Rich Dietary Intervention."}, {"id": "42558471", "title": "Towards a personalized perspective on gliomas: an epigenetic-immuno-inflammatory aging framework."}, {"id": "42649186", "title": "The OmniAge compendium of aging omic biomarkers links mitotic clocks to clonal hematopoiesis and causality."}, {"id": "42694151", "title": "EWAS in a polyphenol dense, DNA methylation-targeted, controlled diet and lifestyle study."}, {"id": "42708620", "title": "Intake of ultra-processed foods and accelerated epigenetic aging of colorectal tissues."}, {"id": "42720847", "title": "p16INK4a and DNA methylation clocks in women treated with chemotherapy for early breast cancer."}, {"id": "42722133", "title": "Fasting and aging: Mechanistic insights into epigenomic and transcriptional regulation of healthspan."}, {"id": "42723438", "title": "A breast tissue-specific epigenetic clock provides accurate chronological age predictions and reveals de-correlation of age and DNA methylation in tumor-adjacent and tumor samples."}, {"id": "42755069", "title": "DNA methylation variability provides a complementary epigenetic signature of aging heterogeneity: findings from the Canadian Longitudinal Study on Aging and the Baltimore Longitudinal Study of Aging."}, {"id": "42759768", "title": "Repair-associated epigenetic memory: A conceptual framework for persistent chromatin signatures following DNA double-Strand break repair."}, {"id": "42792976", "title": "Two Separable Aging Domains in Blood DNA Methylation Scores Developed for Cancer Research: Mitotic Replication and Early-Life Systemic Dysregulation."}, {"id": "42793024", "title": "The Epigenetic Aging-Cancer Continuum: Biomarkers, Metabolism, and Therapy."}, {"id": "42810733", "title": "Exercise slows biological aging in breast cancer survivors: secondary analysis of a randomized trial."}, {"id": "42843261", "title": "DNA methylation maintenance at heterochromatin."}, {"id": "42855963", "title": "Associations of Serum Per- and Polyfluoroalkyl Substances (PFAS) With Epigenetic Age and DNA Methylation in US Airport Firefighters."}, {"id": "42862527", "title": "The Bidirectional Relationship Between Diabetes and Cancer: Mechanistic Insights, Epigenetic Intermediaries, and Therapeutic Approaches."}, {"id": "42920909", "title": "Epigenetic age acceleration enhances prediction of overall survival in early-stage non-small cell lung cancer."}, {"id": "42924727", "title": "Markers of Biological Aging and Survival in Recurrent and Metastatic Head and Neck Cancer Patients Receiving Immunotherapy."}, {"id": "42928289", "title": "Multimodal analysis reveals asynchronous aging dynamics between endometriosis-associated ovarian cancer and endometriosis patients."}, {"id": "42947581", "title": "Multisystem assessment of the association between physical activity and biological aging: Evidence from a national cross-sectional survey."}, {"id": "42950576", "title": "Systematic Review of the Literature on Associations Between Symptoms, Stress, Resilience, and Epigenetic Aging in Patients With Cancer."}, {"id": "42951388", "title": "DNA Methylation Profiling: Current and Emerging Uses in Gynecologic Pathology."}, {"id": "42976972", "title": "A systematic overview of the current strategies for managing cancer-related cognitive impairment in children and adolescent cancer survivors."}, {"id": "43011039", "title": "Epigenetic aging in the tumor microenvironment: mechanisms and implications for immunotherapy."}, {"id": "43025417", "title": "Distinct extraembryonic transcription factors converge on a shared DNA methylation-Polycomb state."}, {"id": "43046053", "title": "DNA methylation age deceleration is correlated with a poor survival in triple-negative breast cancer."}, {"id": "43077791", "title": "Bridging biology and function in aging: Biomarkers and intrinsic capacity, a narrative review."}, {"id": "43099727", "title": "Breast cancer risk, epigenetic aging and DNA methylation clocks."}, {"id": "43163432", "title": "The role of DNA methylation-based biological aging, inflammation and immunity in post-stroke cognition: A unified causal framework."}, {"id": "43184757", "title": "From transcription to transposition: heterochromatin breakdown, small-RNA checkpoints and the evolutionary consequences of stress-induced transposon release across eukaryotes."}, {"id": "43188853", "title": "Epigenetic age and clinical efficacy of atezolizumab checkpoint inhibitor treatment in metastatic non-small cell lung cancer and urothelial bladder cancer."}, {"id": "43193526", "title": "Intra-tumoral epigenetic heterogeneity and aberrant molecular clocks in hepatocellular carcinoma."}, {"id": "43210074", "title": "Epigenetic Age Acceleration in Breast Tumors: Concordance Across DNA Methylation Clocks and Associations with Tumor, Lifestyle, and Adiposity Factors."}, {"id": "43210976", "title": "From DNA Methylation to Immune and Inflammatory Phenotypes: Predictive Models and Biological Associations."}]}, $=k=>document.getElementById(k);
+const el=(tag,s,cls='')=>{const n=document.createElement(tag);n.textContent=s;n.className=cls;return n};
+const link=id=>{let a=el('a','PMID '+id+' ↗');a.target='_blank';a.rel='noreferrer';a.href='https://pubmed.ncbi.nlm.nih.gov/'+id+'/';return a};
+const choices=['incluir','excluir','incierto'];
+const codes={incluir:['Evaluación directa','Revisión centrada en el vínculo'],excluir:['Solo mención incidental','Solo edad cronológica','Sin evaluación oncológica','Vínculo especulativo'],incierto:['Falta el texto completo','Población o desenlace ambiguos']};
+const valid=(d)=>d&&choices.includes(d.decision)&&codes[d.decision].includes(d.motivo);
+const fileOut=(name,s,type)=>{let a=el('a','');a.download=name;a.href=URL.createObjectURL(new Blob([s],{type}));document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),30000)};
+async function readSession(file,who,complete=false){
+ if(!file||file.size>64000)throw Error('Elige una sesión JSON del lector.');
+ const d=JSON.parse(await file.text());
+ if(d.version!==version||d.fp!==fp||d.reader!==who||!d.answers||typeof d.answers!=='object'||Array.isArray(d.answers))throw Error('Sesión incompatible. Comprueba el corte y el código de lector.');
+ const records=Object.entries(d.answers);
+ if(records.some(([id,a])=>!rows.some(x=>x.id===id)||!valid(a)))throw Error('La sesión contiene un PMID, motivo o decisión no válidos.');
+ if(complete&&records.length!==rows.length)throw Error('La lectura '+who+' tiene decisiones pendientes.');
+ return Object.fromEntries(records.map(([id,a])=>[id,{decision:a.decision,motivo:a.motivo}]));
+}
+</script>
+<section class="hero"><div class="tag">Lectura humana · Sin etiquetas previas</div><h1>¿Qué artículos merecen una lectura completa?</h1><p>Incluye trabajos que estudian la relación entre cáncer y envejecimiento biológico, epigenético o celular asociado a la edad. Considera también el riesgo, la supervivencia y el tratamiento oncológico.</p></section>
+<section><h2>Prepara tu lectura</h2><p>Usa un código distinto al de la otra persona. Puedes abrir cada resumen en PubMed o cargar el archivo local <b>Edicion/epi-ia/qa/records.json</b> de la X1.</p>
+<div class="actions"><select id="who" aria-label="Código de lector"><option value="A">Lector A</option><option value="B">Lector B</option></select><label class="pick">Cargar resúmenes<input id="raw" type="file" accept=".json"></label><label class="pick">Retomar lectura<input id="restore" type="file" accept=".json"></label><button id="save" class="primary">Guardar lectura</button></div>
+<p class="hint">La lectura queda en memoria. Guarda el JSON antes de salir. Para cambiar de lector abre otra copia en blanco.</p><div role="status" id="status" class="status"></div></section>
+<section><div class="row"><b id="progress"></b><a id="pmid" target="_blank" rel="noreferrer"></a></div><progress max="40" value="0" id="bar" aria-label="Artículos evaluados"></progress>
+<p id="position" class="tag"></p><h2 id="title" lang="en"></h2>
+<p id="abstract" tabindex="0" lang="en"></p>
+<p class="highlight">Excluye menciones de contexto, solo edad cronológica o riesgo especulativo sin evaluación. Incluye revisiones centradas en el vínculo. Si no basta el resumen, marca «Incierto».</p>
+<div class="actions"><select aria-label="Decisión" id="vote"><option value="">Decisión pendiente</option><option value="incluir">Incluir</option><option value="excluir">Excluir</option><option value="incierto">Incierto</option></select><select aria-label="Motivo" id="reason"></select></div>
+<p class="hint" id="line" role="status"></p>
+<div class="row"><button id="prev">← Anterior</button><button id="pending">Ir a pendiente</button><button class="primary" id="next">Siguiente →</button></div>
+</section>
+<script>
+let pos=0,src=null,answers={},dirty=false,draft=false;
+function msg(m,e=false){$('status').textContent=m;$('status').classList.toggle('error',e)}
+function arr(){return $('who').value==='A'?rows:rows.slice().reverse()}
+function item(){return arr()[pos]}
+function progress(){
+ const n=Object.keys(answers).length;
+ $('bar').value=n;$('progress').textContent=n+' de 40 evaluados';
+ $('pending').disabled=n===40;
+ $('who').disabled=!!n||draft;
+ $('save').disabled=!n||draft;
+ $('restore').disabled=!!n||draft;
+ $('line').textContent=draft?'Elige un motivo para registrar tu decisión.':n===40?'Lectura completa. Guarda el archivo para la comparación.':answers[item().id]?'Decisión registrada en memoria.':'Pendiente de evaluación.';
+}
+function reasons(){
+ const v=$('vote').value;
+ $('reason').replaceChildren(new Option('Elige el motivo',''));
+ for(const c of codes[v]||[])$('reason').add(new Option(c,c));
+ $('reason').disabled=!v;
+}
+function show(){
+ const r=item(),a=answers[r.id];
+ $('pmid').href=link(r.id).href;$('pmid').textContent='PMID '+r.id+' ↗';
+ $('position').textContent='Artículo '+(pos+1)+' de 40';
+ $('title').textContent=r.title;
+ $('abstract').textContent=src?src[r.id].abstract:'Consulta el resumen antes de decidir.';$('abstract').scrollTop=0;
+ $('prev').disabled=pos===0;$('next').disabled=pos===39;
+ $('vote').value=a?.decision||'';reasons();$('reason').value=a?.motivo||'';
+ progress();
+}
+function update(){
+ const id=item().id, entry={decision:$('vote').value,motivo:$('reason').value};
+ delete answers[id];draft=!!entry.decision&&!valid(entry);
+ if(valid(entry))answers[id]=entry;
+ dirty=true;progress();msg('');
+}
+function go(n){if(draft){$('reason').focus();return}pos=n;show();$('progress').scrollIntoView({block:'start'})}
+$('prev').onclick=()=>go(pos-1);$('next').onclick=()=>go(pos+1);
+$('pending').onclick=()=>go(arr().findIndex(r=>!answers[r.id]));
+$('who').onchange=()=>{pos=0;show()};
+$('vote').onchange=()=>{reasons();update()};$('reason').onchange=update;
+$('save').onclick=()=>{
+ const reader=$('who').value;
+ fileOut('EpiGenome-Lector-'+reader+'.json',JSON.stringify({version,fp,reader,answers},null,2),'application/json');
+ dirty=false;msg('Descarga solicitada. Comprueba el archivo antes de cerrar.');
+};
+$('raw').onchange=async e=>{
+ try{
+  const f=e.target.files[0];if(!f||f.size>1000000)throw Error();
+  const bytes=await f.arrayBuffer();
+  const hash=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',bytes)),x=>x.toString(16).padStart(2,'0')).join('');
+  if(hash!==fp)throw Error();
+  src=JSON.parse(new TextDecoder().decode(bytes));
+  $('abstract').textContent=src[item().id].abstract;msg('40 resúmenes cargados. Huella del lote verificada.');
+ }catch{msg('Este archivo no coincide con el lote o el navegador no permite verificar la huella. Puedes consultar PubMed.',true)}
+ finally{e.target.value=''}
+};
+$('restore').onchange=async e=>{
+ try{
+  const who=$('who').value,a=await readSession(e.target.files[0],who);
+  if($('who').value!==who||draft||Object.keys(answers).length)throw Error('Abre una copia en blanco para continuar.');
+  answers=a;pos=Math.max(0,arr().findIndex(r=>!answers[r.id]));dirty=false;show();msg('Sesión restaurada para el lector '+who+'.');
+ }catch(err){msg(err instanceof SyntaxError?'JSON no válido.':err.message,true)}
+ finally{e.target.value=''}
+};
+window.addEventListener('beforeunload',e=>{if(dirty){e.preventDefault();e.returnValue=''}});
+show();
+</script>
+
+</main><footer class="wrap">Corte de 40 referencias · Solo para investigación. No incluye información de pacientes. Los enlaces abren PubMed. Los archivos se procesan en este navegador.</footer></body></html>

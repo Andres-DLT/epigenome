@@ -1,0 +1,149 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>EpiGenome · Descubrimiento</title><link rel="icon" href="data:,"><style>
+:root{font-family:system-ui,Segoe UI,sans-serif;color:#14363a;background:#f4f6f2;font-size:15px;line-height:1.48;--teal:#00695c;--ink:#102f34;--muted:#52696b;--line:#dce5df;--mint:#dbf1e5}
+*{box-sizing:border-box}body,h1,h2,h3,p{margin:0}header{background:var(--ink);color:white}main,.nav{width:min(1210px,94%);margin:auto}.nav,.bar,.row,.actions,.tags{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.nav,.bar{justify-content:space-between}.nav{min-height:70px;padding:12px 0}.brand{display:flex;align-items:center;font-size:21px;font-weight:660;letter-spacing:-.6px;gap:10px}.brand svg{color:#8be7bd}header a{color:#d4efea;text-decoration:none;font-size:14px;padding:6px}.nav a:hover{text-decoration:underline}
+main{margin:32px auto 56px}.k{font-weight:700;font-size:11px;letter-spacing:.15em;text-transform:uppercase;color:var(--teal)}h1{font-size:clamp(28px,3.5vw,43px);line-height:1.2;font-weight:650;letter-spacing:-.04em;margin:6px 0 8px}h2{font-size:20px;letter-spacing:-.5px}h3{font-size:16px}a{color:var(--teal)}small,.muted{color:var(--muted);font-size:13px}button,input,select,.btn{font:inherit;color:inherit;max-width:100%;border:1px solid #cbdad1;background:white;border-radius:9px;min-height:40px;padding:9px 13px}button,.btn,summary{cursor:pointer;font-weight:600;font-size:14px;text-decoration:none}button:hover,.btn:hover{border-color:var(--teal);color:var(--teal)}button:disabled{cursor:default;opacity:.5}.primary,.primary:hover{background:var(--teal);color:white;border-color:var(--teal)}:focus-visible{outline:3px solid #dc843f;outline-offset:3px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:24px 0 18px}.stats button{text-align:left;display:grid;gap:2px;font-weight:500;padding:17px 20px;min-width:0;border-radius:15px;border-color:var(--line)}.stats strong{font-size:34px;line-height:1.17;letter-spacing:-1.4px;font-weight:620}.stats button:nth-child(2){background:var(--ink);color:white}.stats button:nth-child(2) small{color:#b5dfd0}.stats button:hover{box-shadow:0 0 0 2px #35af8b}
+.tabs{display:flex;gap:16px;flex-wrap:wrap;border-bottom:1px solid #c4d4cf;margin-bottom:18px}.tabs button{padding:10px 3px;background:transparent;border:none;border-radius:0;color:var(--muted);border-bottom:3px solid transparent}.tabs [aria-pressed=true]{color:var(--teal);border-color:var(--teal)}.layout{display:grid;grid-template-columns:265px minmax(0,1fr);gap:17px;align-items:start}
+.box,dialog{background:#fff;border:1px solid var(--line);padding:20px;border-radius:16px;min-width:0}label{display:block;color:#365257;font-size:13px;font-weight:650}select{font-size:14px;font-weight:450;display:block;width:100%;margin-top:5px}aside label{margin:13px 0}form{display:flex;gap:7px;margin-bottom:12px}input[type=search]{flex:1;min-width:0}.note{border-left:3px solid #42aa85;padding:10px 13px;background:#edf8f2;margin:12px 0;font-size:14px}.note p{margin-top:4px}
+#cards article{padding:18px 0;border-top:1px solid var(--line);overflow-wrap:anywhere}#cards{margin-top:12px}.meta{font-size:12px;color:#51666c;letter-spacing:.02em}.ttl{display:block;font-size:17px;color:var(--ink);font-weight:640;text-decoration:none;margin:7px 0 10px;line-height:1.38;letter-spacing:-.2px}.ttl:hover{text-decoration:underline}.tags{gap:6px}.tags span{padding:4px 8px;background:#eff2f2;color:#395861;font-size:12px;border-radius:6px}.tags .area{color:#065848;background:var(--mint)}.tags .gen{color:#593987;background:#eee9f9}.actions{margin-top:12px;gap:8px}.actions button{min-height:34px;font-size:13px;padding:6px 10px}
+#filters summary{font-size:16px}summary{color:#134948}.tabs button,.nav a{white-space:nowrap}details p{margin:10px 0}#matrix{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin:16px 0}#matrix button{font-weight:500;display:grid;text-align:left;gap:12px;padding:14px}#matrix b{font-size:28px}#matrix span{font-size:13px}#matrix i{display:block;height:5px;background:var(--teal);border-radius:4px}.box p{max-width:85ch;margin:8px 0}.breathe{margin-top:14px}dialog{width:min(750px,96vw);max-height:90vh;overflow:auto;color:var(--ink);padding:24px;overscroll-behavior:contain}dialog::backdrop{background:#082c34a6}dialog h2{font-size:19px;margin:15px 0}dialog label{margin:10px 0}dialog .row label{flex:1 1 230px;min-width:0}#answer article{border:1px solid var(--line);padding:16px;margin:10px 0;border-radius:12px}blockquote{margin:8px 0;overflow-wrap:anywhere;font-size:16px}#consent{display:flex;align-items:center;gap:6px}.right{margin-left:auto}footer{margin:18px 0;font-size:13px;color:var(--muted)}[hidden]{display:none!important}#err:not(:empty){color:#8c3218;padding:12px;background:#ffefe4;border-radius:10px;margin:12px 0}
+@media(max-width:900px){.layout{grid-template-columns:1fr}#fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}aside label{margin:3px 0}#matrix{grid-template-columns:repeat(3,1fr)}.stats{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){main{margin-top:20px}.nav{gap:3px}.nav .row{gap:4px}.nav a{font-size:12px;padding:4px}.brand{width:100%}.box,dialog{padding:14px}.stats{gap:8px;margin:18px 0 12px}.stats button{padding:12px;font-size:13px}.stats strong{font-size:28px}.stats small{font-size:11px}#matrix{grid-template-columns:repeat(2,minmax(0,1fr))}.tabs{gap:11px}.tabs button{font-size:13px}.ttl{font-size:16px}input[type=search],select{font-size:16px}#fields{grid-template-columns:1fr}button{padding:8px 10px}.meta{overflow-wrap:anywhere}}
+</style></head><body>
+<header><div class="nav"><div class="brand"><svg width="32" height="32" viewBox="0 0 32 32" stroke="currentColor" fill="none" stroke-width="2.1" aria-hidden="true"><path d="M5 3C4 21 28 11 27 29M27 3C28 21 4 11 5 29M6 7h20M10 12h12M6 25h20M10 20h12"/></svg>EpiGenome</div><div class="row"><a href="/">Centro de control</a><a href="/apps/EpiGenome.html">Biblioteca anterior</a><a href="/apps/Retorno.html">Retorno M1 ↗</a></div></div></header>
+<main><div class="bar"><div><div class="k">Investigación · Corte del 21 dic 2026</div><h1>Motor de descubrimiento</h1><p class="muted">Cruza temas, examina los resúmenes y contrasta las fuentes originales.</p></div><a class="btn" href="/r/EpiGenome-Catalogo10.md">Método ↓</a></div>
+<div id="err" role="alert"></div><div id="load">Cargando el índice privado…</div><div id="app" hidden>
+<div class="stats" id="stats"></div>
+<div class="tabs" id="tabs"><button data-tab="explore" aria-pressed="true">Biblioteca</button><button data-tab="map">Cruces</button><button data-tab="review">Mi selección · 0</button><button data-tab="models">Modelos</button></div>
+<section id="map" class="box" hidden><h2>Áreas que aparecen juntas</h2><p>Elige una pareja para ver sus fuentes. Un mismo PMID puede figurar en varios cruces. El tamaño de la colección por tema depende del muestreo.</p>
+<label>Contar menciones en<select id="mapSrc"><option value="a">Título</option><option value="b">Título o resumen</option></select></label><div id="matrix"></div>
+<h3>Preguntas de investigación</h3>
+<div class="note"><b>¿Qué relación tiene SFRP1 con la edad en el cáncer?</b><p>Los dos candidatos de este corte incluyen una revisión colorrectal y un estudio de leucemia sobre señalización. Distingue expresión, metilación y edad. La coincidencia no valida cg10406295 ni cg17816908.</p><button id="hyp">Revisar los dos artículos</button></div>
+<div class="note"><b>¿Cambian las conclusiones según el tejido estudiado?</b><p>Compara los estudios de mama y edad. Separa el tejido sano, el adyacente y el tumoral antes de comparar relojes epigenéticos.</p><button id="mama">Examinar literatura de mama</button></div>
+</section>
+<section id="models" class="box" hidden><h2>Modelos de lectura</h2><p>Cambia el motor por artículo sin reindexar la biblioteca. Abre «Leer y comparar» para contrastar dos selecciones del mismo resumen.</p><div id="profiles"></div><div class="actions"><button id="reload">Actualizar modelos</button><a href="/r/EpiGenome-Modelos10.md">Guía de conexión ↓</a></div>
+<p class="note">Los modelos eligen un fragmento existente. Solo se muestran pasajes del índice. Una abstención o un error se conservan como tales. Los servicios externos requieren configuración explícita en la X1 y confirmación al consultar.</p><h3 class="breathe">Añadir otro modelo</h3><p>Los modelos locales de Ollama se detectan automáticamente. Para otros servidores, agrega un perfil en <code style="overflow-wrap:anywhere">EpiGenome/motor10/perfiles.json</code> en la X1 y actualiza la lista. Se admiten chat compatible, Responses, Messages y plantillas HTTP JSON. No escribas claves en el panel.</p></section>
+<div id="layout" class="layout"><aside class="box"><details open id="filters"><summary>Filtros de lectura</summary><div id="fields">
+<label>Buscar temas en<select id="scope"><option value="a">Título</option><option value="b">Título o resumen</option></select></label>
+<label>Área principal<select id="first"></select></label><label>En cruce con<select id="second"></select></label>
+<label>Gen mencionado<select id="gene"></select></label><label>Tejido o contexto<select id="site"></select></label>
+<label>Indicio de diseño o resultado<select id="kind"></select></label><label>Año de publicación<select id="year"></select></label></div>
+<p class="muted">Genes, tejidos y diseños se detectan en título y resumen. Los indicios también incluyen el tipo bibliográfico. Revisa los posibles usos ambiguos.</p></details>
+<div class="actions"><button id="clear">Quitar filtros</button></div></aside>
+<section class="box"><form id="search"><input id="q" maxlength="86" type="search" placeholder="Buscar en resúmenes, títulos o PMID" aria-label="Consulta bibliográfica" autocomplete="off"><button class="primary">Buscar</button></form>
+<div class="bar"><strong id="count" aria-live="polite"></strong><button id="export">Exportar CSV</button></div><div id="context" class="muted"></div><div id="cards"></div><div class="bar"><button id="prev">← Anterior</button><small id="page"></small><button id="next">Siguiente →</button></div>
+</section></div>
+<footer>Las áreas se superponen. Los cruces son menciones bibliográficas, no estimaciones de riesgo. Los títulos pueden corresponder a estudios en animales o células. La selección se conserva solo en esta pestaña hasta recargar. <span id="pending"></span></footer>
+</div></main>
+<dialog id="reader"><div class="bar"><span class="k" id="ref"></span><button id="close">Cerrar ×</button></div><h2 id="rt"></h2>
+<a target="_blank" rel="noopener noreferrer" id="pub">Consultar en PubMed ↗</a>
+<label>¿Qué quieres examinar?<select id="goal"><option value="metodo">Población y método</option><option value="edad">Edad y metilación</option><option value="resultado">Resultados y asociaciones</option><option value="genes">SFRP1, TMEFF2 o sondas CpG</option><option value="limite">Límites y resultados negativos</option></select></label>
+<div class="row"><label>Motor principal<select id="modelA"></select></label><label>Comparar con<select id="modelB"></select></label></div>
+<label id="consent" hidden><input id="confirm" type="checkbox">Autorizo esta consulta externa y su posible coste. Se enviarán hasta seis pasajes del resumen público y el objetivo de lectura.</label>
+<button id="ask" class="primary">Consultar resumen</button><div id="answer" aria-live="polite"></div>
+<p class="muted">Selección automática entre pasajes coincidentes, en el idioma de la fuente. La similitud de términos no confirma una hipótesis ni sustituye la lectura completa.</p></dialog>
+<script>
+'use strict';
+const $=id=>document.getElementById(id),node=(p,tag,v='',cl='')=>{const e=document.createElement(tag);e.textContent=v;e.className=cl;p.append(e);return e};
+const btn=(p,v,fn,cl='')=>{const b=node(p,'button',v,cl);b.onclick=fn;return b};
+let rows=[],names={},table={},profiles=[],tok='',tab='explore',page=0,results=[],subset=null,near=null,active='',serial=0,querySeq=0,phrase='';
+const chosen=new Set(),filters=['scope','first','second','gene','site','kind','year'];
+async function api(path,body){
+ const r=await fetch(path,body?{method:'POST',headers:{'X-Laboratorio':tok,'Content-Type':'application/json'},body:JSON.stringify(body)}:{});
+ if(r.status===401)throw Error('La sesión ha caducado. Vuelve al centro de control.');
+ if(!r.ok)throw Error('No se completó la solicitud. Revisa la sesión y el servicio.');
+ const j=await r.json();if(j.error)throw Error(j.error);return j;
+}
+const areas=(r,k)=>r[k].map(a=>names[a]);
+function opt(id,vals,first='Todas'){const el=$(id);el.replaceChildren(new Option(first,''));for(const [k,v] of vals)el.add(new Option(v,k))}
+function reset(){for(const id of filters)$(id).selectedIndex=0;$('q').value='';subset=near=null;querySeq++;phrase='';$('err').textContent=''}
+function change(name){
+ tab=name;for(const b of $('tabs').children)b.setAttribute('aria-pressed',String(b.dataset.tab===tab));
+ $('layout').hidden=tab==='map'||tab==='models';$('map').hidden=tab!=='map';$('models').hidden=tab!=='models';
+ reset();draw();if(tab==='map')matrix()
+}
+function setFilter(a='',b='',k='a',g='',s=''){
+ change('explore');$('first').value=a;$('second').value=b;$('scope').value=k;$('gene').value=g;$('site').value=s;draw();
+}
+function matrix(){
+ const el=$('matrix'),k=$('mapSrc').value;el.replaceChildren();
+ const ids=Object.keys(names);for(let i=0;i<ids.length;i++)for(const b of ids.slice(i+1)){
+ const a=ids[i],n=rows.filter(r=>r[k].includes(a)&&r[k].includes(b)).length;
+ const c=btn(el,'',()=>setFilter(a,b,k));node(c,'span',names[a]+' × '+names[b]);node(c,'b',n);node(c,'i').style.width=(100*n/rows.length)+'%'}
+}
+function renderCard(r){
+ const card=node($('cards'),'article');node(card,'div',[r.y,r.j,'PMID '+r.id].join('  ·  '),'meta');
+ const a=node(card,'a',r.t+' ↗','ttl');a.href='https://pubmed.ncbi.nlm.nih.gov/'+r.id+'/';a.target='_blank';a.rel='noopener noreferrer';
+ const tags=node(card,'div','','tags');
+ for(const k of r[$('scope').value])node(tags,'span',names[k]+(r.a.includes(k)?'':' · resumen'),'area');
+ for(const x of r.g.concat(r.cpg.slice(0,4)))node(tags,'span',x,'gen');
+ for(const x of r.s.concat(r.d))node(tags,'span',x);
+ const acts=node(card,'div','','actions');
+ btn(acts,'Leer y comparar',()=>openStudy(r),'primary');
+ if(r.related.length)btn(acts,'Ver similares',()=>{change('explore');near=r;draw();$('count').scrollIntoView({block:'center'})});
+ const save=btn(acts,chosen.has(r.id)?'✓ En selección':'+ Seleccionar',()=>{if(chosen.has(r.id))chosen.delete(r.id);else chosen.add(r.id);save.textContent=chosen.has(r.id)?'✓ En selección':'+ Seleccionar';$('tabs').querySelector('[data-tab=review]').textContent='Mi selección · '+chosen.size;if(tab==='review')draw()})
+}
+function draw(n=0){
+ const [k,a,b,g,s,d,y]=filters.map(x=>$(x).value);
+ results=(near?near.related.map(([i])=>table[i]):rows).filter(r=>(tab!=='review'||chosen.has(r.id))&&(!subset||subset.has(r.id))&&(!a||r[k].includes(a))&&(!b||r[k].includes(b))&&(!g||r.g.includes(g))&&(!s||r.s.includes(s))&&(!d||r.d.includes(d))&&(!y||r.y===y));
+ const pages=Math.max(1,Math.ceil(results.length/8));page=Math.min(pages-1,Math.max(n,0));
+ $('count').textContent=results.length+' de '+rows.length+' artículos';$('cards').replaceChildren();
+ $('context').textContent=near?'Similitud de vocabulario TF-IDF con PMID '+near.id:phrase?'Consulta literal · '+phrase:'Prioridad para cáncer y edad · Luego publicaciones recientes';
+ if(!results.length)node($('cards'),'p',tab==='review'?'Selecciona artículos desde Biblioteca para compararlos.':'Sin coincidencias. Quita filtros o prueba términos en inglés.');
+ results.slice(page*8,page*8+8).forEach(renderCard);$('prev').disabled=!page;$('next').disabled=page===pages-1;$('page').textContent=(page+1)+' / '+pages;$('export').disabled=!results.length;
+}
+function download(){
+ const data=[['PMID','Título','Revista','Año','Áreas título','Áreas título y resumen','Genes','CpG','Contextos','Indicios','URL'],...results.map(r=>[r.id,r.t,r.j,r.y,areas(r,'a'),areas(r,'b'),r.g,r.cpg,r.s,r.d,'https://pubmed.ncbi.nlm.nih.gov/'+r.id+'/'])];
+ const clean=v=>{v=Array.isArray(v)?v.join(' | '):String(v);return '"'+(/^\s*[+=@-]/.test(v)?"'":'')+v.replaceAll('"','""')+'"'};
+ const a=document.createElement('a');a.download='EpiGenome-500.csv';a.href=URL.createObjectURL(new Blob(['\ufeff'+data.map(row=>row.map(clean).join(';')).join('\r\n')],{type:'text/csv;charset=utf-8'}));a.click();setTimeout(()=>URL.revokeObjectURL(a.href),15000)
+}
+async function models(){
+ try{profiles=await api('/motor10/modelos');$('profiles').replaceChildren();
+ for(const p of profiles)node($('profiles'),'p',p.nombre+' · '+p.tipo+(p.remoto?' · externo':' · local'),'note');
+ const options=profiles.map(p=>[p.id,p.nombre]);opt('modelA',options.slice(1),options[0][1]);$('modelA').options[0].value=options[0][0];opt('modelB',options,'Sin comparación');selection()
+ }catch(e){$('profiles').textContent=e.message}
+}
+function selection(){serial++;$('ask').disabled=false;$('answer').replaceChildren();$('confirm').checked=false;$('consent').hidden=!profiles.some(p=>p.remoto&&[$('modelA').value,$('modelB').value].includes(p.id))}
+function openStudy(r){
+ active=r.id;$('ref').textContent='Lectura · PMID '+r.id;$('rt').textContent=r.t;$('pub').href='https://pubmed.ncbi.nlm.nih.gov/'+r.id+'/';selection();$('reader').showModal();
+}
+async function ask(){
+ const box=$('answer'),job=++serial;box.replaceChildren();
+ if(!$('consent').hidden&&!$('confirm').checked){node(box,'p','Falta confirmar el envío externo.');return}
+ const ids=[...new Set([$('modelA').value,$('modelB').value].filter(Boolean))];
+ if(!ids.length){node(box,'p','Actualiza los modelos disponibles.');return}
+ const consent=$('confirm').checked;$('confirm').checked=false;$('ask').disabled=true;
+ for(const id of ids){
+ if(job!==serial)return;
+ const div=node(box,'article','Buscando fragmento…');
+ try{const r=await api('/motor10/lectura',{pmid:active,tema:$('goal').value,modelo:id,consentir:consent});
+ if(job!==serial)return;div.replaceChildren();node(div,'b',r.modelo);
+ node(div,'blockquote',r.fragmento||(r.total?'El modelo se abstuvo.':'No hay pasaje que coincida con este criterio.'));
+ node(div,'small','PMID '+r.pmid+(r.posicion?' · Segmento '+r.posicion:'')+' · '+r.total+' candidatos'+(r.ms?' · '+r.ms+' ms':''))
+ }catch(e){div.textContent=e.message}
+ }
+ if(job===serial)$('ask').disabled=false
+}
+async function init(){
+ const [d,control]=await Promise.all([api('/motor10/indice'),api('/datos')]);tok=control.token;rows=d.rows;names=d.areas;table=Object.fromEntries(rows.map(r=>[r.id,r]));
+ for(const id of ['first','second'])opt(id,Object.entries(names));
+ for(const [id,key] of [['gene','g'],['site','s'],['kind','d'],['year','y']]){
+ const vals=[...new Set(rows.flatMap(r=>r[key]))].sort((x,y)=>key==='y'?Number(y)-Number(x):x.localeCompare(y,'es'));opt(id,vals.map(s=>[s,s]),'Todos')
+ }
+ function metric(label,n,detail,fn){const b=btn($('stats'),'',fn);node(b,'span',label);node(b,'strong',n);node(b,'small',detail)}
+ metric('Publicaciones',rows.length,'PMID únicos',()=>setFilter());
+ for(const k of ['a','b'])metric(k==='a'?'Cáncer × edad':'Cáncer × edad',rows.filter(r=>r[k].includes('A')&&r[k].includes('C')).length,k==='a'?'En el título':'En título o resumen',()=>setFilter('C','A',k));
+ metric('SFRP1',rows.filter(r=>r.g.includes('SFRP1')).length,'Menciones bibliográficas',()=>setFilter('','','b','SFRP1'));
+ for(const id of filters)$(id).onchange=()=>{draw()};
+ for(const b of $('tabs').children)b.onclick=()=>change(b.dataset.tab);
+ $('clear').onclick=()=>{reset();draw()};$('mapSrc').onchange=matrix;$('hyp').onclick=()=>setFilter('C','A','b','SFRP1');$('mama').onclick=()=>setFilter('C','A','b','','Mama');
+ $('prev').onclick=()=>{draw(page-1);$('count').scrollIntoView({block:'center'})};$('next').onclick=()=>{draw(page+1);$('count').scrollIntoView({block:'center'})};
+ $('export').onclick=download;$('close').onclick=()=>$('reader').close();$('reader').onclose=()=>serial++;$('ask').onclick=ask;$('reload').onclick=models;
+ for(const id of ['modelA','modelB','goal'])$(id).onchange=selection;
+ $('search').onsubmit=async e=>{e.preventDefault();const q=$('q').value.trim(),seq=++querySeq;$('err').textContent='';
+ try{const r=q?await api('/motor10/buscar',{q}):null;if(seq!==querySeq)return;near=null;phrase=q;subset=r?new Set(r.ids):null;draw()}catch(e){$('err').textContent=e.message}};
+ if(d.pendientes!=null)$('pending').textContent=d.pendientes+' referencias MED del índice diario fuera de este corte. Requieren revisión.';
+ draw();$('load').hidden=true;$('app').hidden=false;await models()
+}
+init().catch(e=>{$('load').hidden=true;$('err').textContent=e.message})
+</script></body></html>

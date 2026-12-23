@@ -1,0 +1,23 @@
+# EpiGenome · Fase 15
+
+[Abrir el copiloto](https://andres-dlt.github.io/epigenome/) · [Mapa de genes](https://andres-dlt.github.io/epigenome/mapa.html) · [Método](metodo.md) · [Catálogo CSV](catalogo.csv)
+
+Exploración científica de 10.000 registros de Europe PMC con 22 genes y 536 relaciones bibliográficas. Prueba «SFRP1 cáncer edad» y selecciona «Colon y recto». Descarga la matriz para registrar cohortes, efectos e intervalos. Los filtros se basan en menciones y no acreditan causalidad ni validez clínica.
+
+## Ejecución
+
+Desde esta carpeta ejecuta `python3 -m http.server 8080 --bind 127.0.0.1` y abre http://127.0.0.1:8080/. La web estática usa títulos, etiquetas y enlaces PMID. Los textos completos y resúmenes originales se consultan en las fuentes. El buscador público aplica reglas y no envía preguntas a modelos externos.
+
+## Desarrollo acumulado
+
+- Fases 1–5. Explorador de glioblastoma, revisión, atlas, mapa y regiones CpG. Se conserva la [interfaz histórica](historico.html).
+- Fases 6–9. Sondas individuales, réplica por tejidos, validación y clasificación multidisciplinaria. Ver [informe de sondas](sondas.md).
+- Fases 10–13. Motor multiconector, series de catálogos y relaciones. Ver [conexiones](conexiones.csv).
+- Fases 14–15. Comparación de cuatro modelos en Ollama, mapa y planificación de revisión. Ver [mediciones](modelos.md).
+
+El árbol EpiGenome conserva el código científico y las interfaces de laboratorio. Automatizaciones contiene las rutinas de la estación Windows. Son fuentes históricas con dependencias de cada etapa. La aplicación pública se ejecuta sin ellas. Los procesos locales originales necesitan las bases y cortes completos no publicados, sus huellas y Ollama. No se incluyen perfiles, secretos, resúmenes en bloque ni registros privados. El método de laboratorio describe el corte de origen, no un servicio de inferencia alojado en Pages.
+
+## Nodo RTX
+
+El [kit de escritorio](Nodo-RTX5090-F13.zip) usa títulos de prueba del corte F13. Sigue las [instrucciones](IA_Local/nodo13/INICIO.md) y verifica la huella por un canal independiente. Las pruebas de referencia de CPU no prueban ejecución en GPU. No subir resultados privados al repositorio.
+

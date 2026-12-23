@@ -1,0 +1,15 @@
+{
+  "fecha_revision": "2026-12-20",
+  "mama": {
+    "referencia": "Johnson et al. 2014, resultados y tabla suplementaria S5",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3962537/",
+    "edad": 204, "misma_direccion": 24
+  },
+  "multitejido": {
+    "referencia": "Pérez et al. 2018, apartado 2.5, figura 4c y figura suplementaria S6",
+    "url": "https://onlinelibrary.wiley.com/doi/10.1111/acel.12744",
+    "tejidos": ["mama","riñón","tiroides","piel","cerebro"],
+    "ganancia": {"observado":24442,"esperado":14689,"or":2.61,"or_sin_piel":3.0},
+    "perdida": {"observado":14521,"esperado":11021,"or":1.60,"or_sin_piel":0.8}
+  }
+}

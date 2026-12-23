@@ -1,0 +1,13 @@
+<!doctype html><html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="referrer" content="no-referrer"><title>EpiGenome · Atlas de metilación</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f6f4;color:#18322f;font:17px/1.58 system-ui}main{max-width:1140px;padding:4vw 3vw;margin:auto}h1,h2{font-family:Georgia,serif;line-height:1.1;font-weight:500}h1{font-size:clamp(36px,5vw,65px);margin:22px 0 10px}h2{font-size:30px;margin:36px 0 12px}p{max-width:84ch}a{color:#00655e;text-underline-offset:3px}header{letter-spacing:2px;border-bottom:2px solid #176358;padding-bottom:14px;font:bold 13px system-ui}section{background:white;border:1px solid #cbded9;border-radius:16px;padding:18px}select,button{font:inherit;background:#114d47;color:white;border:0;padding:9px;border-radius:8px;max-width:100%;margin-bottom:10px}output{padding:10px}table{border-collapse:collapse;width:100%;font-size:14px;font-variant-numeric:tabular-nums}td,th{text-align:left;border-bottom:1px solid #dce8e4;padding:11px 5px}td:first-child{font-weight:700}tr[data-pass="Sí"]{background:#dcf6e8}tr[data-group=Opuesta]{background:#fff1de}tr[hidden]{display:none}
+@media(max-width:925px){main{padding:20px 14px}thead{display:none}tr{display:block;margin:12px 0;border:1px solid #ccdeda;border-radius:10px;padding:8px}td{display:flex;justify-content:space-between;text-align:right;gap:10px;padding:6px}td:before{content:attr(data-label);font-weight:500;text-align:left}output{display:block}}
+@media print{select,button,output{display:none}tr[hidden]{display:table-row}body{font-size:12px}tr{break-inside:avoid}}
+</style><main><header>LABORATORIO X1　 /　 ATLAS 03</header>@intro
+<section><select aria-label="Filtrar regiones"><option value="">Todas las regiones</option><option>Concordante</option><option>Opuesta</option><option>Sin diferencia significativa</option><option value="Sí">Filtro estricto</option></select> <output></output><button onclick="window.print()">Imprimir informe completo</button>
+<table><thead><tr>@cols</tr></thead><tbody>@rows</tbody></table></section>@tail</main>
+<script>
+const select=document.querySelector('select'),rows=[...document.querySelectorAll('tbody tr')];
+function update(){for(const r of rows)r.hidden=!!select.value&&![r.dataset.group,r.dataset.pass].includes(select.value);document.querySelector('output').textContent=rows.filter(r=>!r.hidden).length+' de '+rows.length}
+select.onchange=update;update()
+</script></html>

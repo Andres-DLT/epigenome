@@ -1,0 +1,7 @@
+# EpiGenome 9 · Priorización de lectura
+
+Los títulos son datos públicos. Se agrupan por fuente e ID, sin fusionar automáticamente preprints y versiones de revista. Consultar títulos en Europe PMC para cáncer y edad, edad, neurología, metabolismo y exposiciones ambientales. Mantener el corte de 40 registros y el índice de fase 8. No tocar las decisiones de revisores ni el circuito ciego de la fase 2. Esta interfaz no se debe mostrar a quienes estén realizando la revisión ciega.
+
+Qwen local con huella fija propone una sola etiqueta. Las marcas literales de título son múltiples y nunca se consideran corroboración. Cáncer y envejecimiento tienen prioridad, especialmente su intersección. No diagnosticar ni asignar valor clínico a una clasificación documental. La interfaz conserva pendientes y registros sin marcar. Si falta Ollama, los registros siguen disponibles para lectura.
+
+Muestra de comprobación inicial. Tres primeros identificadores en orden ascendente en cada uno de los siete orígenes del corte, 21 en total. Lectura del asistente a partir del título antes de consultar sus propuestas específicas, sin revisión humana independiente. Si coexisten cáncer y edad se prioriza cáncer. Si confluyen exposición y enfermedad, priorizar el desenlace. El ejercicio mide concordancia interna exploratoria, sin categoría residual en la muestra ni estimación de rendimiento poblacional. No entrenar con estas etiquetas. No cambiar la muestra al incorporar nuevos registros.

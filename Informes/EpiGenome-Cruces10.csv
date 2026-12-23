@@ -1,0 +1,501 @@
+﻿PMID;año;áreas_título;áreas_con_resumen;genes;contextos;indicios;CpG;pasajes_edad;pasajes_método;pasajes_resultados;pasajes_límites;pasajes_genes;fuente
+39908270;2026;A | C;A | C;;;Revisión;;5;2;4;1;0;https://pubmed.ncbi.nlm.nih.gov/39908270/
+40153580;2026;A | C;A | C;;Colon y recto | Sangre;Cohorte;;6;1;3;0;0;https://pubmed.ncbi.nlm.nih.gov/40153580/
+41494663;2026;A | C;A | C;;Ovario;Cohorte | Modelo animal | Células | Supervivencia;;4;1;2;2;0;https://pubmed.ncbi.nlm.nih.gov/41494663/
+41501347;2026;A | C;A | C;;Colon y recto;;;4;4;2;0;0;https://pubmed.ncbi.nlm.nih.gov/41501347/
+41556261;2026;A | C;A | C;DNMT3A;;Supervivencia;;6;2;3;0;0;https://pubmed.ncbi.nlm.nih.gov/41556261/
+41621688;2026;A | C;A | C;;Mama | Próstata | Vejiga | Colon y recto | Riñón | Pulmón | Sangre;Revisión | Cohorte | Casos y controles;;6;1;5;0;0;https://pubmed.ncbi.nlm.nih.gov/41621688/
+41634811;2026;A | C;A | C;;Sangre;Cohorte;;5;3;3;0;0;https://pubmed.ncbi.nlm.nih.gov/41634811/
+41655746;2026;A | C;A | C;DNMT1;Hígado;;;6;1;6;2;0;https://pubmed.ncbi.nlm.nih.gov/41655746/
+41744885;2026;A | C | N;A | C | N;;Cerebro | Sangre;Revisión | Supervivencia;;6;0;5;0;0;https://pubmed.ncbi.nlm.nih.gov/41744885/
+41749897;2026;A | C;A | C;;;Revisión | Cohorte | Supervivencia;;6;1;4;1;0;https://pubmed.ncbi.nlm.nih.gov/41749897/
+41756674;2026;A | C;A | C | M;CDKN2A;Colon y recto;Revisión;;0;3;0;0;0;https://pubmed.ncbi.nlm.nih.gov/41756674/
+41778393;2026;A | C | M;A | C | E | M;;Mama | Sangre;Ajuste por edad | Supervivencia;;6;2;6;0;0;https://pubmed.ncbi.nlm.nih.gov/41778393/
+41783438;2026;A | C;A | C | M;PTEN;Próstata;Revisión;;6;0;2;0;0;https://pubmed.ncbi.nlm.nih.gov/41783438/
+41803162;2026;A | C;A | C;;;Seguimiento | Cohorte;;3;2;5;0;0;https://pubmed.ncbi.nlm.nih.gov/41803162/
+41850575;2026;A | C;A | C;;;Revisión;;5;0;2;0;0;https://pubmed.ncbi.nlm.nih.gov/41850575/
+41884823;2026;A | C;A | C;;;Revisión;;5;1;2;0;0;https://pubmed.ncbi.nlm.nih.gov/41884823/
+41910653;2026;A | C;A | C | M;;;Revisión | Supervivencia;;6;1;1;0;0;https://pubmed.ncbi.nlm.nih.gov/41910653/
+41915085;2026;A | C;A | C | M;;;Revisión;;6;1;2;0;0;https://pubmed.ncbi.nlm.nih.gov/41915085/
+41922101;2026;A | C;A | C | M;;Hígado;Modelo animal;;6;1;6;0;0;https://pubmed.ncbi.nlm.nih.gov/41922101/
+41943853;2026;A | C;A | C;;Hígado;Células | Supervivencia;;2;4;2;1;0;https://pubmed.ncbi.nlm.nih.gov/41943853/
+41963974;2026;A | C;A | C;ELOVL2 | FHL2;Sangre;Cohorte;;6;4;3;1;0;https://pubmed.ncbi.nlm.nih.gov/41963974/
+42001479;2026;A | C;A | C;;Sangre;Cohorte;;3;5;5;0;0;https://pubmed.ncbi.nlm.nih.gov/42001479/
+42003900;2026;A | C;A | C | M;;;Revisión;;6;0;1;0;0;https://pubmed.ncbi.nlm.nih.gov/42003900/
+42010703;2026;A | C;A | C;;Mama | Colon y recto;Cohorte | Supervivencia;;6;5;4;1;0;https://pubmed.ncbi.nlm.nih.gov/42010703/
+42021368;2026;A | C | E;A | C | E;;Pulmón | Sangre;Seguimiento | Cohorte | Ajuste por edad | Supervivencia;;6;3;6;0;0;https://pubmed.ncbi.nlm.nih.gov/42021368/
+42029641;2026;A | C;A | C;;Próstata;Cohorte;;6;3;6;0;0;https://pubmed.ncbi.nlm.nih.gov/42029641/
+42031320;2026;A | C;A | C | M;;;Revisión;;5;0;1;1;0;https://pubmed.ncbi.nlm.nih.gov/42031320/
+42101742;2026;A | C;A | C;;Mama | Sangre;Seguimiento | Cohorte | Sin asociación;;6;4;4;3;0;https://pubmed.ncbi.nlm.nih.gov/42101742/
+42173209;2026;A | C;A | C | M;;;Revisión;;6;1;3;0;0;https://pubmed.ncbi.nlm.nih.gov/42173209/
+42245000;2026;A | C;A | C;;Vejiga;;;4;2;4;0;0;https://pubmed.ncbi.nlm.nih.gov/42245000/
+42277901;2026;A | C;A | C;;Cabeza y cuello;;;2;5;2;1;0;https://pubmed.ncbi.nlm.nih.gov/42277901/
+42279294;2026;A | C;A | C;;Mama | Sangre;;;2;3;2;0;0;https://pubmed.ncbi.nlm.nih.gov/42279294/
+42307169;2026;A | C;A | C | M;;Colon y recto;;;6;3;6;2;0;https://pubmed.ncbi.nlm.nih.gov/42307169/
+42308794;2026;A | C;A | C;;;Revisión;;6;2;2;0;0;https://pubmed.ncbi.nlm.nih.gov/42308794/
+42340814;2026;A | C;A | C;;;Cohorte | Supervivencia;;6;3;5;3;0;https://pubmed.ncbi.nlm.nih.gov/42340814/
+42363768;2026;A | C;A | C;;Mama;Cohorte | Ajuste por edad | Supervivencia;;5;2;6;1;0;https://pubmed.ncbi.nlm.nih.gov/42363768/
+42391445;2026;A | C;A | C;;Cabeza y cuello;Casos y controles;;6;4;6;1;0;https://pubmed.ncbi.nlm.nih.gov/42391445/
+42414255;2026;A | C;A | C | M;;;Revisión;;6;3;0;0;0;https://pubmed.ncbi.nlm.nih.gov/42414255/
+42433754;2026;A | C;A | C;;Mama;Revisión | Seguimiento | Cohorte | Modelo animal;;6;3;1;3;0;https://pubmed.ncbi.nlm.nih.gov/42433754/
+42500653;2026;A | C;A | C | M;;;Revisión;;6;0;2;1;0;https://pubmed.ncbi.nlm.nih.gov/42500653/
+42512259;2026;A | C;A | C;;Mama;Revisión;;6;0;2;0;0;https://pubmed.ncbi.nlm.nih.gov/42512259/
+42526438;2026;A | C;A | C;;;Modelo animal | Supervivencia;;3;2;3;0;0;https://pubmed.ncbi.nlm.nih.gov/42526438/
+42544784;2026;A | C;A | C | M;;Colon y recto | Sangre;Seguimiento | Ensayo;;6;3;5;1;0;https://pubmed.ncbi.nlm.nih.gov/42544784/
+42546852;2026;A | C;A | C | M | N;;Cerebro;Revisión | Supervivencia;;6;2;6;1;0;https://pubmed.ncbi.nlm.nih.gov/42546852/
+42553329;2026;A | C;A | C | M;;;Revisión;;5;0;0;0;0;https://pubmed.ncbi.nlm.nih.gov/42553329/
+42558471;2026;A | C;A | C;;Cerebro;Revisión | Supervivencia;;6;2;2;1;0;https://pubmed.ncbi.nlm.nih.gov/42558471/
+42583998;2026;A | C;A | C;;;Revisión | Supervivencia;;6;0;4;1;0;https://pubmed.ncbi.nlm.nih.gov/42583998/
+42640567;2026;A | C;A | C | E;;Colon y recto | Sangre;Supervivencia;;6;1;3;0;0;https://pubmed.ncbi.nlm.nih.gov/42640567/
+42652179;2026;A | C;A | C | M;;Ovario;Revisión;;5;1;1;0;0;https://pubmed.ncbi.nlm.nih.gov/42652179/
+42679850;2026;A | C;A | C | M;;;Revisión;;1;0;1;0;0;https://pubmed.ncbi.nlm.nih.gov/42679850/
+42686747;2026;A | C;A | C | M;;;Revisión;;4;0;1;0;0;https://pubmed.ncbi.nlm.nih.gov/42686747/
+42723438;2026;A | C;A | C;;Mama;Supervivencia;;6;4;3;2;0;https://pubmed.ncbi.nlm.nih.gov/42723438/
+42762964;2026;A | C;A | C | M;;;Revisión;;2;0;0;0;0;https://pubmed.ncbi.nlm.nih.gov/42762964/
+42792976;2026;A | C;A | C | E | M;AHRR;Sangre;Sin asociación;cg05575921;4;1;5;1;2;https://pubmed.ncbi.nlm.nih.gov/42792976/
+42793024;2026;A | C | M;A | C | M;;;Revisión | Cohorte;;4;1;0;1;0;https://pubmed.ncbi.nlm.nih.gov/42793024/
+42810733;2026;A | C;A | C | N;;Mama | Cerebro | Sangre;Ensayo | Supervivencia;;6;5;5;1;0;https://pubmed.ncbi.nlm.nih.gov/42810733/
+42811336;2026;A | C;A | C;;;Revisión;;4;0;1;0;0;https://pubmed.ncbi.nlm.nih.gov/42811336/
+42822681;2026;A | C;A | C | M;;Mama;Supervivencia;;3;0;3;1;0;https://pubmed.ncbi.nlm.nih.gov/42822681/
+42838290;2026;A | C;A | C;;;Revisión | Supervivencia;;1;0;3;0;0;https://pubmed.ncbi.nlm.nih.gov/42838290/
+42882779;2026;A | C;A | C | E | M;;;Revisión | Seguimiento;;6;2;1;3;0;https://pubmed.ncbi.nlm.nih.gov/42882779/
+42892641;2026;A | C;A | C;DNMT1 | DNMT3A | DNMT3B;Mama;;;6;1;5;1;0;https://pubmed.ncbi.nlm.nih.gov/42892641/
+42918484;2026;A | C;A | C | N;;Cerebro;Cohorte | Células | Supervivencia;;3;3;6;2;0;https://pubmed.ncbi.nlm.nih.gov/42918484/
+42920909;2026;A | C;A | C | E;;Pulmón | Sangre;Seguimiento | Supervivencia;;4;2;4;0;0;https://pubmed.ncbi.nlm.nih.gov/42920909/
+42923116;2026;A | C;A | C | M;;Ovario;Revisión;;6;0;4;1;0;https://pubmed.ncbi.nlm.nih.gov/42923116/
+42924727;2026;A | C;A | C;;Sangre | Cabeza y cuello;Supervivencia;;6;4;6;1;0;https://pubmed.ncbi.nlm.nih.gov/42924727/
+42928289;2026;A | C;A | C;;Sangre | Ovario;Cohorte;;6;6;5;0;0;https://pubmed.ncbi.nlm.nih.gov/42928289/
+42939741;2026;A | C;A | C | M;;;Revisión;;6;2;1;0;0;https://pubmed.ncbi.nlm.nih.gov/42939741/
+42950576;2026;A | C;A | C | N;;;Revisión | Seguimiento;;6;6;2;0;0;https://pubmed.ncbi.nlm.nih.gov/42950576/
+43011039;2026;A | C;A | C | M;;;Revisión | Seguimiento;;6;1;0;2;0;https://pubmed.ncbi.nlm.nih.gov/43011039/
+43012039;2026;A | C;A | C | M;;Sangre;Revisión | Seguimiento;;2;4;1;1;0;https://pubmed.ncbi.nlm.nih.gov/43012039/
+43046053;2026;A | C;A | C;;Mama;Supervivencia;;6;3;5;2;0;https://pubmed.ncbi.nlm.nih.gov/43046053/
+43099727;2026;A | C;A | C | E;;Mama;Revisión | Seguimiento;;6;1;0;0;0;https://pubmed.ncbi.nlm.nih.gov/43099727/
+43112832;2026;A | C | M;A | C | M;;Mama;;;6;1;0;1;0;https://pubmed.ncbi.nlm.nih.gov/43112832/
+43179255;2026;A | C;A | C | N;;Cerebro;;;5;0;4;1;0;https://pubmed.ncbi.nlm.nih.gov/43179255/
+43188853;2026;A | C;A | C;;Vejiga | Pulmón | Sangre;Supervivencia;;4;2;5;1;0;https://pubmed.ncbi.nlm.nih.gov/43188853/
+43210074;2026;A | C | M;A | C | M;;Mama;Sin asociación;;6;2;6;1;0;https://pubmed.ncbi.nlm.nih.gov/43210074/
+39791744;2025;A | C;A | C;;;Revisión;;2;0;1;0;0;https://pubmed.ncbi.nlm.nih.gov/39791744/
+39907830;2025;A | C;A | C;;;Revisión;;6;0;1;0;0;https://pubmed.ncbi.nlm.nih.gov/39907830/
+39978571;2025;A | C;A | C | M;;Hígado;Modelo animal | Supervivencia;;2;3;3;0;0;https://pubmed.ncbi.nlm.nih.gov/39978571/
+40016751;2025;A | C;A | C;;Colon y recto;Supervivencia;;5;0;2;1;0;https://pubmed.ncbi.nlm.nih.gov/40016751/
+40075712;2025;A | C;A | C;;Mama | Pulmón;Revisión | Supervivencia;;6;1;3;0;0;https://pubmed.ncbi.nlm.nih.gov/40075712/
+40130566;2025;A | C;A | C;;;Revisión | Supervivencia;;6;0;1;0;0;https://pubmed.ncbi.nlm.nih.gov/40130566/
+40175686;2025;A | C;A | C;;Mama;Modelo animal | Supervivencia;;6;2;2;1;0;https://pubmed.ncbi.nlm.nih.gov/40175686/
+40232041;2025;A | C;A | C | M;;;Revisión;;6;1;2;1;0;https://pubmed.ncbi.nlm.nih.gov/40232041/
+40322791;2025;A | C;A | C;;Sangre;Revisión;;6;3;2;2;0;https://pubmed.ncbi.nlm.nih.gov/40322791/
+40349094;2025;A | C;A | C;;Mama | Sangre;Cohorte;;3;5;5;0;0;https://pubmed.ncbi.nlm.nih.gov/40349094/
+40356604;2025;A | C;A | C;;;Revisión;;6;0;1;0;0;https://pubmed.ncbi.nlm.nih.gov/40356604/
+40415156;2025;A | C;A | C;;;Cohorte | Supervivencia;;4;6;5;1;0;https://pubmed.ncbi.nlm.nih.gov/40415156/
+40520005;2025;A | C;A | C;;;Modelo animal | Células;;1;3;0;1;0;https://pubmed.ncbi.nlm.nih.gov/40520005/
+40524240;2025;A | C;A | C;;;Cohorte | Ajuste por edad;;6;6;6;1;0;https://pubmed.ncbi.nlm.nih.gov/40524240/
+40543550;2025;A | C;A | C;;Mama;;;4;0;4;1;0;https://pubmed.ncbi.nlm.nih.gov/40543550/
+40558829;2025;A | C;A | C;;;Revisión;;6;0;2;0;0;https://pubmed.ncbi.nlm.nih.gov/40558829/
+40593734;2025;A | C;A | C;;;Supervivencia;;4;1;3;0;0;https://pubmed.ncbi.nlm.nih.gov/40593734/
+40595593;2025;A | C;A | C;;;;;3;0;3;0;0;https://pubmed.ncbi.nlm.nih.gov/40595593/
+40624951;2025;A | C;A | C | M;;Sangre;Cohorte | Supervivencia;;3;3;5;0;0;https://pubmed.ncbi.nlm.nih.gov/40624951/
+40629294;2025;A | C;A | C | N;;Colon y recto | Sangre;Cohorte;;4;1;3;0;0;https://pubmed.ncbi.nlm.nih.gov/40629294/
+40632935;2025;A | C;A | C;;Colon y recto | Sangre;Cohorte;;6;1;3;0;0;https://pubmed.ncbi.nlm.nih.gov/40632935/
+40680921;2025;A | C;A | C;;Pulmón;Revisión;;3;0;4;0;0;https://pubmed.ncbi.nlm.nih.gov/40680921/
+40699485;2025;A | C;A | C;;Próstata;Seguimiento | Supervivencia;;1;2;6;1;0;https://pubmed.ncbi.nlm.nih.gov/40699485/
+40709591;2025;A | C;A | C;;Sangre;;;4;5;6;0;0;https://pubmed.ncbi.nlm.nih.gov/40709591/
+40723364;2025;A | C;A | C | M;;Colon y recto;Revisión;;5;2;2;0;0;https://pubmed.ncbi.nlm.nih.gov/40723364/
+40781676;2025;A | C;A | C | M;;;Revisión;;6;0;1;1;0;https://pubmed.ncbi.nlm.nih.gov/40781676/
+40805165;2025;A | C | M;A | C | M;;;Revisión | Supervivencia;;5;0;2;0;0;https://pubmed.ncbi.nlm.nih.gov/40805165/
+40841108;2025;A | C;A | C;;Mama;Modelo animal;;5;3;5;2;0;https://pubmed.ncbi.nlm.nih.gov/40841108/
+40845843;2025;A | C;A | C;;;;;1;0;0;0;0;https://pubmed.ncbi.nlm.nih.gov/40845843/
+40845845;2025;A | C;A | C;CDKN2A;;Modelo animal;;4;3;2;1;0;https://pubmed.ncbi.nlm.nih.gov/40845845/
+40853408;2025;A | C;A | C;;Mama;;;6;1;3;0;0;https://pubmed.ncbi.nlm.nih.gov/40853408/
+40881993;2025;A | C;A | C;;Sangre;Cohorte;;6;5;6;2;0;https://pubmed.ncbi.nlm.nih.gov/40881993/
+40918525;2025;A | C;A | C;CDKN2A;Vejiga;Revisión;;4;2;2;3;0;https://pubmed.ncbi.nlm.nih.gov/40918525/
+40921769;2025;A | C;A | C | M;;;Revisión;;2;0;1;0;0;https://pubmed.ncbi.nlm.nih.gov/40921769/
+40973794;2025;A | C;A | C;;Próstata;Células;;6;2;4;2;0;https://pubmed.ncbi.nlm.nih.gov/40973794/
+41112421;2025;A | C | M;A | C | M;;;Revisión | Seguimiento | Cohorte;;6;1;2;1;0;https://pubmed.ncbi.nlm.nih.gov/41112421/
+41197401;2025;A | C;A | C;;Colon y recto | Sangre;Seguimiento | Cohorte;cg03037030 | cg04425624 | cg05512157 | cg06424110 | cg08353444 | cg09076123 | cg09578524 | cg23963517;6;3;6;0;1;https://pubmed.ncbi.nlm.nih.gov/41197401/
+41253840;2025;A | C;A | C | E;;Mama;Revisión;;2;0;1;0;0;https://pubmed.ncbi.nlm.nih.gov/41253840/
+41285271;2025;A | C;A | C;;Cabeza y cuello;Seguimiento | Supervivencia;;6;5;6;1;0;https://pubmed.ncbi.nlm.nih.gov/41285271/
+41299091;2025;A | C;A | C | M;;Colon y recto;Modelo animal;;4;1;2;1;0;https://pubmed.ncbi.nlm.nih.gov/41299091/
+41309628;2025;A | C;A | C | N;;Sangre;Sin asociación;;3;0;3;1;0;https://pubmed.ncbi.nlm.nih.gov/41309628/
+41312933;2025;A | C | E;A | C | E;;Mama;Seguimiento;;5;2;3;0;0;https://pubmed.ncbi.nlm.nih.gov/41312933/
+41403898;2025;A | C | N;A | C | N;;Sangre;Seguimiento | Cohorte;;6;2;6;2;0;https://pubmed.ncbi.nlm.nih.gov/41403898/
+41469738;2025;A | C;A | C;;Colon y recto;Supervivencia;;4;3;6;1;0;https://pubmed.ncbi.nlm.nih.gov/41469738/
+41470117;2025;A | C;A | C | M;;;Revisión;;5;3;1;0;0;https://pubmed.ncbi.nlm.nih.gov/41470117/
+42389486;2025;A | C;A | C | M;;Ovario;Revisión | Supervivencia;;6;0;1;0;0;https://pubmed.ncbi.nlm.nih.gov/42389486/
+36941817;2024;A | C;A | C | E | M;;;Revisión;;6;0;3;0;0;https://pubmed.ncbi.nlm.nih.gov/36941817/
+37625115;2024;A | C;A | C;;Cerebro;Modelo animal;;3;3;4;0;0;https://pubmed.ncbi.nlm.nih.gov/37625115/
+38305317;2024;A | C;A | C;;;Revisión;;4;2;1;0;0;https://pubmed.ncbi.nlm.nih.gov/38305317/
+38441107;2024;A | C;A | C | E;;;Revisión;;5;0;6;0;0;https://pubmed.ncbi.nlm.nih.gov/38441107/
+38445706;2024;A | C;A | C | E;;Sangre;Seguimiento | Cohorte | Sin asociación | Ajuste por edad | Supervivencia;;6;3;6;1;0;https://pubmed.ncbi.nlm.nih.gov/38445706/
+38480537;2024;A | C;A | C;;Colon y recto;;;5;4;4;1;0;https://pubmed.ncbi.nlm.nih.gov/38480537/
+38641866;2024;A | C;A | C;;;Revisión;;6;0;1;0;0;https://pubmed.ncbi.nlm.nih.gov/38641866/
+38660685;2024;A | C;A | C;;;Revisión;;6;0;1;0;0;https://pubmed.ncbi.nlm.nih.gov/38660685/
+38732069;2024;A | C;A | C;;Colon y recto | Sangre;Seguimiento | Cohorte | Casos y controles | Sin asociación;;3;4;6;1;0;https://pubmed.ncbi.nlm.nih.gov/38732069/
+38743185;2024;A | C | N;A | C | N;;Mama;Revisión | Seguimiento;;6;3;6;1;0;https://pubmed.ncbi.nlm.nih.gov/38743185/
+38757347;2024;A | C;A | C;;;Revisión;;6;1;2;0;0;https://pubmed.ncbi.nlm.nih.gov/38757347/
+38761362;2024;A | C;A | C;;;Revisión;;5;0;1;0;0;https://pubmed.ncbi.nlm.nih.gov/38761362/
+38816821;2024;A | C;A | C;;Sangre;Seguimiento;;6;6;1;1;0;https://pubmed.ncbi.nlm.nih.gov/38816821/
+38820227;2024;A | C;A | C;;Mama | Sangre;Ajuste por edad;;6;4;5;0;0;https://pubmed.ncbi.nlm.nih.gov/38820227/
+38843657;2024;A | C;A | C;;Mama;Modelo animal | Células;;1;2;1;1;0;https://pubmed.ncbi.nlm.nih.gov/38843657/
+38879847;2024;A | C;A | C;;;;;6;2;1;1;0;https://pubmed.ncbi.nlm.nih.gov/38879847/
+38927646;2024;A | C;A | C;;Colon y recto | Cabeza y cuello;Revisión;;3;2;0;0;0;https://pubmed.ncbi.nlm.nih.gov/38927646/
+38954412;2024;A | C;A | C | E;;Sangre;Seguimiento | Cohorte;;4;5;6;0;0;https://pubmed.ncbi.nlm.nih.gov/38954412/
+39001419;2024;A | C;A | C;;Vejiga;Casos y controles | Sin asociación;;6;2;6;3;0;https://pubmed.ncbi.nlm.nih.gov/39001419/
+39130373;2024;A | C;A | C | E | N;;Cerebro;Revisión | Supervivencia;;5;1;3;1;0;https://pubmed.ncbi.nlm.nih.gov/39130373/
+39201283;2024;A | C;A | C;ELOVL2;Mama;;;6;3;2;0;0;https://pubmed.ncbi.nlm.nih.gov/39201283/
+39215079;2024;A | C;A | C;DNMT3B;;;;2;3;3;1;0;https://pubmed.ncbi.nlm.nih.gov/39215079/
+39239102;2024;A | C | M;A | C | M;;;Revisión;;2;0;1;0;0;https://pubmed.ncbi.nlm.nih.gov/39239102/
+39270498;2024;A | C;A | C;;Cabeza y cuello;Seguimiento | Cohorte | Supervivencia;;3;6;4;0;0;https://pubmed.ncbi.nlm.nih.gov/39270498/
+39441826;2024;A | C;A | C | N;;Riñón | Sangre;Revisión | Cohorte;;6;3;6;1;0;https://pubmed.ncbi.nlm.nih.gov/39441826/
+39446903;2024;A | C;A | C;;Mama | Sangre;Supervivencia;;6;4;6;2;0;https://pubmed.ncbi.nlm.nih.gov/39446903/
+39515620;2024;A | C;A | C;TP53;Pulmón;Revisión;;3;0;1;0;0;https://pubmed.ncbi.nlm.nih.gov/39515620/
+39529385;2024;A | C;A | C;;Mama;Revisión | Seguimiento;;6;3;5;1;0;https://pubmed.ncbi.nlm.nih.gov/39529385/
+39550906;2024;A | C;A | C;;;;;6;2;3;0;0;https://pubmed.ncbi.nlm.nih.gov/39550906/
+39578904;2024;A | C;A | C;;Sangre;Seguimiento | Ajuste por edad;;6;6;6;1;0;https://pubmed.ncbi.nlm.nih.gov/39578904/
+39587369;2024;A | C;A | C | M;;Mama;Modelo animal;;5;0;2;0;0;https://pubmed.ncbi.nlm.nih.gov/39587369/
+39612910;2024;A | C | M;A | C | M;;;Revisión | Supervivencia;;4;0;1;0;0;https://pubmed.ncbi.nlm.nih.gov/39612910/
+39615809;2024;A | C;A | C | M;;;Revisión;;6;0;3;0;0;https://pubmed.ncbi.nlm.nih.gov/39615809/
+39642870;2024;A | C;A | C | M;;Mama | Sangre;Cohorte;;6;1;4;0;0;https://pubmed.ncbi.nlm.nih.gov/39642870/
+39663543;2024;A | C;A | C | M;TP53;Cerebro;Cohorte | Sin asociación | Supervivencia;;6;5;6;0;0;https://pubmed.ncbi.nlm.nih.gov/39663543/
+39695922;2024;A | C;A | C;;;Supervivencia;;6;4;4;0;0;https://pubmed.ncbi.nlm.nih.gov/39695922/
+39749324;2024;A | C;A | C;;;Supervivencia;;4;4;6;0;0;https://pubmed.ncbi.nlm.nih.gov/39749324/
+37983031;2023;A | C;A | C;;Sangre;Cohorte | Supervivencia;;6;4;6;0;0;https://pubmed.ncbi.nlm.nih.gov/37983031/
+38008711;2023;A | C;A | C;;Hígado;Modelo animal | Células;;6;6;6;0;0;https://pubmed.ncbi.nlm.nih.gov/38008711/
+38022515;2023;A | C;A | C;;Vejiga;Supervivencia;;2;4;3;3;0;https://pubmed.ncbi.nlm.nih.gov/38022515/
+38112132;2023;A | C;A | C;;;;;6;0;2;1;0;https://pubmed.ncbi.nlm.nih.gov/38112132/
+38126369;2023;A | C;A | C;;Cabeza y cuello;Cohorte | Supervivencia;;4;6;1;0;0;https://pubmed.ncbi.nlm.nih.gov/38126369/
+41213084;2026;A;A | C | M | N;;;;;4;1;1;0;0;https://pubmed.ncbi.nlm.nih.gov/41213084/
+41916475;2026;A | E;A | C | E | M;;Sangre;;;6;1;5;1;0;https://pubmed.ncbi.nlm.nih.gov/41916475/
+42307031;2026;C;A | C;;Próstata;;;1;3;1;0;0;https://pubmed.ncbi.nlm.nih.gov/42307031/
+42380929;2026;A | E;A | C | E;AHRR;Sangre;Sin asociación;cg05575921;6;3;6;0;1;https://pubmed.ncbi.nlm.nih.gov/42380929/
+42442510;2026;;A | C | M;;;Revisión;;1;0;0;0;0;https://pubmed.ncbi.nlm.nih.gov/42442510/
+42494923;2026;;A | C | E;;Pulmón;;;1;2;5;0;0;https://pubmed.ncbi.nlm.nih.gov/42494923/
+42549039;2026;A;A | C | M;;Sangre;Ensayo;;2;3;4;0;0;https://pubmed.ncbi.nlm.nih.gov/42549039/
+42649186;2026;A;A | C;;Sangre;;;6;0;4;1;0;https://pubmed.ncbi.nlm.nih.gov/42649186/
+42694151;2026;;A | C | M;;;Cohorte;;2;6;6;0;0;https://pubmed.ncbi.nlm.nih.gov/42694151/
+42708620;2026;A;A | C;;Colon y recto;;;1;3;5;1;0;https://pubmed.ncbi.nlm.nih.gov/42708620/
+42720847;2026;C;A | C;;Mama | Sangre;Ajuste por edad;;6;3;6;2;0;https://pubmed.ncbi.nlm.nih.gov/42720847/
+42722133;2026;A;A | C | M | N;;;Revisión;;5;0;1;1;0;https://pubmed.ncbi.nlm.nih.gov/42722133/
+42755069;2026;A;A | C | E | N;;Sangre;Seguimiento | Cohorte | Supervivencia;;6;3;4;1;0;https://pubmed.ncbi.nlm.nih.gov/42755069/
+42759768;2026;;A | C;;;Revisión;;2;1;5;1;0;https://pubmed.ncbi.nlm.nih.gov/42759768/
+42799633;2026;C | E;A | C | E;;Vejiga | Pulmón | Sangre;Cohorte | Casos y controles;;1;4;6;0;0;https://pubmed.ncbi.nlm.nih.gov/42799633/
+42843261;2026;;A | C;;;Revisión;;1;0;0;0;0;https://pubmed.ncbi.nlm.nih.gov/42843261/
+42855963;2026;A | E;A | C | E | M;;Sangre;Cohorte;;2;2;3;1;0;https://pubmed.ncbi.nlm.nih.gov/42855963/
+42862527;2026;C | M;A | C | E | M;;;Revisión | Supervivencia;;1;1;4;2;0;https://pubmed.ncbi.nlm.nih.gov/42862527/
+42947581;2026;A;A | C;;;Seguimiento;;4;5;6;2;0;https://pubmed.ncbi.nlm.nih.gov/42947581/
+42951388;2026;;A | C;;Ovario;Revisión;;1;1;0;0;0;https://pubmed.ncbi.nlm.nih.gov/42951388/
+42976972;2026;C | N;A | C | N;;Cerebro;Revisión;;3;2;1;1;0;https://pubmed.ncbi.nlm.nih.gov/42976972/
+43025417;2026;;A | C;;;Cohorte | Modelo animal;;1;1;0;1;0;https://pubmed.ncbi.nlm.nih.gov/43025417/
+43077791;2026;A;A | C | M | N;;;Revisión | Seguimiento | Cohorte | Supervivencia;;4;3;2;0;0;https://pubmed.ncbi.nlm.nih.gov/43077791/
+43113842;2026;A;A | C | M;;;Revisión;;4;0;2;0;0;https://pubmed.ncbi.nlm.nih.gov/43113842/
+43163432;2026;A | N;A | C | E | N;;Sangre;;;6;0;3;0;0;https://pubmed.ncbi.nlm.nih.gov/43163432/
+43176530;2026;A | M;A | C | M;;;Revisión | Modelo animal;;5;0;1;0;0;https://pubmed.ncbi.nlm.nih.gov/43176530/
+43184757;2026;;A | C | E;;;Revisión | Modelo animal;;3;1;0;2;0;https://pubmed.ncbi.nlm.nih.gov/43184757/
+43193526;2026;C;A | C;;Hígado;Supervivencia;;3;3;2;0;0;https://pubmed.ncbi.nlm.nih.gov/43193526/
+43209890;2026;N;A | C | E | N;;Sangre;Cohorte | Ajuste por edad;;2;4;6;0;0;https://pubmed.ncbi.nlm.nih.gov/43209890/
+41402808;2025;C | E;A | C | E;;Próstata | Colon y recto | Pulmón | Sangre | Ovario;Seguimiento | Cohorte | Ajuste por edad;;6;6;6;0;0;https://pubmed.ncbi.nlm.nih.gov/41402808/
+38714870;2024;C;A | C;;;Supervivencia;;2;6;5;0;0;https://pubmed.ncbi.nlm.nih.gov/38714870/
+36661526;2023;C;A | C;SFRP1;;Cohorte;;2;3;1;0;1;https://pubmed.ncbi.nlm.nih.gov/36661526/
+35307512;2022;C;A | C;SFRP1 | MGMT | APC;Colon y recto | Sangre;Revisión;;1;4;1;1;1;https://pubmed.ncbi.nlm.nih.gov/35307512/
+39965251;2026;N;N;;;Revisión;;0;0;2;1;0;https://pubmed.ncbi.nlm.nih.gov/39965251/
+41721741;2026;A | N;A | E | N;APOE;Sangre;Seguimiento | Cohorte | Sin asociación | Ajuste por edad;;6;5;6;1;0;https://pubmed.ncbi.nlm.nih.gov/41721741/
+41732808;2026;E;E;;Ovario;Modelo animal;;0;0;3;1;0;https://pubmed.ncbi.nlm.nih.gov/41732808/
+41744650;2026;C;C;SFRP1;Ovario;;;0;1;4;1;3;https://pubmed.ncbi.nlm.nih.gov/41744650/
+41762317;2026;N;M | N;;Cerebro;Revisión;;0;0;0;0;0;https://pubmed.ncbi.nlm.nih.gov/41762317/
+41798063;2026;N;M | N;;Cerebro | Sangre;Revisión | Supervivencia;;0;0;1;0;0;https://pubmed.ncbi.nlm.nih.gov/41798063/
+41844162;2026;;C;SFRP1;;;;0;0;1;0;1;https://pubmed.ncbi.nlm.nih.gov/41844162/
+41855425;2026;E;E;;Sangre;Revisión | Cohorte;cg00475490 | cg08500171 | cg17629796;0;3;6;1;1;https://pubmed.ncbi.nlm.nih.gov/41855425/
+41856444;2026;M | N;A | M | N;;Sangre;Ensayo;;3;2;3;1;0;https://pubmed.ncbi.nlm.nih.gov/41856444/
+41874918;2026;N;N;;;Modelo animal | Células;;0;2;0;1;0;https://pubmed.ncbi.nlm.nih.gov/41874918/
+41886887;2026;A | N;A | E | M | N;;Cerebro;Revisión | Seguimiento;;6;0;3;1;0;https://pubmed.ncbi.nlm.nih.gov/41886887/
+41918250;2026;N;M | N;;Cerebro;Revisión;;0;1;1;1;0;https://pubmed.ncbi.nlm.nih.gov/41918250/
+41949889;2026;A | N;A | E | N;;Cerebro;Sin asociación;;4;0;6;1;0;https://pubmed.ncbi.nlm.nih.gov/41949889/
+41965787;2026;A | E;A | E | M;;Pulmón;;;6;3;6;1;0;https://pubmed.ncbi.nlm.nih.gov/41965787/
+41966552;2026;C | E;C | E;;;;;1;0;2;1;0;https://pubmed.ncbi.nlm.nih.gov/41966552/
+41997807;2026;N;N;;;Revisión;;0;0;0;0;0;https://pubmed.ncbi.nlm.nih.gov/41997807/
+42003899;2026;C | E | M;C | E | M;;Pulmón;Modelo animal;;1;1;2;0;0;https://pubmed.ncbi.nlm.nih.gov/42003899/
+42051231;2026;E;C | E | M;;Sangre;Seguimiento | Cohorte | Supervivencia;;1;2;6;2;0;https://pubmed.ncbi.nlm.nih.gov/42051231/
+42073597;2026;C | E;C | E;MGMT | CDKN2A | RASSF1 | AHRR;Pulmón;;;0;3;6;1;0;https://pubmed.ncbi.nlm.nih.gov/42073597/
+42074487;2026;E;E;;;;;0;2;6;0;0;https://pubmed.ncbi.nlm.nih.gov/42074487/
+42084802;2026;C;C;SFRP1;Colon y recto;;;0;1;2;1;6;https://pubmed.ncbi.nlm.nih.gov/42084802/
+42110019;2026;C | E;C | E;;Pulmón;Cohorte | Ajuste por edad | Supervivencia;;1;3;5;0;0;https://pubmed.ncbi.nlm.nih.gov/42110019/
+42116681;2026;M;E | M;;;Revisión | Seguimiento | Cohorte;;1;1;6;1;0;https://pubmed.ncbi.nlm.nih.gov/42116681/
+42116758;2026;E;E;;;Revisión | Cohorte;;0;1;1;0;0;https://pubmed.ncbi.nlm.nih.gov/42116758/
+42134227;2026;A | N;A | N;;Sangre;Seguimiento | Supervivencia;;5;0;2;0;0;https://pubmed.ncbi.nlm.nih.gov/42134227/
+42135109;2026;A | N;A | N;;Cerebro;Revisión;;4;0;2;1;0;https://pubmed.ncbi.nlm.nih.gov/42135109/
+42135124;2026;C;C;TMEFF2;Vejiga | Sangre;Revisión | Seguimiento | Cohorte;;0;1;0;1;1;https://pubmed.ncbi.nlm.nih.gov/42135124/
+42196329;2026;E | M;E | M;;;Revisión;;0;0;0;1;0;https://pubmed.ncbi.nlm.nih.gov/42196329/
+42201537;2026;C;C;SFRP1;;;;0;0;0;1;4;https://pubmed.ncbi.nlm.nih.gov/42201537/
+42265390;2026;E;E;;Sangre;Supervivencia;;0;1;5;0;0;https://pubmed.ncbi.nlm.nih.gov/42265390/
+42265394;2026;C;C | N;;Cerebro;;;5;0;0;1;0;https://pubmed.ncbi.nlm.nih.gov/42265394/
+42272778;2026;A | E;A | E;;;;;2;0;0;0;0;https://pubmed.ncbi.nlm.nih.gov/42272778/
+42334419;2026;C;C;TMEFF2 | RASSF1;Mama | Sangre;;;0;3;5;1;1;https://pubmed.ncbi.nlm.nih.gov/42334419/
+42336262;2026;N;N;;;Revisión;;0;0;3;0;0;https://pubmed.ncbi.nlm.nih.gov/42336262/
+42341692;2026;E;E;;Pulmón;Cohorte;;0;4;4;0;0;https://pubmed.ncbi.nlm.nih.gov/42341692/
+42363718;2026;A | N;A | E | N;;Cerebro;Seguimiento;;4;2;6;2;0;https://pubmed.ncbi.nlm.nih.gov/42363718/
+42392437;2026;E;E | M;;Sangre;Seguimiento | Cohorte;cg03853227 | cg05239841 | cg06205108 | cg09404790 | cg14666553 | cg26742859;2;6;6;1;2;https://pubmed.ncbi.nlm.nih.gov/42392437/
+42413337;2026;E;E;;Sangre;Cohorte | Casos y controles;;0;2;5;2;0;https://pubmed.ncbi.nlm.nih.gov/42413337/
+42414826;2026;E;E;;;;;0;3;3;2;0;https://pubmed.ncbi.nlm.nih.gov/42414826/
+42414885;2026;E;A | E;AHRR;Pulmón | Sangre;;cg05575921;1;4;6;0;1;https://pubmed.ncbi.nlm.nih.gov/42414885/
+42428256;2026;E;E;;Sangre;Revisión | Cohorte | Sin asociación;cg24805739;0;4;5;1;1;https://pubmed.ncbi.nlm.nih.gov/42428256/
+42461785;2026;M;M;;Sangre;Cohorte;;0;4;3;0;0;https://pubmed.ncbi.nlm.nih.gov/42461785/
+42482882;2026;E | M;E | M;;Sangre;Supervivencia;cg03864215 | cg09861057 | cg10672416 | cg23756272;0;5;3;2;1;https://pubmed.ncbi.nlm.nih.gov/42482882/
+42489959;2026;E;E;;Sangre;Casos y controles;;0;3;6;1;0;https://pubmed.ncbi.nlm.nih.gov/42489959/
+42500022;2026;A | N;A | N;;Cerebro;Revisión;;3;0;2;0;0;https://pubmed.ncbi.nlm.nih.gov/42500022/
+42544540;2026;M;M;;Hígado;Modelo animal;;0;0;0;1;0;https://pubmed.ncbi.nlm.nih.gov/42544540/
+42546694;2026;N;A | N;;;Modelo animal;;3;1;3;1;0;https://pubmed.ncbi.nlm.nih.gov/42546694/
+42551220;2026;N;M | N;;Cerebro | Sangre;Revisión;;0;0;3;0;0;https://pubmed.ncbi.nlm.nih.gov/42551220/
+42580558;2026;A | N;A | N;;Cerebro;Revisión;;5;0;2;0;0;https://pubmed.ncbi.nlm.nih.gov/42580558/
+42585945;2026;A | E;A | E;;;Sin asociación;;6;2;6;1;0;https://pubmed.ncbi.nlm.nih.gov/42585945/
+42586246;2026;N;A | M | N;;;Revisión;;1;0;1;0;0;https://pubmed.ncbi.nlm.nih.gov/42586246/
+42591225;2026;E | N;A | E | M | N;DNMT1;Cerebro;Revisión | Seguimiento;;1;0;1;1;0;https://pubmed.ncbi.nlm.nih.gov/42591225/
+42594497;2026;C;C;SFRP1 | DNMT1;Pulmón;Modelo animal | Células;;0;2;1;1;6;https://pubmed.ncbi.nlm.nih.gov/42594497/
+42596852;2026;E;E;;Sangre;Seguimiento | Cohorte;;0;4;6;0;0;https://pubmed.ncbi.nlm.nih.gov/42596852/
+42624557;2026;N;N;;;Revisión;;0;1;1;1;0;https://pubmed.ncbi.nlm.nih.gov/42624557/
+42626274;2026;M;M;;Riñón;Revisión | Cohorte;;0;1;1;0;0;https://pubmed.ncbi.nlm.nih.gov/42626274/
+42636157;2026;A;A | M;;;Modelo animal;;3;0;1;0;0;https://pubmed.ncbi.nlm.nih.gov/42636157/
+42640858;2026;C;C;;;Supervivencia;;0;6;1;2;0;https://pubmed.ncbi.nlm.nih.gov/42640858/
+42658752;2026;M;M;;Sangre;Cohorte;;0;3;6;0;0;https://pubmed.ncbi.nlm.nih.gov/42658752/
+42661118;2026;N;N;;;Revisión;;0;0;1;0;0;https://pubmed.ncbi.nlm.nih.gov/42661118/
+42664808;2026;A | E;A | E;;Sangre;Cohorte;;6;2;6;0;0;https://pubmed.ncbi.nlm.nih.gov/42664808/
+42670392;2026;M;M;;Hígado;Revisión;;0;1;0;2;0;https://pubmed.ncbi.nlm.nih.gov/42670392/
+42680724;2026;M;M;;;;;0;1;3;1;0;https://pubmed.ncbi.nlm.nih.gov/42680724/
+42716407;2026;M;A | E | M;;Páncreas;Revisión;;1;1;1;1;0;https://pubmed.ncbi.nlm.nih.gov/42716407/
+42721699;2026;M;M;;;Revisión | Células;;0;1;2;0;0;https://pubmed.ncbi.nlm.nih.gov/42721699/
+42725388;2026;M;M;DNMT3A;Sangre;Cohorte | Sin asociación;;0;6;6;2;0;https://pubmed.ncbi.nlm.nih.gov/42725388/
+42728572;2026;M;C | M;;Sangre;Seguimiento | Cohorte;;0;2;5;2;0;https://pubmed.ncbi.nlm.nih.gov/42728572/
+42736515;2026;A | E;A | E;;;Supervivencia;;6;3;4;2;0;https://pubmed.ncbi.nlm.nih.gov/42736515/
+42748830;2026;M;E | M;;Sangre;Seguimiento | Casos y controles;;0;2;6;0;0;https://pubmed.ncbi.nlm.nih.gov/42748830/
+42753316;2026;M;M;;;Células;;0;1;5;2;0;https://pubmed.ncbi.nlm.nih.gov/42753316/
+42758418;2026;N;N;;Cerebro | Sangre;Cohorte;;0;5;3;0;0;https://pubmed.ncbi.nlm.nih.gov/42758418/
+42762469;2026;C;C | M;;Cerebro;Revisión;;0;0;1;1;0;https://pubmed.ncbi.nlm.nih.gov/42762469/
+42771133;2026;M;E | M;;Páncreas | Hígado;Revisión;;0;0;0;0;0;https://pubmed.ncbi.nlm.nih.gov/42771133/
+42778568;2026;M;M;;Hígado;Modelo animal;;0;0;2;1;0;https://pubmed.ncbi.nlm.nih.gov/42778568/
+42806268;2026;E;E;DNMT1 | TET2;Riñón | Sangre | Hígado;Cohorte | Modelo animal;;0;3;6;3;0;https://pubmed.ncbi.nlm.nih.gov/42806268/
+42833273;2026;M;M | N;;;;;0;0;1;0;0;https://pubmed.ncbi.nlm.nih.gov/42833273/
+42839983;2026;E | N;E | N;;;Revisión | Seguimiento;;2;1;3;1;0;https://pubmed.ncbi.nlm.nih.gov/42839983/
+42840020;2026;N;M | N;APOE;Sangre;Seguimiento;;1;1;2;0;0;https://pubmed.ncbi.nlm.nih.gov/42840020/
+42850096;2026;M;M;;;Revisión;;0;0;1;0;0;https://pubmed.ncbi.nlm.nih.gov/42850096/
+42865814;2026;M;M;;;Seguimiento | Cohorte | Ajuste por edad;;3;6;3;0;0;https://pubmed.ncbi.nlm.nih.gov/42865814/
+42869252;2026;M;M;;Sangre;Cohorte;cg23913182;0;4;5;1;2;https://pubmed.ncbi.nlm.nih.gov/42869252/
+42880844;2026;N;E | N;;Cerebro;Revisión;;0;2;1;0;0;https://pubmed.ncbi.nlm.nih.gov/42880844/
+42884657;2026;M;E | M;;Páncreas;Revisión;;0;1;1;1;0;https://pubmed.ncbi.nlm.nih.gov/42884657/
+42884663;2026;M;M;;Riñón | Sangre;Cohorte | Modelo animal;;1;3;3;1;0;https://pubmed.ncbi.nlm.nih.gov/42884663/
+42887753;2026;E;C | E | M;;;Revisión | Seguimiento | Cohorte | Células;;1;2;1;0;0;https://pubmed.ncbi.nlm.nih.gov/42887753/
+42891036;2026;N;E | M | N;;Cerebro;Revisión;;0;0;4;0;0;https://pubmed.ncbi.nlm.nih.gov/42891036/
+42900742;2026;A | M;A | M;;Riñón;Seguimiento | Cohorte;;6;5;6;0;0;https://pubmed.ncbi.nlm.nih.gov/42900742/
+42903366;2026;N;N;;Cerebro;Modelo animal;;0;1;3;0;0;https://pubmed.ncbi.nlm.nih.gov/42903366/
+42904574;2026;A | E | M | N;A | E | M | N;;Sangre;Revisión | Cohorte | Supervivencia;;6;5;6;1;0;https://pubmed.ncbi.nlm.nih.gov/42904574/
+42906334;2026;E;E | M;DNMT1;Hígado;Células;;0;0;3;0;0;https://pubmed.ncbi.nlm.nih.gov/42906334/
+42907195;2026;M;M;TXNIP;;Seguimiento | Cohorte;cg19693031 | cg26974062;0;6;6;2;3;https://pubmed.ncbi.nlm.nih.gov/42907195/
+42920517;2026;M;M;;Sangre;Seguimiento | Cohorte | Ensayo | Sin asociación;;0;6;6;2;0;https://pubmed.ncbi.nlm.nih.gov/42920517/
+42931945;2026;M;M;;Sangre;Cohorte;cg16306629 | cg21910650 | cg23643951;0;2;6;1;2;https://pubmed.ncbi.nlm.nih.gov/42931945/
+42934248;2026;M;M;;Páncreas;Revisión;;0;0;1;0;0;https://pubmed.ncbi.nlm.nih.gov/42934248/
+42939816;2026;M;M;;Riñón;Revisión;;0;0;1;2;0;https://pubmed.ncbi.nlm.nih.gov/42939816/
+42942089;2026;N;A | E | N;;Cerebro | Sangre;Revisión | Seguimiento;;1;2;2;2;0;https://pubmed.ncbi.nlm.nih.gov/42942089/
+42959478;2026;E;E;;Sangre;Cohorte;;0;3;1;1;0;https://pubmed.ncbi.nlm.nih.gov/42959478/
+42961525;2026;C;C;SFRP1;;;;1;1;3;1;6;https://pubmed.ncbi.nlm.nih.gov/42961525/
+42962429;2026;M;M;;;Modelo animal | Células;;0;1;4;1;0;https://pubmed.ncbi.nlm.nih.gov/42962429/
+42963805;2026;M;M;;Colon y recto | Sangre;Cohorte | Casos y controles | Modelo animal;;0;4;5;0;0;https://pubmed.ncbi.nlm.nih.gov/42963805/
+42977150;2026;E;E;AHRR;Sangre;;cg03636183 | cg05575921 | cg21161138 | cg23576855;1;3;4;0;2;https://pubmed.ncbi.nlm.nih.gov/42977150/
+42984902;2026;M;M;;Páncreas | Sangre;Cohorte;;0;4;3;2;0;https://pubmed.ncbi.nlm.nih.gov/42984902/
+42997004;2026;M | N;C | M | N;;Colon y recto | Cerebro;Revisión | Modelo animal | Supervivencia;;0;0;4;0;0;https://pubmed.ncbi.nlm.nih.gov/42997004/
+42998813;2026;A | E;A | E;;Sangre;Revisión | Cohorte | Sin asociación;;6;6;6;2;0;https://pubmed.ncbi.nlm.nih.gov/42998813/
+43009108;2026;A;A | E | M;;;Cohorte | Supervivencia;;6;4;6;1;0;https://pubmed.ncbi.nlm.nih.gov/43009108/
+43018660;2026;A;A | E | M | N;;;Revisión;;4;0;3;1;0;https://pubmed.ncbi.nlm.nih.gov/43018660/
+43019465;2026;A;A | M;;;Revisión;;5;1;1;1;0;https://pubmed.ncbi.nlm.nih.gov/43019465/
+43024061;2026;A;A;;;Ensayo;;6;4;4;0;0;https://pubmed.ncbi.nlm.nih.gov/43024061/
+43025653;2026;M;M;;;Modelo animal;;0;0;4;0;0;https://pubmed.ncbi.nlm.nih.gov/43025653/
+43027752;2026;N;M | N;;Cerebro;Revisión;;0;0;1;0;0;https://pubmed.ncbi.nlm.nih.gov/43027752/
+43037914;2026;A;A;;;Seguimiento;;6;1;1;0;0;https://pubmed.ncbi.nlm.nih.gov/43037914/
+43038634;2026;A;A;;;Revisión | Ensayo | Supervivencia;;6;3;4;1;0;https://pubmed.ncbi.nlm.nih.gov/43038634/
+43042945;2026;A;A;;;;;5;1;1;1;0;https://pubmed.ncbi.nlm.nih.gov/43042945/
+43043596;2026;A;A | E;;;Seguimiento | Supervivencia;;6;5;6;1;0;https://pubmed.ncbi.nlm.nih.gov/43043596/
+43050493;2026;A;A;;;Supervivencia;;6;1;3;0;0;https://pubmed.ncbi.nlm.nih.gov/43050493/
+43055727;2026;A;A;CDKN2A;Sangre;Modelo animal;;6;1;4;0;0;https://pubmed.ncbi.nlm.nih.gov/43055727/
+43057753;2026;M;M;;;Revisión;;0;0;1;1;0;https://pubmed.ncbi.nlm.nih.gov/43057753/
+43059075;2026;M;E | M;;;Cohorte;;0;4;2;1;0;https://pubmed.ncbi.nlm.nih.gov/43059075/
+43063753;2026;A | M;A | M;;;;;2;1;3;0;0;https://pubmed.ncbi.nlm.nih.gov/43063753/
+43073096;2026;A;A;;Sangre;;;3;0;1;0;0;https://pubmed.ncbi.nlm.nih.gov/43073096/
+43073515;2026;A;A;;Sangre;Revisión | Supervivencia;;6;2;4;0;0;https://pubmed.ncbi.nlm.nih.gov/43073515/
+43077766;2026;A | M;A | M;;Sangre;Seguimiento | Cohorte | Supervivencia;;6;5;6;1;0;https://pubmed.ncbi.nlm.nih.gov/43077766/
+43077945;2026;E;E;;Sangre;Modelo animal;;0;2;4;0;0;https://pubmed.ncbi.nlm.nih.gov/43077945/
+43078605;2026;A;A;;Hígado;Cohorte | Modelo animal;;6;2;4;0;0;https://pubmed.ncbi.nlm.nih.gov/43078605/
+43080346;2026;M;M;;Hígado;Modelo animal;;0;1;3;0;0;https://pubmed.ncbi.nlm.nih.gov/43080346/
+43081594;2026;M | N;M | N;;Cerebro;;;0;2;0;0;0;https://pubmed.ncbi.nlm.nih.gov/43081594/
+43084648;2026;A | M;A | M;;;Seguimiento | Cohorte;;4;3;6;0;0;https://pubmed.ncbi.nlm.nih.gov/43084648/
+43085479;2026;C | M;C | M;;Colon y recto;Revisión;;1;0;1;2;0;https://pubmed.ncbi.nlm.nih.gov/43085479/
+43085574;2026;A;A | E | M;;Sangre;Cohorte;;6;4;5;1;0;https://pubmed.ncbi.nlm.nih.gov/43085574/
+43090978;2026;M;M;;;Revisión | Seguimiento;;1;1;0;1;0;https://pubmed.ncbi.nlm.nih.gov/43090978/
+43092872;2026;A;A | M;;Ovario;Revisión | Seguimiento;;3;1;3;1;0;https://pubmed.ncbi.nlm.nih.gov/43092872/
+43092971;2026;A;A;;Sangre;Cohorte;;4;2;5;1;0;https://pubmed.ncbi.nlm.nih.gov/43092971/
+43097266;2026;A;A;;;Seguimiento;;3;0;5;0;0;https://pubmed.ncbi.nlm.nih.gov/43097266/
+43097314;2026;C;C;;;Supervivencia;;0;2;1;1;0;https://pubmed.ncbi.nlm.nih.gov/43097314/
+43101470;2026;A | N;A | N;APOE;Sangre;Sin asociación;;6;2;6;1;0;https://pubmed.ncbi.nlm.nih.gov/43101470/
+43102911;2026;A;A;ELOVL2;;Seguimiento;;3;4;3;0;0;https://pubmed.ncbi.nlm.nih.gov/43102911/
+43108115;2026;A;A;;;;;6;3;6;3;0;https://pubmed.ncbi.nlm.nih.gov/43108115/
+43110337;2026;M;M;;;Revisión;;0;0;1;0;0;https://pubmed.ncbi.nlm.nih.gov/43110337/
+43110407;2026;A;A;;Sangre;Seguimiento | Sin asociación | Ajuste por edad;;6;2;6;1;0;https://pubmed.ncbi.nlm.nih.gov/43110407/
+43111351;2026;A;A;;Sangre;Seguimiento;;5;2;5;2;0;https://pubmed.ncbi.nlm.nih.gov/43111351/
+43113148;2026;N;N;APOE;Sangre;Seguimiento | Cohorte;;1;3;1;2;0;https://pubmed.ncbi.nlm.nih.gov/43113148/
+43113600;2026;A;A;;Sangre;Sin asociación;;6;1;4;1;0;https://pubmed.ncbi.nlm.nih.gov/43113600/
+43121434;2026;A | M;A | M;;;Revisión;;6;0;1;0;0;https://pubmed.ncbi.nlm.nih.gov/43121434/
+43123245;2026;C;C;;Mama;Revisión;;0;0;1;1;0;https://pubmed.ncbi.nlm.nih.gov/43123245/
+43125741;2026;C;C;;Mama | Sangre;Modelo animal | Células;;0;4;2;2;0;https://pubmed.ncbi.nlm.nih.gov/43125741/
+43126677;2026;C;C | M;PTEN;Páncreas;Revisión | Seguimiento | Cohorte | Supervivencia;;0;2;4;1;0;https://pubmed.ncbi.nlm.nih.gov/43126677/
+43133080;2026;A;A;;;;;5;1;4;0;0;https://pubmed.ncbi.nlm.nih.gov/43133080/
+43133542;2026;E;E;;;Cohorte;;0;3;4;2;0;https://pubmed.ncbi.nlm.nih.gov/43133542/
+43135689;2026;E;C | E | M;;Próstata;;cg01543603 | cg06240200 | cg09367967 | cg20959189 | cg25670076;0;3;6;0;1;https://pubmed.ncbi.nlm.nih.gov/43135689/
+43138827;2026;C;C;;Próstata;Revisión;;0;0;3;0;0;https://pubmed.ncbi.nlm.nih.gov/43138827/
+43141555;2026;C;C;;;Revisión;;0;0;0;1;0;https://pubmed.ncbi.nlm.nih.gov/43141555/
+43143184;2026;C;C;RASSF1;Pulmón | Sangre;Seguimiento | Cohorte;;0;4;3;1;0;https://pubmed.ncbi.nlm.nih.gov/43143184/
+43144742;2026;C;C;;Pulmón;Revisión | Seguimiento;;0;2;1;0;0;https://pubmed.ncbi.nlm.nih.gov/43144742/
+43145147;2026;A | N;A | N;;Cerebro;;;3;0;0;0;0;https://pubmed.ncbi.nlm.nih.gov/43145147/
+43145511;2026;C;C;;Pulmón;Supervivencia;;0;1;6;2;0;https://pubmed.ncbi.nlm.nih.gov/43145511/
+43145573;2026;C;C;TP53 | APC | KRAS;Colon y recto;Revisión | Supervivencia;;0;2;1;1;0;https://pubmed.ncbi.nlm.nih.gov/43145573/
+43146141;2026;C;C;;Vejiga;Seguimiento;;0;5;2;1;0;https://pubmed.ncbi.nlm.nih.gov/43146141/
+43148648;2026;C;C | M;;Hígado;Modelo animal;;0;4;6;1;0;https://pubmed.ncbi.nlm.nih.gov/43148648/
+43148900;2026;N;N;;;Revisión | Supervivencia;;0;1;5;0;0;https://pubmed.ncbi.nlm.nih.gov/43148900/
+43152942;2026;C;C | M;;Colon y recto;Revisión;;0;2;1;0;0;https://pubmed.ncbi.nlm.nih.gov/43152942/
+43154050;2026;A;A | E;;;Seguimiento;;6;6;6;2;0;https://pubmed.ncbi.nlm.nih.gov/43154050/
+43154542;2026;A;A;;;;;6;0;1;0;0;https://pubmed.ncbi.nlm.nih.gov/43154542/
+43157079;2026;A;A;;;Revisión | Seguimiento;;3;0;2;1;0;https://pubmed.ncbi.nlm.nih.gov/43157079/
+43159403;2026;A;A;;;Seguimiento;;6;1;6;2;0;https://pubmed.ncbi.nlm.nih.gov/43159403/
+43160171;2026;C;C;;;Modelo animal;;0;0;0;1;0;https://pubmed.ncbi.nlm.nih.gov/43160171/
+43160338;2026;C;C | M;;Mama;Revisión | Seguimiento | Modelo animal | Células;;1;1;1;1;0;https://pubmed.ncbi.nlm.nih.gov/43160338/
+43160359;2026;A;A | E;;Riñón | Hígado;Sin asociación;;2;1;6;0;0;https://pubmed.ncbi.nlm.nih.gov/43160359/
+43160425;2026;A;A | E | M;;Sangre;Seguimiento | Ajuste por edad | Supervivencia;;6;3;6;0;0;https://pubmed.ncbi.nlm.nih.gov/43160425/
+43166222;2026;C;C;BRCA1;Mama | Próstata;Revisión;;0;0;2;0;0;https://pubmed.ncbi.nlm.nih.gov/43166222/
+43167443;2026;C;C | E;;Cabeza y cuello;Revisión;;0;0;1;1;0;https://pubmed.ncbi.nlm.nih.gov/43167443/
+43167495;2026;A | N;A | N;;Cerebro | Sangre;Cohorte;;6;3;3;0;0;https://pubmed.ncbi.nlm.nih.gov/43167495/
+43171531;2026;C;C;;;;;0;3;2;1;0;https://pubmed.ncbi.nlm.nih.gov/43171531/
+43171789;2026;C;C | M;;;Revisión;;0;0;0;2;0;https://pubmed.ncbi.nlm.nih.gov/43171789/
+43172377;2026;A | E;A | E;;Sangre;Cohorte;;6;3;6;1;0;https://pubmed.ncbi.nlm.nih.gov/43172377/
+43173290;2026;A;A;;;;;5;0;1;0;0;https://pubmed.ncbi.nlm.nih.gov/43173290/
+43173435;2026;C;C;;;Cohorte;;0;6;2;0;0;https://pubmed.ncbi.nlm.nih.gov/43173435/
+43173910;2026;C;C;;;;;0;3;6;0;0;https://pubmed.ncbi.nlm.nih.gov/43173910/
+43174932;2026;C | M;C | M;;Mama;Revisión;;0;0;3;1;0;https://pubmed.ncbi.nlm.nih.gov/43174932/
+43180065;2026;A;A | M;;;Modelo animal | Células;;4;1;3;0;0;https://pubmed.ncbi.nlm.nih.gov/43180065/
+43180824;2026;C;C | N;MGMT;Cerebro | Sangre;Revisión;;0;1;3;0;0;https://pubmed.ncbi.nlm.nih.gov/43180824/
+43181370;2026;C;C;;Sangre | Hígado;Cohorte | Modelo animal | Supervivencia;;0;5;5;2;0;https://pubmed.ncbi.nlm.nih.gov/43181370/
+43181565;2026;C | M;C | M;;;Supervivencia;;0;1;2;2;0;https://pubmed.ncbi.nlm.nih.gov/43181565/
+43181908;2026;M;M;;Pulmón | Sangre;Cohorte;cg02586212;0;5;5;0;1;https://pubmed.ncbi.nlm.nih.gov/43181908/
+43181974;2026;M;M;;Riñón | Sangre;Revisión | Seguimiento;;1;0;1;0;0;https://pubmed.ncbi.nlm.nih.gov/43181974/
+43187488;2026;A;A;;Sangre;Sin asociación | Ajuste por edad;;6;3;6;1;0;https://pubmed.ncbi.nlm.nih.gov/43187488/
+43189795;2026;M;M;;;Revisión;;0;0;3;0;0;https://pubmed.ncbi.nlm.nih.gov/43189795/
+43191123;2026;C;C;;;;;0;2;2;1;0;https://pubmed.ncbi.nlm.nih.gov/43191123/
+43191500;2026;A;A | M | N;;;Revisión;;4;0;0;1;0;https://pubmed.ncbi.nlm.nih.gov/43191500/
+43191503;2026;;A;;;Revisión | Seguimiento | Supervivencia;;6;0;0;1;0;https://pubmed.ncbi.nlm.nih.gov/43191503/
+43192517;2026;C;C;;Mama;Revisión;;0;0;1;1;0;https://pubmed.ncbi.nlm.nih.gov/43192517/
+43193796;2026;A;A | N;;;Cohorte | Ensayo | Supervivencia;;4;4;3;0;0;https://pubmed.ncbi.nlm.nih.gov/43193796/
+43194676;2026;C;C | M;;Hígado;;;0;0;1;0;0;https://pubmed.ncbi.nlm.nih.gov/43194676/
+43195506;2026;C;C | M;;;Revisión;;0;0;3;0;0;https://pubmed.ncbi.nlm.nih.gov/43195506/
+43198476;2026;A;A | M;;Sangre;Cohorte | Supervivencia;;6;2;5;0;0;https://pubmed.ncbi.nlm.nih.gov/43198476/
+43198723;2026;A;A | E;;Sangre;Sin asociación;;5;3;5;1;0;https://pubmed.ncbi.nlm.nih.gov/43198723/
+43198863;2026;E;A | E;;;Cohorte;;1;4;6;0;0;https://pubmed.ncbi.nlm.nih.gov/43198863/
+43199614;2026;A | N;A | N;;Cerebro | Sangre;;;4;0;2;1;0;https://pubmed.ncbi.nlm.nih.gov/43199614/
+43202939;2026;C;C;;;Sin asociación;;0;6;6;2;0;https://pubmed.ncbi.nlm.nih.gov/43202939/
+43205210;2026;C;C;KRAS;;Revisión | Cohorte;;0;5;3;2;0;https://pubmed.ncbi.nlm.nih.gov/43205210/
+43206346;2026;A;A | E;;;Revisión;;2;0;0;0;0;https://pubmed.ncbi.nlm.nih.gov/43206346/
+43210648;2026;C;C;;;Revisión;;0;2;0;0;0;https://pubmed.ncbi.nlm.nih.gov/43210648/
+43210970;2026;C;C;;;Revisión;;0;2;2;0;0;https://pubmed.ncbi.nlm.nih.gov/43210970/
+43211459;2026;C;C;;Colon y recto;Cohorte | Células;;0;5;5;4;0;https://pubmed.ncbi.nlm.nih.gov/43211459/
+43212589;2026;C | M;C | M;DNMT3B;;Células;;0;2;2;2;0;https://pubmed.ncbi.nlm.nih.gov/43212589/
+43212624;2026;M;A | M;APC;;Revisión;;6;0;3;1;0;https://pubmed.ncbi.nlm.nih.gov/43212624/
+43214763;2026;C | M;C | M;TET2;;;;0;0;3;2;0;https://pubmed.ncbi.nlm.nih.gov/43214763/
+43215852;2026;;A | N;;Cerebro | Sangre;Seguimiento | Cohorte | Sin asociación | Ajuste por edad;;6;6;5;2;0;https://pubmed.ncbi.nlm.nih.gov/43215852/
+43216377;2026;C;C | E;MLH1;Colon y recto;Revisión | Cohorte;;0;1;1;1;0;https://pubmed.ncbi.nlm.nih.gov/43216377/
+39998604;2025;N;A | N;;Sangre;;;0;5;4;0;0;https://pubmed.ncbi.nlm.nih.gov/39998604/
+40141826;2025;C;C;TMEFF2;Colon y recto;Revisión;;1;1;2;0;1;https://pubmed.ncbi.nlm.nih.gov/40141826/
+40154213;2025;C;C;SFRP1;Páncreas;Revisión | Seguimiento | Supervivencia;;0;3;6;1;2;https://pubmed.ncbi.nlm.nih.gov/40154213/
+40402271;2025;C;C;SFRP1 | APC | KRAS;Colon y recto | Sangre;Revisión;;1;2;1;1;1;https://pubmed.ncbi.nlm.nih.gov/40402271/
+40521787;2025;;C;SFRP1;Colon y recto;Revisión;;0;6;4;0;3;https://pubmed.ncbi.nlm.nih.gov/40521787/
+40770193;2025;C;C;SFRP1;Cerebro;Cohorte | Modelo animal | Supervivencia;;0;4;1;1;2;https://pubmed.ncbi.nlm.nih.gov/40770193/
+41184364;2025;N;A | N;;Sangre;Seguimiento;;2;2;5;0;0;https://pubmed.ncbi.nlm.nih.gov/41184364/
+38509701;2024;C;C;SFRP1;;Casos y controles | Ajuste por edad;;2;4;4;1;2;https://pubmed.ncbi.nlm.nih.gov/38509701/
+38677505;2024;C;C;SFRP1;Mama;Modelo animal | Células;;0;0;2;0;3;https://pubmed.ncbi.nlm.nih.gov/38677505/
+38814866;2024;C;C;SFRP1;Pulmón;Modelo animal | Células;;0;2;1;0;2;https://pubmed.ncbi.nlm.nih.gov/38814866/
+39177846;2024;N;N;APOE;Cerebro;;;0;1;6;0;0;https://pubmed.ncbi.nlm.nih.gov/39177846/
+39308542;2024;C;C;SFRP1 | ELOVL2;Colon y recto | Sangre;Revisión;;0;3;1;0;1;https://pubmed.ncbi.nlm.nih.gov/39308542/
+39729237;2024;C;C;SFRP1;Colon y recto;Supervivencia;;0;4;5;0;6;https://pubmed.ncbi.nlm.nih.gov/39729237/
+36650131;2023;;C;SFRP1;;Modelo animal;;0;2;5;0;2;https://pubmed.ncbi.nlm.nih.gov/36650131/
+36765639;2023;C;C;SFRP1;Páncreas | Sangre;Cohorte | Células | Supervivencia;;0;3;6;1;6;https://pubmed.ncbi.nlm.nih.gov/36765639/
+37024992;2023;;A;SFRP1;;;;1;2;1;2;1;https://pubmed.ncbi.nlm.nih.gov/37024992/
+37230892;2023;C;C;SFRP1;Páncreas | Sangre;Supervivencia;;0;6;6;0;6;https://pubmed.ncbi.nlm.nih.gov/37230892/
+37417299;2023;C;C;SFRP1;Ovario;Células;;0;5;4;1;5;https://pubmed.ncbi.nlm.nih.gov/37417299/
+37481552;2023;C;C;SFRP1;Páncreas | Sangre;Seguimiento | Supervivencia;;1;6;4;0;1;https://pubmed.ncbi.nlm.nih.gov/37481552/
+37549258;2023;C;C;SFRP1 | PTEN;Mama;;;0;1;1;2;2;https://pubmed.ncbi.nlm.nih.gov/37549258/
+37771911;2023;C;C;SFRP1;Mama;Células;;0;0;3;1;2;https://pubmed.ncbi.nlm.nih.gov/37771911/
+38050190;2023;;C;SFRP1 | DNMT3A;;Modelo animal;;0;3;5;0;5;https://pubmed.ncbi.nlm.nih.gov/38050190/
+38062093;2023;C;C;SFRP1 | RASSF1 | GSTP1;Hígado;Cohorte;;0;4;3;0;1;https://pubmed.ncbi.nlm.nih.gov/38062093/
+35187756;2022;C;C;SFRP1;Cabeza y cuello;Cohorte | Supervivencia;;0;6;4;0;1;https://pubmed.ncbi.nlm.nih.gov/35187756/
+35400167;2022;C;C;SFRP1;;;;0;0;0;0;6;https://pubmed.ncbi.nlm.nih.gov/35400167/
+35446002;2022;C;C;SFRP1 | DNMT1;Cerebro;;;0;1;0;0;6;https://pubmed.ncbi.nlm.nih.gov/35446002/
+35477541;2022;C;C;SFRP1 | MGMT | CDKN2A | APC | MLH1;Colon y recto;;;0;0;1;0;1;https://pubmed.ncbi.nlm.nih.gov/35477541/
+35657114;2022;;C;SFRP1 | DNMT1;;;;0;3;4;0;6;https://pubmed.ncbi.nlm.nih.gov/35657114/
+35795672;2022;;C;SFRP1;;Revisión;;0;0;1;0;6;https://pubmed.ncbi.nlm.nih.gov/35795672/
+35860691;2022;C;C;SFRP1 | DNMT3A;Pulmón;Modelo animal | Células | Supervivencia;;0;1;4;1;5;https://pubmed.ncbi.nlm.nih.gov/35860691/
+36368958;2022;;C;SFRP1;Hígado;Células | Supervivencia;;0;5;5;1;6;https://pubmed.ncbi.nlm.nih.gov/36368958/
+36376170;2022;C;C;TMEFF2 | RASSF1;Vejiga;Revisión | Supervivencia;;1;6;5;0;1;https://pubmed.ncbi.nlm.nih.gov/36376170/
+36455002;2022;C;C;SFRP1;Riñón;Cohorte;;0;3;5;0;1;https://pubmed.ncbi.nlm.nih.gov/36455002/
+33504902;2021;C;C;TMEFF2;Colon y recto;;;0;6;2;0;1;https://pubmed.ncbi.nlm.nih.gov/33504902/
+33663520;2021;C;C;TMEFF2 | TP53;Cerebro;Cohorte | Supervivencia;;0;4;6;0;6;https://pubmed.ncbi.nlm.nih.gov/33663520/
+33850637;2021;C;C;TMEFF2;Próstata;Modelo animal | Supervivencia;;0;0;1;0;2;https://pubmed.ncbi.nlm.nih.gov/33850637/
+33947447;2021;C;C;SFRP1 | RASSF1;Riñón;Revisión | Seguimiento | Cohorte | Supervivencia;;1;4;2;0;2;https://pubmed.ncbi.nlm.nih.gov/33947447/
+34016745;2021;C;C;SFRP1;;Células | Supervivencia;;0;5;4;0;3;https://pubmed.ncbi.nlm.nih.gov/34016745/
+34082107;2021;C;C;SFRP1 | MGMT | CDKN2A | APC | RASSF1;;Revisión;;0;6;1;1;2;https://pubmed.ncbi.nlm.nih.gov/34082107/
+34205081;2021;C;C;SFRP1;;Supervivencia;;0;5;6;0;3;https://pubmed.ncbi.nlm.nih.gov/34205081/
+34277443;2021;C;C;SFRP1 | TMEFF2 | KRAS;Colon y recto;;;0;4;0;0;2;https://pubmed.ncbi.nlm.nih.gov/34277443/
+34617573;2021;C;C;SFRP1;Colon y recto;Células;;0;2;4;2;4;https://pubmed.ncbi.nlm.nih.gov/34617573/
+34675538;2021;C;C;SFRP1;Riñón;Supervivencia;;0;5;4;1;3;https://pubmed.ncbi.nlm.nih.gov/34675538/
+34681943;2021;C | N;C | N;SFRP1;Cerebro | Sangre;Células;;0;2;1;0;1;https://pubmed.ncbi.nlm.nih.gov/34681943/
+34698107;2021;C;C;TMEFF2;Colon y recto | Hígado;;;0;3;1;1;1;https://pubmed.ncbi.nlm.nih.gov/34698107/
+34778370;2021;C;C;SFRP1 | RASSF1;Sangre | Ovario;Supervivencia;;0;6;3;1;1;https://pubmed.ncbi.nlm.nih.gov/34778370/
+34786085;2021;C;C;SFRP1;Colon y recto;Supervivencia;;0;4;1;0;2;https://pubmed.ncbi.nlm.nih.gov/34786085/
+31882476;2020;C;C;SFRP1 | MGMT | BRCA1 | RASSF1;Mama | Colon y recto;Células;;0;1;3;0;1;https://pubmed.ncbi.nlm.nih.gov/31882476/
+31959227;2020;C;C;SFRP1;Mama;Cohorte | Supervivencia;;0;4;6;2;2;https://pubmed.ncbi.nlm.nih.gov/31959227/
+32007530;2020;;C;SFRP1;Colon y recto;;;0;5;1;0;2;https://pubmed.ncbi.nlm.nih.gov/32007530/
+32019290;2020;C;C | E;SFRP1;Colon y recto;;;0;6;3;0;2;https://pubmed.ncbi.nlm.nih.gov/32019290/
+32074995;2020;C;C;SFRP1;;Revisión;;0;0;0;0;6;https://pubmed.ncbi.nlm.nih.gov/32074995/
+32189106;2020;;C;SFRP1;Hígado;Células;;1;3;4;2;6;https://pubmed.ncbi.nlm.nih.gov/32189106/
+32456486;2020;;C;SFRP1 | TP53;Colon y recto;Seguimiento;;1;6;5;1;1;https://pubmed.ncbi.nlm.nih.gov/32456486/
+32564237;2020;C | E;C | E;SFRP1;Pulmón;;;0;4;2;0;1;https://pubmed.ncbi.nlm.nih.gov/32564237/
+32749195;2020;C | M;C | M;SFRP1;Mama;;;0;3;6;0;2;https://pubmed.ncbi.nlm.nih.gov/32749195/
+32783304;2020;C;C | N;SFRP1 | MGMT | RASSF1;Cerebro;;;1;6;5;0;2;https://pubmed.ncbi.nlm.nih.gov/32783304/
+33155881;2020;;C;SFRP1;Colon y recto;;;0;0;0;0;3;https://pubmed.ncbi.nlm.nih.gov/33155881/
+33178340;2020;C;C;SFRP1;Colon y recto;Células;;0;1;2;1;6;https://pubmed.ncbi.nlm.nih.gov/33178340/
+33226516;2020;;C | E;SFRP1 | DNMT1;Cabeza y cuello;;;0;2;4;0;3;https://pubmed.ncbi.nlm.nih.gov/33226516/
+33230782;2020;C;C;SFRP1 | APC | PTEN;;;;0;1;3;2;6;https://pubmed.ncbi.nlm.nih.gov/33230782/
+33238230;2020;C;C | N;SFRP1 | MGMT | DNMT3B;Cerebro | Sangre;;;0;5;1;1;1;https://pubmed.ncbi.nlm.nih.gov/33238230/
+33371267;2020;C;C | M | N;TMEFF2;Mama | Próstata | Colon y recto | Cerebro;Revisión | Supervivencia;;0;1;2;0;6;https://pubmed.ncbi.nlm.nih.gov/33371267/
+35025334;2020;C;C | E;TMEFF2 | CDKN2A | APC | RASSF1;Pulmón;Sin asociación;;1;4;4;0;1;https://pubmed.ncbi.nlm.nih.gov/35025334/
+30770859;2019;C;C;SFRP1;;Revisión;;0;0;0;1;1;https://pubmed.ncbi.nlm.nih.gov/30770859/
+31046485;2019;C;C;SFRP1 | TP53 | APC | KRAS;Colon y recto;Revisión;;0;4;0;1;1;https://pubmed.ncbi.nlm.nih.gov/31046485/
+31097151;2019;C;C;SFRP1;Colon y recto;Revisión;;0;4;2;0;1;https://pubmed.ncbi.nlm.nih.gov/31097151/
+31128064;2019;C;C;SFRP1;Colon y recto;Supervivencia;;0;2;6;1;6;https://pubmed.ncbi.nlm.nih.gov/31128064/
+31327245;2019;C;C;SFRP1 | APC | KRAS;Colon y recto | Sangre;Revisión | Supervivencia;;0;5;2;1;1;https://pubmed.ncbi.nlm.nih.gov/31327245/
+31516566;2019;C;C;SFRP1;Colon y recto | Hígado;Revisión;;0;3;5;0;2;https://pubmed.ncbi.nlm.nih.gov/31516566/
+31524773;2019;C;C;SFRP1;Colon y recto | Sangre;;;0;3;3;0;6;https://pubmed.ncbi.nlm.nih.gov/31524773/
+31770484;2019;C;C;SFRP1;Ovario;Modelo animal | Células;;0;6;2;1;6;https://pubmed.ncbi.nlm.nih.gov/31770484/
+31772678;2019;C;C;SFRP1 | APC | RASSF1 | GSTP1;Hígado;Revisión | Casos y controles;;0;3;5;1;1;https://pubmed.ncbi.nlm.nih.gov/31772678/
+31830937;2019;C;C;SFRP1;Colon y recto;Supervivencia;;0;6;6;1;6;https://pubmed.ncbi.nlm.nih.gov/31830937/
+32181765;2019;C;C;SFRP1;Colon y recto | Sangre;Revisión;;0;4;3;0;1;https://pubmed.ncbi.nlm.nih.gov/32181765/
+29374860;2018;C;C;SFRP1;Colon y recto | Sangre;;;0;6;2;3;1;https://pubmed.ncbi.nlm.nih.gov/29374860/
+29507645;2018;C;C;SFRP1 | DNMT1;Hígado;Supervivencia;;0;2;3;0;1;https://pubmed.ncbi.nlm.nih.gov/29507645/
+29516551;2018;C;C;SFRP1 | RASSF1;Hígado;Supervivencia;;0;5;3;0;1;https://pubmed.ncbi.nlm.nih.gov/29516551/
+29524208;2018;C;C;SFRP1;Colon y recto;Modelo animal;;0;1;3;0;1;https://pubmed.ncbi.nlm.nih.gov/29524208/
+29587736;2018;C;C;TMEFF2 | RASSF1;Vejiga | Riñón;Supervivencia;;0;3;5;0;1;https://pubmed.ncbi.nlm.nih.gov/29587736/
+29601907;2018;C;C;SFRP1;Colon y recto | Hígado;Células;;0;1;2;0;3;https://pubmed.ncbi.nlm.nih.gov/29601907/
+29706459;2018;C;C;TMEFF2 | BRCA1 | RASSF1;Vejiga;Seguimiento;;0;5;1;0;3;https://pubmed.ncbi.nlm.nih.gov/29706459/
+29731501;2018;C;C;SFRP1;Riñón;Revisión;;0;6;6;2;4;https://pubmed.ncbi.nlm.nih.gov/29731501/
+29735783;2018;C;C;SFRP1 | TP53;Sangre | Hígado;Células;;0;1;1;1;1;https://pubmed.ncbi.nlm.nih.gov/29735783/
+29854012;2018;C;C;TMEFF2;Vejiga;Seguimiento;;0;6;6;0;1;https://pubmed.ncbi.nlm.nih.gov/29854012/
+30006924;2018;C;C;SFRP1;Pulmón;Modelo animal;;0;1;2;0;1;https://pubmed.ncbi.nlm.nih.gov/30006924/
+30024936;2018;C;C;SFRP1;Colon y recto;Revisión;;0;4;2;0;2;https://pubmed.ncbi.nlm.nih.gov/30024936/
+30119689;2018;;C;SFRP1;;Modelo animal;;0;0;3;0;3;https://pubmed.ncbi.nlm.nih.gov/30119689/
+30255827;2018;C;C | E;SFRP1;Colon y recto;Supervivencia;;0;2;3;0;1;https://pubmed.ncbi.nlm.nih.gov/30255827/
+30264476;2018;C;C;SFRP1 | RASSF1;;Revisión;;0;0;3;0;1;https://pubmed.ncbi.nlm.nih.gov/30264476/
+30368728;2018;C;C;SFRP1;Colon y recto;Células;;0;4;6;1;6;https://pubmed.ncbi.nlm.nih.gov/30368728/
+30473377;2018;C;C;SFRP1;Colon y recto;Seguimiento | Cohorte;;0;3;5;0;1;https://pubmed.ncbi.nlm.nih.gov/30473377/
+30576962;2018;C;C;SFRP1 | RASSF1;;;;1;5;6;1;4;https://pubmed.ncbi.nlm.nih.gov/30576962/
+30578081;2018;;C;SFRP1 | CDKN2A | KRAS;Colon y recto;;;2;1;6;1;1;https://pubmed.ncbi.nlm.nih.gov/30578081/
+30584358;2018;C;C | E;TMEFF2;Vejiga | Riñón;Supervivencia;;1;6;6;0;1;https://pubmed.ncbi.nlm.nih.gov/30584358/

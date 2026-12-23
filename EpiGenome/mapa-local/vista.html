@@ -1,0 +1,47 @@
+<!doctype html><html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer"><title>Mapa de metilación · EpiGenome</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#173643;background:#f2f6f7;font:16px/1.55 system-ui}main{max-width:1160px;padding:28px 4%;margin:auto}header{display:flex;justify-content:space-between;font-size:13px;letter-spacing:1.4px;color:#28675e;border-bottom:1px solid #bdcdcf;padding-bottom:14px}
+h1,h2{font:normal clamp(30px,4vw,52px)/1.1 Georgia;margin:24px 0 12px}h2{font-size:26px;margin:0 0 8px}p{max-width:85ch}section,article{background:white;padding:20px;border:1px solid #d4e0e2;border-radius:18px}section{margin:24px 0}#cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}article p{margin:12px 0}button,select{font:inherit;border:1px solid #b1c8cc;border-radius:10px;background:white;padding:8px 12px;color:#154652;margin:3px 0}button{cursor:pointer}button:hover,button[aria-pressed=true]{background:#173643;color:white}a{color:#056952;text-underline-offset:3px}small{display:block;color:#445c68;font-size:14px}#graph{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px 0;align-items:center;margin:20px 0}#graph b{text-align:center;font-size:17px}#graph button{font-size:14px;font-weight:600;margin:0;min-height:51px;border-width:2px}#graph div{display:flex;align-items:center}#graph div:nth-child(3n+1):after,#graph div:nth-child(3n):before{content:'';width:20%;border-top:2px solid #91aaaf}#graph div button{flex:1}#graph span{text-align:center;border:1px solid #d3dfe3;border-radius:30px;padding:7px 0;background:#f3f7fa;font-weight:600}#graph .y{border-color:#148364;background:#e0f5eb;color:#0d604b}#graph .n{border-color:#b47627;background:#fff2dd;color:#764806}#graph .u{border-style:dashed}#graph button[aria-pressed=true]{outline:3px solid #3257ae;outline-offset:2px}#graph .off{opacity:.45}label,output{display:inline-block;margin:4px 12px 4px 0}output{font-weight:600}article strong{color:#19685d}footer{margin:24px 0}
+@media(max-width:680px){main{padding:16px 12px}section{padding:12px}#cards{grid-template-columns:1fr}#graph button{padding:5px 2px;font-size:12px}#graph span{font-size:13px}header{letter-spacing:0}#graph b{font-size:14px}#graph div:nth-child(3n+1):after,#graph div:nth-child(3n):before{width:8%}select{font-size:15px}}
+@media print{article,section{break-inside:avoid}#cards{display:block}article{margin-bottom:8px}}
+</style>
+<main><header><b>EPIGENOME　/　04</b><span>21 DIC 2026 · X1</span></header>
+<h1>Metilación y edad en cuatro órganos</h1>
+<p>@resumen</p>
+<section><h2>Relación con la edad cronológica</h2>
+<small>Elige una conexión para ver las muestras y los resultados. Las líneas unen cada gen con el órgano estudiado. No indican causalidad.</small>
+<div id="graph"></div>
+<small>En estómago, la señal de SFRP1 procede de sangre y suero. «Sin contraste» indica que las fichas no aportan una prueba directa por edad. «No significativa» indica que sí se hizo la comparación.</small></section>
+<label>Gen <select id="gene"><option value="">Ambos</option><option>SFRP1</option><option>TMEFF2</option></select></label>
+<label>Órgano <select id="organ"><option value="">Todos</option><option>Colon</option><option>Estómago</option><option>Esófago</option><option>Pulmón</option></select></label>
+<button id="all">Mostrar todo</button> <output aria-live="polite"></output>
+<div id="cards"></div>
+<footer>Comparación exploratoria de agregados humanos. TMEFF2 también figura como HPP1. Los niveles de metilación y las frecuencias de muestras positivas tienen denominadores diferentes. No se combinaron estudios ni se midió edad biológica. Falta replicación en los mismos sitios CpG y tejidos.</footer></main>
+<script>
+const data=@datos;
+const get=s=>document.querySelector(s),gene=get('#gene'),organ=get('#organ'),graph=get('#graph'),cards=get('#cards');
+function add(parent,tag,txt){let el=document.createElement(tag);el.textContent=txt;parent.append(el);return el}
+const genes=['SFRP1','TMEFF2'];
+for(const t of ['SFRP1','Órgano','TMEFF2'])add(graph,'b',t);
+for(const o of ['Colon','Estómago','Esófago','Pulmón']){
+ for(const g of genes){
+ if(g===genes[1])add(graph,'span',o);
+ const a=data.find(r=>r[0]===g&&r[1]===o)[3];
+ const b=add(add(graph,'div',''),'button',a==='Positiva'&&o==='Estómago'?'Positiva en sangre':a);
+ b.className=a==='Positiva'?'y':a==='Sin contraste'?'u':'n';
+ b.dataset.g=g;b.dataset.o=o;b.setAttribute('aria-label',g+' · '+o+' · '+b.textContent);
+ b.onclick=()=>{gene.value=g;organ.value=o;render()}
+ }}
+function render(){
+ const match=(g,o)=>(!gene.value||g===gene.value)&&(!organ.value||o===organ.value);
+ for(const b of graph.querySelectorAll('button')){
+ const yes=match(b.dataset.g,b.dataset.o);b.parentElement.classList.toggle('off',!yes);
+ b.setAttribute('aria-pressed',String(!!(yes&&gene.value&&organ.value)))}
+ const rows=data.filter(r=>match(r[0],r[1]));cards.replaceChildren();
+ get('output').textContent=rows.length+' ficha'+(rows.length===1?'':'s')+' · '+new Set(rows.map(r=>r[5])).size+' fuente'+(new Set(rows.map(r=>r[5])).size===1?'':'s');
+ for(const [g,o,m,a,s,k,url] of rows){
+ const art=add(cards,'article','');add(art,'strong',g+' · '+o);add(art,'small',m+' / Edad · '+a);add(art,'p',s);
+ const link=add(art,'a','Fuente '+k+' ↗');link.href=url;link.rel='noreferrer';link.target='_blank'}
+}
+gene.onchange=organ.onchange=render;get('#all').onclick=()=>{gene.value=organ.value='';render()};render()
+</script></html>

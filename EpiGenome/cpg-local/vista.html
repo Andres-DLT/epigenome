@@ -1,0 +1,46 @@
+<!doctype html><html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer"><title>EpiGenome · Explorador CpG</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f7f6;color:#152f3a;font:16px/1.55 system-ui}main{max-width:1080px;margin:auto;padding:25px 4%}header{font:600 13px system-ui;color:#0a695b;letter-spacing:1.3px;border-bottom:1px solid #bfd2ce;padding:10px 0 16px}h1,h2{font:normal clamp(32px,5vw,54px)/1.06 Georgia;margin:28px 0 12px}h2{font-size:28px}p{max-width:85ch}section{background:white;padding:18px;border:1px solid #d5e2df;border-radius:16px;margin:20px 0}section h2{margin:0 0 12px}button,select,input{font:inherit;border:1px solid #bdccce;background:white;color:#1b4654;max-width:100%;border-radius:9px;padding:8px 10px;margin:3px}button{cursor:pointer}button[aria-pressed=true]{background:#104f51;color:white}a{color:#076658}small{display:block;color:#475f67;margin:8px 0}#scale{font-weight:600;color:#395960}.row{display:grid;grid-template-columns:1fr 2fr 1.2fr;align-items:center;gap:16px;border-top:1px solid #dbe4e4;padding:15px 0;font-variant-numeric:tabular-nums}.row small{margin:1px 0}.bar{display:flex;align-items:center;gap:8px;font-size:14px}.bar i{height:10px;border-radius:0 3px 3px 0}.tag{font:14px ui-monospace,monospace;display:inline-block;padding:6px;margin:3px;background:#e3f1ec;color:#175749;border-radius:5px}.hit{font-weight:650;color:#006756}#dots{margin:15px 0}.subtitle{color:#53717b;font-size:14px}output{display:block;margin:7px}label{display:inline-block}
+@media(max-width:670px){main{padding:15px 12px}section{padding:12px}.row{grid-template-columns:1fr 1fr;gap:7px}.pair{grid-row:2;grid-column:1/-1}.stat{text-align:right;font-size:14px}button,select,input{font-size:14px;margin:2px}header{font-size:11px}.tag{font-size:13px}}
+</style><main><header>EPIGENOME　 /　 FASE 05　 ·　 TCGA</header>
+<h1>Metilación del promotor y edad</h1><p>@INTRO</p>
+<section><button aria-pressed="true" id="tum">Normal y tumor</button><button id="age" aria-pressed="false">Edades en tumor</button>
+<label>Gen <select id="gene"><option value="">Ambos</option><option>SFRP1</option><option>TMEFF2</option></select></label>
+<div id="scale"></div><small>Beta mediana de 0 a 1 · La primera barra indica el grupo inicial y la segunda el final. El enlace de cada fila abre UALCAN.</small>
+<div id="rows"></div><small>El filtro usa p &lt; 0,00833 por pregunta. Las pruebas publicadas comparan medias. Una p pequeña puede acompañar diferencias mínimas de medianas.</small></section>
+<section><h2>Sondas comunes</h2><p>18 de SFRP1 y 5 de TMEFF2 en mama, próstata y vejiga. También figuran en colon. El selector de gen se aplica a ambas secciones.</p>
+<input id="search" aria-label="Buscar sonda" placeholder="Buscar cg04255616"><output aria-live="polite"></output><div id="dots"></div>
+<small>TSS200 y TSS1500 agrupan regiones por su proximidad al inicio de la transcripción. La lista identifica qué se midió, sin asignar valores del promotor a sondas individuales.</small></section>
+<h2>Cómo interpretar las diferencias</h2><p>@METODO</p><p>@LIMITE</p><p class="subtitle">UALCAN · Corte del 21 de diciembre de 2026 · Elaboración local, solo agregados</p></main>
+<script>
+const [data,probes]=@DATOS;
+const $=s=>document.querySelector(s),gen=$('#gene'),tum=$('#tum'),age=$('#age'),search=$('#search')
+function add(p,t,x,c){const e=document.createElement(t);e.textContent=x;if(c)e.className=c;p.append(e);return e}
+const fmt=x=>x.toFixed(3).replace('.',',')
+let q='Tumor';
+function render(){
+ tum.setAttribute('aria-pressed',q==='Tumor');age.setAttribute('aria-pressed',q==='Edad')
+ $('#scale').textContent=q==='Edad'?'A · 41–60 años    /    B · 61–80 años':'A · Tejido normal    /    B · Tumor primario'
+ const r=$('#rows');r.replaceChildren()
+ for(const [o,g,k,n,m,h,v,d,p,f,url] of data){
+  if(q!==k||gen.value&&gen.value!==g)continue
+  const el=add(r,'div','','row'),head=add(el,'div',''),link=add(head,'a',o+' ↗');link.href=url;link.target='_blank';link.rel='noreferrer'
+  add(head,'small',g);add(head,'small','n = '+n+' / '+h)
+  const pair=add(el,'div','','pair')
+  for(const [label,x,color] of [['A',m,'#788999'],['B',v,'#128272']]){
+    const bar=add(pair,'div',label,'bar'); const i=add(bar,'i','');i.style.width=(x*75)+'%';i.style.background=color;add(bar,'span',fmt(x))}
+  const stat=add(el,'div','Δ '+(d>0?'+':'')+fmt(d),'stat')
+  add(stat,'small',p.startsWith('<')?'p < '+p.slice(1):'p = '+Number(p).toPrecision(3).replace('.',','))
+  add(stat,'div',f==='Sí'?'Pasa el filtro':f==='No'?'No supera el filtro':'Referencia',f==='Sí'?'hit':'subtitle')
+ }
+ const list=$('#dots');list.replaceChildren();let count=0
+ for(const g of ['SFRP1','TMEFF2'])for(const t of ['TSS200','TSS1500']){
+  const sel=probes.filter(x=>x[0]===g&&x[2]===t&&(!gen.value||gen.value===g)&&x[1].includes(search.value.trim().toLowerCase()))
+  if(!sel.length)continue
+  add(list,'strong',g+' · '+t+' ('+sel.length+')');const group=add(list,'p','')
+  for(const x of sel)add(group,'span',x[1],'tag');count+=sel.length
+ }
+ $('output').textContent=count+' de 23 sondas'
+}
+tum.onclick=()=>{q='Tumor';render()};age.onclick=()=>{q='Edad';render()};gen.onchange=search.oninput=render;render()
+</script></html>

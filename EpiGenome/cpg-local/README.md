@@ -1,0 +1,4 @@
+# Reproducir el corte local
+Desde LABORATORIO ejecutar Edicion/.venv/Scripts/python.exe EpiGenome/cpg-local/generar.py y Edicion/.venv/Scripts/python.exe Edicion/verificar-fase5.py. El visor no usa red salvo que se abra una fuente. Para comparar sondas, usar Informes/EpiGenome-CpG.sondas.csv y para las cohortes Informes/EpiGenome-CpG.csv.
+
+El único origen analítico es corte/*.json. La primera captura en el directorio superior y obtener.mjs se conservan únicamente por trazabilidad. Ese primer lector interpretó tres valores censurados como la letra E al quitar etiquetas HTML. No usarlo. agregados.mjs lee correctamente los límites y conserva los ficheros existentes. Las ocho páginas de ambas extracciones tienen las mismas huellas SHA-256. Para un corte nuevo ejecutar una copia de agregados.mjs en otra carpeta vacía con Node 24 y acceso HTTPS. Revalidar las etiquetas, tamaños, medianas y tablas del portal en cada nueva fecha. No incluye muestras individuales.

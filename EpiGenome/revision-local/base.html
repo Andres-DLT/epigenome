@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+<title>EpiGenome | Revisión local</title><link rel="icon" href="data:,">
+<style>@@CSS</style></head>
+<body><header><div class="wrap row"><strong class="brand">EpiGenome</strong><small>Investigación &nbsp; / &nbsp; X1 &nbsp; / &nbsp; 21 dic 2026</small></div></header>
+<main class="wrap"><noscript>Abre este archivo en Edge con JavaScript habilitado para revisar las referencias.</noscript>
+<script>
+'use strict';
+const {rows,version,fp}=@@DATA, $=k=>document.getElementById(k);
+const el=(tag,s,cls='')=>{const n=document.createElement(tag);n.textContent=s;n.className=cls;return n};
+const link=id=>{let a=el('a','PMID '+id+' ↗');a.target='_blank';a.rel='noreferrer';a.href='https://pubmed.ncbi.nlm.nih.gov/'+id+'/';return a};
+const choices=['incluir','excluir','incierto'];
+const codes={incluir:['Evaluación directa','Revisión centrada en el vínculo'],excluir:['Solo mención incidental','Solo edad cronológica','Sin evaluación oncológica','Vínculo especulativo'],incierto:['Falta el texto completo','Población o desenlace ambiguos']};
+const valid=(d)=>d&&choices.includes(d.decision)&&codes[d.decision].includes(d.motivo);
+const fileOut=(name,s,type)=>{let a=el('a','');a.download=name;a.href=URL.createObjectURL(new Blob([s],{type}));document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),30000)};
+async function readSession(file,who,complete=false){
+ if(!file||file.size>64000)throw Error('Elige una sesión JSON del lector.');
+ const d=JSON.parse(await file.text());
+ if(d.version!==version||d.fp!==fp||d.reader!==who||!d.answers||typeof d.answers!=='object'||Array.isArray(d.answers))throw Error('Sesión incompatible. Comprueba el corte y el código de lector.');
+ const records=Object.entries(d.answers);
+ if(records.some(([id,a])=>!rows.some(x=>x.id===id)||!valid(a)))throw Error('La sesión contiene un PMID, motivo o decisión no válidos.');
+ if(complete&&records.length!==rows.length)throw Error('La lectura '+who+' tiene decisiones pendientes.');
+ return Object.fromEntries(records.map(([id,a])=>[id,{decision:a.decision,motivo:a.motivo}]));
+}
+</script>
+@@BODY
+</main><footer class="wrap">Corte de 40 referencias · Solo para investigación. No incluye información de pacientes. Los enlaces abren PubMed. Los archivos se procesan en este navegador.</footer></body></html>

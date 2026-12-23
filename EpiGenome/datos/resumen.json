@@ -1,0 +1,59 @@
+{
+  "hegi": {
+    "referencia": "Hegi et al. (2005). MGMT gene silencing and benefit from temozolomide in glioblastoma.",
+    "doi": "10.1056/NEJMoa043331",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/15758010/",
+    "indicador": "Mediana de supervivencia global en meses",
+    "total": 573,
+    "evaluables": 206,
+    "grupos": [
+      {
+        "estado": "Metilado",
+        "n": 92,
+        "rt": 15.3,
+        "combinado": 21.7,
+        "p": 0.007,
+        "n_rt": 46,
+        "n_combinado": 46,
+        "ic95_rt": [13.0, 20.9],
+        "ic95_combinado": [17.4, 30.4]
+      },
+      {
+        "estado": "No metilado",
+        "n": 114,
+        "rt": 11.8,
+        "combinado": 12.7,
+        "p": 0.06,
+        "n_rt": 54,
+        "n_combinado": 60,
+        "ic95_rt": [9.7, 14.1],
+        "ic95_combinado": [11.6, 14.4]
+      }
+    ],
+    "fuentes_complementarias": [
+      "https://pubmed.ncbi.nlm.nih.gov/15758009/",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC10302387/#jpm-13-00999-t0A1",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC10302387/#jpm-13-00999-t0A2",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC6979006/#T1",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC11968476/#Sec13"
+    ]
+  },
+  "horvath": {
+    "referencia": "Horvath (2013). DNA methylation age of human tissues and cell types. Figura 2.",
+    "doi": "10.1186/gb-2013-14-10-r115",
+    "errata": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4427927/",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4015143/#F2",
+    "indicador": "Mediana del error absoluto en años y correlación de Pearson con la edad cronológica en datos de prueba",
+    "global": {"panel":"2A", "error":3.6, "r":0.96},
+    "tejidos": [
+      {"panel":"2G", "tejido":"Corteza occipital", "error":1.5, "r":0.98},
+      {"panel":"2Q", "tejido":"Saliva", "error":2.7, "r":0.83},
+      {"panel":"2E", "tejido":"Sangre total", "error":3.7, "r":0.95},
+      {"panel":"2M", "tejido":"Riñón", "error":4.6, "r":0.86},
+      {"panel":"2O", "tejido":"Pulmón", "error":5.2, "r":0.87},
+      {"panel":"2N", "tejido":"Hígado", "error":6.7, "r":0.89},
+      {"panel":"2L", "tejido":"Corazón", "error":12.0, "r":0.77},
+      {"panel":"2P", "tejido":"Músculo esquelético", "error":18.0, "r":0.70}
+    ]
+  }
+}

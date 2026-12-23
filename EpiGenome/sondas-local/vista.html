@@ -1,0 +1,47 @@
+<!doctype html><html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer"><title>23 sondas · EpiGenome</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#193944;background:#f3f7f6;font:16px/1.5 system-ui}main{width:min(1140px,94%);margin:26px auto}header{letter-spacing:1.6px;font-size:12px;font-weight:700;color:#12675e;border-bottom:1px solid #c4d8d5;padding-bottom:15px}h1,h2{font:normal clamp(34px,5vw,54px)/1.1 Georgia;margin:20px 0 10px}p{max-width:85ch}h2{font-size:25px}#tools{display:flex;align-items:center;flex-wrap:wrap;gap:8px;padding:14px 0}button,input,select{font:inherit;background:white;border:1px solid #abc5c5;color:#123540;padding:9px 12px;max-width:100%;border-radius:9px}button{cursor:pointer}button:hover,a{color:#006552}article,aside{border:1px solid #d5e4e1;background:white;border-radius:14px;padding:16px}aside{border-left:4px solid #15786c}aside p{margin:0}small{display:block;color:#475e66;font-size:13px}#rows{font-variant-numeric:tabular-nums}details{border-bottom:1px solid #d5e4e1;padding:4px 0}summary,.labels{display:grid;grid-template-columns:1.2fr 1.95fr 1.08fr 1fr 1fr 1fr;align-items:center;gap:9px;padding:10px 6px;cursor:pointer}summary:hover,details[open]{background:#edf6f4}.labels{font-weight:650;font-size:14px;color:#5c7177;cursor:auto}.chart{height:22px;position:relative;background:linear-gradient(90deg,transparent 49.6%,#99adb3 49.6% 50.4%,transparent 50.4%)}i{display:block;position:absolute;top:10px;height:2px;background:currentColor}em{display:block;position:absolute;border-radius:50%;width:9px;height:9px;top:6.5px;transform:translateX(-50%);background:currentColor}.strong{color:#007057;font-weight:700}.panel{color:#875318;font-weight:650}.plain{color:#677b86}details p{margin:6px 8px;padding:4px 0 10px}output{font-weight:650}.tag{font-size:14px;font-weight:600}.deet{font-size:15px}summary strong{font-size:15px}summary::-webkit-details-marker{display:none}
+@media(max-width:760px){summary{grid-template-columns:1fr 1fr;gap:9px 6px}.labels{display:none}.chart{grid-column:1/-1;grid-row:2}summary span[data-lab]:before{content:attr(data-lab);display:block;font-size:12px;color:#566f77;font-weight:500}summary strong{font-size:14px}article{padding:10px}input{width:100%}select{font-size:14px}main{margin-top:16px}#tools{gap:5px}.tag{font-size:13px}}
+</style><main><header>EPIGENOME　/　06　 ·　 21 DIC 2026</header>
+<h1>Edad y cáncer en 23 sondas CpG</h1>
+<p>La edad se estudió en sangre. Las columnas de cáncer corresponden a tejido pancreático, renal o a supervivencia en cáncer colorrectal. Cada fila abre los datos y sus límites.</p>
+<aside><p><b>cg10406295 · SFRP1</b> es la única que supera el umbral epigenómico en sangre. Figura en las listas tumorales de páncreas y riñón. Su asociación con supervivencia colorrectal no alcanzó significación.</p></aside>
+<div id="tools"><input id="search" aria-label="Código de sonda" placeholder="Buscar cg…"><select id="gen" aria-label="Gen"><option value="">Ambos genes</option><option>SFRP1</option><option>TMEFF2</option></select>
+<select id="filter" aria-label="Evidencia"><option value="">Todas las sondas</option><option value="age">Edad · filtro de 23</option><option value="strict">Edad · epigenómico</option><option value="both">Edad y lista tumoral</option><option value="pan">Lista pancreática</option><option value="kid">Lista renal</option><option value="missing">Sin edad comparable</option></select><button id="reset">Restablecer</button><output aria-live="polite"></output></div>
+<article><small>Coeficiente de edad e IC 95 % en años por desviación estándar del valor M. Escala de −1,1 a +1,1 con cero al centro. Una raya indica que no hay estimación en el corte. Las p renales están ajustadas. Las HR corresponden al modelo de Cox ajustado.</small>
+<div class="labels"><span>Sonda</span><span>Edad · años por DE</span><span>p edad</span><span>p páncreas</span><span>p riñón</span><span>HR colorrectal</span></div><div id="rows"></div></article>
+<h2>Alcance de la comparación</h2>
+<p>21 estimaciones de edad comparables. Verde para p &lt; 3,6 × 10⁻⁸ y ocre para las adicionales con p &lt; 0,05/23. Los resultados de sangre corresponden a edad cronológica. Una asociación tumoral no implica causalidad ni capacidad de predecir el desenlace. Faltan estimaciones por sonda en mama, próstata y vejiga.</p>
+<p><a href="https://doi.org/10.7488/ds/3792">Edad</a> · <a href="https://www.ewascatalog.org/download/">Catálogo EWAS</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/24500968/">Páncreas</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9913221/">CGI2</a> · <a href="https://doi.org/10.1371/journal.pone.0057886.s008">Riñón</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6909551/#MOESM7">Supervivencia</a></p></main>
+<script>
+const rows=@DATA,$=s=>document.querySelector(s);
+function add(p,t,s='',c=''){const e=document.createElement(t);e.textContent=s;e.className=c;p.append(e);return e}
+const fmt=x=>x===null?'—':Number(x).toPrecision(3).replace('.',',')
+function render(){
+ const box=$('#rows');box.replaceChildren();
+ for(const r of rows){
+ const age=r.p_edad!==null&&r.p_edad<.05/23,strict=age&&r.p_edad<3.6e-8;
+ const ok={'':true,age,strict,pan:r.p_pancreas,kid:r.p_BH_renal,both:age&&(r.p_pancreas||r.p_BH_renal),missing:r.p_edad===null};
+ if(!ok[$('#filter').value]||($('#gen').value&&$('#gen').value!==r.gen)||!r.sonda.includes($('#search').value.trim().toLowerCase()))continue;
+ const d=add(box,'details'),s=add(d,'summary'),id=add(s,'span');add(id,'strong',r.sonda);add(id,'small',r.gen+' · '+r.region)
+ const a=add(s,'span'),c=strict?'strong':age?'panel':'plain';
+ if(r.coef!==null){
+ const z=add(a,'div','','chart '+c),pos=x=>(x+1.1)*100/2.2;
+ const bar=add(z,'i');bar.style.left=pos(r.IC95_inf)+'%';bar.style.width=(pos(r.IC95_sup)-pos(r.IC95_inf))+'%';
+ add(z,'em').style.left=pos(r.coef)+'%';add(a,'small',fmt(r.coef)+' · '+r.filtro,c)
+ }else add(a,'small','Sin estimación')
+ for(const [l,x] of [['p edad',r.p_edad],['p páncreas',r.p_pancreas],['p riñón',r.p_BH_renal],['HR colorrectal',r.HR_IC95_colon_recto?parseFloat(r.HR_IC95_colon_recto):null]]){
+ add(s,'span',fmt(x),'tag').dataset.lab=l}
+ let text=r.coef===null?r.edad_externa:'Edad en sangre · '+fmt(r.coef)+' años (IC 95 % '+fmt(r.IC95_inf)+' a '+fmt(r.IC95_sup)+'). ';
+ if(r.p_pancreas)text+=' En la lista pancreática. El catálogo no da el tamaño del efecto.';
+ if(r.gen==='SFRP1'&&r.region==='TSS200')text+=' La tabla S3 sitúa esta sonda en CGI2 y la figura 2A muestra mayor metilación en tumor pancreático.';
+ if(r.logFC_renal)text+=' Riñón · LogFC '+fmt(r.logFC_renal)+' en la lista de hipermetilación.';
+ if(r.HR_IC95_colon_recto)text+=' Supervivencia colorrectal · HR e IC 95 % '+r.HR_IC95_colon_recto+', p = '+fmt(r.p_supervivencia)+'.';
+ if(!r.p_pancreas&&!r.logFC_renal)text+=' Sin entrada en las dos listas diferenciales seleccionadas. Esto no excluye asociación.';
+ add(d,'p',text,'deet')
+ }
+ $('output').textContent=box.children.length+' de 23'
+}
+$('#gen').onchange=$('#filter').onchange=$('#search').oninput=render;
+$('#reset').onclick=()=>{$('#gen').value=$('#filter').value=$('#search').value='';render()};render()
+</script></html>

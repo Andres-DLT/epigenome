@@ -1,0 +1,91 @@
+<div id="epi9"></div><script>
+(()=>{
+const data=__DATOS__, {rows,labels}=data;
+const root=document.getElementById('epi9').attachShadow({mode:'open'});
+root.innerHTML=`<style>
+:host{display:block;color:#183b43;font:16px/1.48 system-ui,sans-serif;max-width:100%;margin:30px 0 44px}
+*{box-sizing:border-box}button,select,input{font:inherit;color:inherit;max-width:100%;background:white;border:1px solid #b8cccd;padding:9px 13px;border-radius:10px;min-height:43px}button,select{cursor:pointer}
+button:hover,a:hover{color:#086c5e;background:#effaf4}button:focus-visible,a:focus-visible{outline:3px solid #df8e40}button:disabled{opacity:.5;cursor:auto}
+.banner{position:relative;overflow:hidden;color:#effdfa;background:linear-gradient(115deg,#123842,#0c5459);padding:clamp(20px,3.2vw,38px);border-radius:22px}
+.banner p{max-width:60ch;margin:8px 0 16px;color:#cee5e7}.banner strong{color:#8ff4c9}h2{font-size:clamp(25px,3vw,39px);line-height:1.14;letter-spacing:-.04em;margin:11px 0}
+.k{font-size:12px;text-transform:uppercase;letter-spacing:.11em;font-weight:700}.banner button{background:transparent;color:white;border-color:#91b9b6;font-size:14px}
+.banner button:hover{background:#115f60}.toolbar,.line,.tags{display:flex;align-items:center;gap:9px;flex-wrap:wrap}
+.line{justify-content:space-between}.toolbar{margin:14px 0}.toolbar input{flex:1 1 255px;min-width:0}.toolbar select{flex:1 1 180px}.toolbar button{background:#123842;color:#fff}
+#facets{display:grid;grid-template-columns:repeat(5,1fr);gap:9px;margin:15px 0 8px}
+#facets button{display:flex;flex-direction:column;text-align:left;gap:4px;font-weight:600;font-size:14px;min-width:0;overflow-wrap:anywhere;align-items:stretch}#facets b{font-size:24px;letter-spacing:-.05em}
+#facets i{display:block;height:5px;background:#e2eceb;border-radius:8px}#facets em{display:block;height:100%;background:#248378;border-radius:8px}
+#facets [aria-pressed=true]{background:#e2f6ed;border-color:#197b69;box-shadow:0 0 0 1px #197b69}
+small,summary{color:#466369;font-size:14px}summary{cursor:pointer;font-weight:600}details{margin:14px 0;background:#ecf4f3;padding:14px;border-radius:12px}details p{margin:9px 0;font-size:14px}
+article{border-top:1px solid #d3e2e2;padding:18px 0;overflow-wrap:anywhere}article a{display:block;color:#123f4d;font-size:17px;font-weight:650;text-decoration:none;margin:6px 0 10px}
+a{color:#135854}.tags span{background:#e9f2f1;color:#235650;padding:4px 8px;border-radius:7px;font-size:13px}.tags .ai{background:#eeeafa;color:#463677}.tags .warn{background:#fff0da;color:#784311}
+#count{font-weight:bold}#clear{border:none;background:transparent;text-decoration:underline}
+@media(max-width:790px){#facets{grid-template-columns:repeat(2,1fr)}#facets button:last-child{grid-column:1/-1}.toolbar button{flex:1 1 auto}.banner p{font-size:15px}.line{gap:6px}}
+</style>
+<section aria-label="Biblioteca multidisciplinaria">
+<div class="banner"><div class="k">EpiGenome　/　Biblioteca científica</div>
+<h2>Cáncer y envejecimiento</h2>
+<p id="overview"></p>
+<div class="tags"><button id="dual">Ver cruce de títulos</button><button id="jump">Estudios en humanos ↓</button></div></div>
+<div id="facets" aria-label="Filtrar por palabras del título"></div>
+<small>Recuentos por palabras del título. Un artículo puede figurar en varias áreas. Pulsa un área para filtrar.</small>
+<details><summary id="quality">Cómo interpretar los resultados</summary>
+<p id="note"></p>
+<p>Los registros pueden incluir prepublicaciones, revisiones, estudios animales y ensayos en células. Las coincidencias de términos no demuestran relaciones causales, pronóstico ni eficacia. Comprueba especie, tejido, población, edad, diseño y ajuste antes de incluir un artículo.</p>
+<p>Los títulos similares se ordenan por vocabulario compartido (TF-IDF). La semejanza no demuestra que los trabajos se repliquen. Las búsquedas priorizan títulos sobre cáncer y edad. También se incorporan trabajos de neurociencias, metabolismo y ambiente. Quienes participen en la revisión ciega deben usar el lector independiente antes de consultar las sugerencias.</p></details>
+<div class="toolbar"><input id="q" type="search" placeholder="Título, gen o identificador" aria-label="Buscar en la biblioteca"><select id="scope" aria-label="Coincidencias en título"><option value="">Todos los títulos</option><option value="CA">Cáncer y edad</option><option value="more">Varias áreas</option><option value="none">Sin coincidencia literal</option></select>
+<select id="ai" aria-label="Propuesta del modelo"><option value="">Todas las propuestas de IA</option><option value="check">IA sin apoyo literal</option><option value="?">IA sin propuesta</option></select>
+<button id="export">Exportar CSV</button></div>
+<div class="line"><span id="count" aria-live="polite"></span><button id="clear">Quitar filtros</button></div>
+<div id="list"></div><div class="line"><button id="prev">← Anterior</button><span id="page"></span><button id="next">Siguiente →</button></div></section>`;
+const $=s=>root.getElementById(s), titleMatch=(r,k)=>Object.hasOwn(r.m,k), dual=r=>titleMatch(r,'C')&&titleMatch(r,'A'), review=r=>r.ai!=='?'&&r.ai!=='O'&&!titleMatch(r,r.ai);
+const add=(el,t,txt,cl='')=>{const x=document.createElement(t);x.textContent=txt;x.className=cl;el.appendChild(x);return x};
+const N=rows.length,K=rows.filter(dual).length;
+$('overview').textContent=N+' registros · '+K+' títulos mencionan cáncer y edad. Explora cinco áreas, contrasta las propuestas de la IA local y consulta las fuentes. Corte '+data.day+'.';
+$('note').textContent=data.note;
+$('quality').textContent='IA local · '+rows.filter(r=>r.ai!=='?').length+' propuestas · Ver evaluación y límites';
+let page=0,res=[],near=null;
+for(const k of ['C','A','N','M','E','O']){
+ if(k!=='O')$('ai').add(new Option('IA · '+labels[k],k));
+ if(k==='O')continue;
+ $('scope').add(new Option(labels[k],k));
+ const n=rows.filter(r=>titleMatch(r,k)).length;
+ const b=add($('facets'),'button','');b.dataset.key=k;
+ add(b,'span',labels[k]);add(b,'b',n);add(add(b,'i',''),'em','').style.width=100*n/N+'%';
+ b.onclick=()=>{$('scope').value=$('scope').value===k?'':k;render()};
+}
+function render(p=0){if(arguments.length===0)near=null;
+ const s=$('scope').value,a=$('ai').value,q=$('q').value.toLowerCase().trim().split(/\s+/);
+ res=rows.filter(r=>q.every(v=>(r.id+' '+r.t).toLowerCase().includes(v))&&(!s||(s==='CA'?dual(r):s==='more'?Object.keys(r.m).length>1:s==='none'?!Object.keys(r.m).length:titleMatch(r,s)))&&(!a||(a==='check'?review(r):a===r.ai)));
+ root.querySelectorAll('[data-key]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.key===s)));
+ if(near){res=near.related.map(id=>rows.find(r=>r.id===id)).filter(Boolean)}
+ const pages=Math.max(1,Math.ceil(res.length/6));page=Math.min(Math.max(0,p),pages-1);
+ $('count').textContent=near?'Títulos similares a '+near.id+' · '+res.length:res.length+' de '+N+' registros';$('list').replaceChildren();
+ if(!res.length)add($('list'),'p','Sin resultados para estos filtros. Prueba otra palabra o quita los filtros.');
+ for(const r of res.slice(page*6,page*6+6)){
+  const card=add($('list'),'article',''),head=add(card,'small',[r.id,r.d,r.origin].filter(Boolean).join(' · '));
+  const a=add(card,'a',r.t+' ↗');const idx=r.id.indexOf('-');
+  a.href='https://europepmc.org/article/'+encodeURIComponent(r.id.slice(0,idx))+'/'+encodeURIComponent(r.id.slice(idx+1));a.target='_blank';a.rel='noopener noreferrer';
+  const tags=add(card,'div','','tags');for(const [k,v] of Object.entries(r.m))add(tags,'span',labels[k]+' · '+v);
+  add(tags,'span','IA · '+(labels[r.ai]||'Sin propuesta'),'ai');if(review(r))add(tags,'span','Revisar propuesta','warn');
+  if(r.related.length){
+   const b=add(tags,'button','Ver similares');b.style.cssText='padding:3px 7px;min-height:28px;font-size:13px';
+   b.onclick=()=>{reset('');near=r;render(0);$('count').scrollIntoView({block:'center'})}
+  }
+ }
+ $('prev').disabled=!page;$('next').disabled=page+1===pages;$('page').textContent=(page+1)+' / '+pages;
+ $('export').disabled=!res.length;
+}
+$('q').oninput=$('scope').onchange=$('ai').onchange=()=>render();
+function reset(scope){$('q').value='';$('ai').value='';$('scope').value=scope;render()}
+$('dual').onclick=()=>reset('CA');$('clear').onclick=()=>reset('');
+$('jump').onclick=()=>document.querySelector('main.wrap .intro').scrollIntoView({block:'center'});
+for(const [id,d] of [['prev',-1],['next',1]])$(id).onclick=()=>{render(page+d);$('count').scrollIntoView({block:'center'})};
+$('export').onclick=()=>{
+ const csv=[['ID','Título','Fecha','Origen','Términos de título','Propuesta de IA'],...res.map(r=>[r.id,r.t,r.d,r.origin,Object.values(r.m).join(' / '),labels[r.ai]||'Sin propuesta'])];
+ const clean=v=>'"'+(/^[\s]*[=+@-]/.test(v)?"'":"")+v.replaceAll('"','""')+'"';
+ const b=new Blob(['\ufeff'+csv.map(row=>row.map(clean).join(';')).join('\r\n')],{type:'text/csv;charset=utf-8'});
+ const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='EpiGenome-'+data.day+'.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),10000)
+};
+render();
+})();
+</script>

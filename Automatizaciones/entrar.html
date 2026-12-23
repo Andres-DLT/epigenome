@@ -1,0 +1,35 @@
+<!doctype html><html lang="es"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Acceso privado · Laboratorio X1</title><link rel="icon" href="data:,">
+<style>
+*{box-sizing:border-box}body{margin:0;min-height:100vh;min-height:100dvh;display:grid;place-items:center;background:#edf4f2;color:#143938;font:16px/1.5 "Segoe UI",system-ui,sans-serif;padding:20px}
+main{background:white;border-radius:24px;overflow:hidden;border:1px solid #d4e3df;box-shadow:0 18px 65px #133c3610;width:min(100%,440px)}
+header{position:relative;overflow:hidden;padding:28px 32px;background:#113e3c;color:#f6fffd}
+header strong{font-size:23px;letter-spacing:-.7px}header b{color:#91ebc6}header small{display:block;margin-top:3px;color:#b2d8cf;font-size:12px;letter-spacing:1.7px}
+svg{position:absolute;right:16px;top:-16px;fill:none;stroke:#7cdabb;stroke-width:1.6;transform:rotate(12deg)}
+section{padding:28px 32px 32px}h1{font-size:27px;margin:0 0 18px;line-height:1.2;letter-spacing:-.8px}
+label{display:block;margin:15px 0 5px;font-size:14px;font-weight:600}
+input,button{width:100%;font:inherit;padding:12px;border-radius:10px;border:1px solid #adc2bf;color:#123a37;background:white}
+button{font-weight:600;cursor:pointer}button:focus-visible,input:focus{outline:3px solid #64c2aa;outline-offset:2px}
+button[type=submit]{background:#006c60;color:white;border-color:#006c60;margin-top:22px}
+button[type=submit]:hover{background:#04574f}button:disabled{opacity:.7}
+div{position:relative}#clave{padding-right:85px}#ver{position:absolute;right:6px;top:6px;padding:7px 9px;font-size:14px;width:auto;border:0;color:#006c60}
+p,details{font-size:14px;color:#506967;overflow-wrap:anywhere}summary{cursor:pointer}
+details{margin-top:20px}#error{color:#a32421;margin:10px 0 0}#error:empty{margin:0}code{font:600 14px "Segoe UI",sans-serif}ol{padding-left:21px;font-size:15px}li{margin-bottom:12px}
+@media(max-width:415px){body{padding:12px}section,header{padding:24px 21px}svg{right:-7px}}
+</style><script defer src="/entrar.js"></script></head>
+<body><main><header><svg viewBox="0 0 140 140" width="139" height="139" aria-hidden="true">
+<ellipse cx="70" cy="70" rx="28" ry="65" transform="rotate(42 70 70)"/><ellipse cx="70" cy="70" rx="28" ry="65" transform="rotate(-42 70 70)"/><circle cx="70" cy="70" r="7" fill="#abf4cc"/><circle cx="28" cy="65" r="4" fill="#abf4cc"/></svg>
+<strong>Laboratorio <b>X1</b></strong><small>ACCESO PRIVADO</small></header>
+<section id="inicio"><h1>Iniciar sesión</h1>
+<form method="post" action="/entrar">
+<label for="usuario">Usuario</label><input id="usuario" autocomplete="username" autocapitalize="none" spellcheck="false" required maxlength="40">
+<label for="clave">Contraseña</label><div><input id="clave" autocomplete="current-password" type="password" required maxlength="128"><button type="button" id="ver" aria-controls="clave">Mostrar</button></div>
+<p role="alert" id="error"></p>
+<button type="submit">Entrar al panel</button></form>
+<details><summary>¿Olvidaste la contraseña?</summary><p>Desde tu perfil de Windows en la X1, abre <b>LABORATORIO → Configurar acceso.cmd</b> para reemplazar la cuenta e invalidar las sesiones anteriores.</p></details></section>
+<section id="primero" hidden><h1>Configura tu acceso</h1>
+<p>El panel está bloqueado hasta que crees la cuenta desde la X1.</p>
+<ol><li>Abre la carpeta <code>LABORATORIO</code> en tu perfil de Windows.</li><li>Haz doble clic en <code>Configurar acceso.cmd</code>.</li><li>Elige tu usuario y una frase de al menos 15 caracteres. Guarda para abrir el inicio de sesión.</li></ol>
+<a href="/" style="color:#006c60">Ya creé mi cuenta · Actualizar</a></section>
+</main></body></html>

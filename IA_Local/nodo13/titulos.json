@@ -1,0 +1,102 @@
+[
+ {
+  "goal": "SFRP1 methylation and age in colorectal cancer",
+  "choices": [
+   [
+    "42084802",
+    "MBD2 suppresses SFRP1 expression and promotes colorectal cancer development by blocking MED19 binding to its methylated promoter."
+   ],
+   [
+    "33178340",
+    "MBD2 and EZH2 regulate the expression of SFRP1 without affecting its methylation status in a colorectal cancer cell line."
+   ],
+   [
+    "33155881",
+    "Computational design of antagonist peptides based on the structure of secreted frizzled-related protein-1 (SFRP1) aiming to inhibit Wnt signaling pathway."
+   ],
+   [
+    "32007530",
+    "SFRP1 promotor methylation analysis of FTA card touch-prep samples derived from colonic polyps."
+   ],
+   [
+    "31830937",
+    "DNA methylation of SFRP1, SFRP2, and WIF1 and prognosis of postoperative colorectal cancer patients."
+   ],
+   [
+    "31524773",
+    "Circulating methylated RUNX3 and SFRP1 genes as a noninvasive panel for early detection of colorectal cancer."
+   ]
+  ]
+ },
+ {
+  "goal": "TMEFF2 methylation in prostate cancer",
+  "choices": [
+   [
+    "33371267",
+    "TMEFF2: A Transmembrane Proteoglycan with Multifaceted Actions in Cancer and Disease."
+   ],
+   [
+    "33850637",
+    "Seed-mediated RNA interference of androgen signaling and survival networks induces cell death in prostate cancer cells."
+   ]
+  ]
+ },
+ {
+  "goal": "MGMT methylation in glioblastoma",
+  "choices": [
+   [
+    "38651004",
+    "CDPNet: a radiomic feature learning method with epigenetic application to estimating MGMT promoter methylation status in glioblastoma."
+   ],
+   [
+    "38357209",
+    "Epigenetic modification and characterization of the MGMT promoter region using CRISPRoff in glioblastoma cells."
+   ],
+   [
+    "37894860",
+    "Epigenetic Activation of TUSC3 Sensitizes Glioblastoma to Temozolomide Independent of MGMT Promoter Methylation Status."
+   ],
+   [
+    "37634280",
+    "Downregulation of MGMT expression by targeted editing of DNA methylation enhances temozolomide sensitivity in glioblastoma."
+   ],
+   [
+    "31784096",
+    "High density DNA methylation array is a reliable alternative for PCR-based analysis of the MGMT promoter methylation status in glioblastoma."
+   ],
+   [
+    "31575897",
+    "Paradoxical epigenetic regulation of XAF1 mediates plasticity towards adaptive resistance evolution in MGMT-methylated glioblastoma."
+   ]
+  ]
+ },
+ {
+  "goal": "BRCA1 methylation in breast cancer",
+  "choices": [
+   [
+    "37627161",
+    "BRCA1 and NORE1A Form a Her2/Ras Regulated Tumor Suppressor Complex Modulating Senescence."
+   ],
+   [
+    "38542081",
+    "Constitutional BRCA1 and MGMT Methylation Are Significant Risk Factors for Triple-Negative Breast Cancer and High-Grade Serous Ovarian Cancer in Saudi Women."
+   ],
+   [
+    "41254117",
+    "Apigenin-loaded exosome-like vesicles suppress triple-negative breast cancer by modulating miR-155/SOCS1/VHL, miR-146a/IRAK1/TRAF6 and reactivating STING/BRCA1 : Department of Biology, QaS.C., Islamic Azad University, Qaemshahr, Iran."
+   ],
+   [
+    "41194282",
+    "Constitutional epimutations in LTBP4, a component of the TGF-β signaling, and in BRCA1, as potential drivers of early-onset colorectal cancer."
+   ],
+   [
+    "41133888",
+    "Expression of G-quadruplex coordinates BRCA1, CDH1, and RASSF1 via DNA methylation in mouse breast cancer cells."
+   ],
+   [
+    "41057668",
+    "Decoding BRCA1 promoter hypermethylation: a new frontier in understanding sporadic breast cancer."
+   ]
+  ]
+ }
+]

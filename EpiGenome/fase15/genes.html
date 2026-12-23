@@ -1,0 +1,86 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer"><link rel="icon" href="data:,"><title>EpiGenome · Mapa de genes</title><style>
+*{box-sizing:border-box}body{margin:0;background:#f3f6f5;color:#163939;font:15px/1.5 system-ui,sans-serif}a{color:#106559;text-decoration:none}a:hover{text-decoration:underline}header{background:#103935;color:white}nav,main{width:min(1320px,95%);margin:auto}nav,.row,.tools{display:flex;align-items:center;gap:14px;flex-wrap:wrap}nav{min-height:66px;padding:12px 0}nav a{color:#d2eee7}.brand{margin-right:auto;font-size:19px;letter-spacing:-.5px}.brand i{display:inline-block;vertical-align:middle;width:24px;height:24px;border:3px solid #81dfbb;border-radius:60% 25%;transform:rotate(30deg);margin-right:11px}main{padding:30px 0 55px}.row{justify-content:space-between}h1,h2,p{margin:0}h1{font-size:clamp(28px,3vw,40px);line-height:1.12;letter-spacing:-1.4px;margin:5px 0 10px}h2{font-size:19px;line-height:1.28}.over{font-size:11px;font-weight:740;text-transform:uppercase;letter-spacing:1.6px;color:#1a7468}small,.muted{color:#506b68}button,select,input{font:inherit;color:inherit;border-radius:9px;border:1px solid #cbd9d6;padding:9px 11px;background:white;cursor:pointer;min-width:0}button:hover,button:focus-visible,a:focus-visible,select:focus-visible{outline:2px solid #28857b;outline-offset:2px}button:disabled{cursor:default;opacity:.45}button.primary{background:#126355;color:white;border-color:#126355}.tools{margin:22px 0 18px;align-items:end;gap:10px}.tools label{flex:1 1 120px;font-size:12px;font-weight:670;color:#38635c}.tools select{width:100%;display:block;margin-top:4px;font-size:14px;font-weight:500}.tools button{font-size:14px}.panel{background:white;border:1px solid #dae5e0;border-radius:17px;overflow:hidden}.layout{display:grid;grid-template-columns:minmax(0,1.78fr) minmax(310px,1fr);gap:17px}.pad{padding:19px 20px}#mode{display:flex;gap:6px;flex-wrap:wrap;margin:14px 0 0}#mode button{border:0;background:#eff4f2;font-size:13px;padding:8px 13px}#mode [aria-pressed=true]{background:#145e54;color:white}.field{position:relative;background:radial-gradient(#dce8e3 .8px,transparent .9px) 0 0/16px 16px,#f9fbfa;border-block:1px solid #e2ebe7;padding:20px 14px;display:grid;grid-template-columns:minmax(0,1fr) 24% minmax(0,1fr);gap:10px;align-items:center;min-height:370px}.field svg{position:absolute;inset:0;pointer-events:none}.column{display:grid;gap:13px;z-index:1}.edge{background:white;border:1px solid #cfddd8;display:flex;align-items:center;gap:8px;text-align:left;font-size:13px;padding:10px;line-height:1.25;min-height:49px;overflow-wrap:anywhere;box-shadow:0 3px 8px #103b3507;border-left:4px solid var(--color)}.edge b{margin-left:auto;font-size:14px}.edge[aria-pressed=true]{border-color:var(--color);background:#fff4dc;box-shadow:0 0 0 1px var(--color)}#core{background:#113d38;color:white;border-radius:50%;width:min(100%,124px);aspect-ratio:1;margin:auto;z-index:1;display:grid;place-content:center;text-align:center;box-shadow:0 0 0 6px #d4eae2,0 0 0 11px #e7f4ee}#core b{font-size:clamp(14px,1.75vw,22px)}#core span{font-size:12px;color:#bcebd3}.foot{font-size:13px}.foot button{font-size:12px}.list{overflow:auto;max-height:508px}.info{border-bottom:1px solid #e2ebe7}.info p{font-size:13px;margin-top:7px}article{border-bottom:1px solid #e0eae7;padding:15px 20px;overflow-wrap:anywhere}article:last-child{border-bottom:none}article strong{display:block;font-size:14px;margin:5px 0 10px;line-height:1.4}article a{font-size:13px;font-weight:630}article small{font-size:12px}#loading{padding:24px 0}.pager{border-top:1px solid #e2ebe7;padding:12px 18px}.pager button{font-size:13px;padding:5px 10px}.pager span{font-size:13px}details{margin-top:15px;font-size:14px}summary{cursor:pointer;font-weight:640}details p{margin-top:10px;max-width:100ch}#summary{font-variant-numeric:tabular-nums;font-size:14px;padding:9px 13px;background:#e1ede7;border-radius:9px}#empty{padding:24px}
+@media(max-width:1050px){.layout{grid-template-columns:1fr}.list{max-height:none}.tools label{flex-basis:22%}.field{grid-template-columns:1fr 25% 1fr}}
+@media(max-width:600px){nav{font-size:13px}.brand{width:100%}main{padding-top:20px}.tools label{flex-basis:45%}.tools select{padding:8px 4px}.field{display:grid;grid-template-columns:1fr 1fr;gap:8px;align-items:start;padding:12px 9px;min-height:0}.field svg{display:none}#core{grid-row:1;grid-column:1/-1;width:100%;aspect-ratio:auto;border-radius:9px;box-shadow:none;display:flex;justify-content:center;align-items:center;gap:12px;padding:9px}.column{gap:8px}.edge{font-size:12px;padding:8px 6px;gap:4px;min-height:53px}.pad{padding:15px}.edge b{font-size:12px}.row{gap:9px}#mode button{font-size:12px;padding:7px 9px}}
+</style></head><body><header><nav><b class="brand"><i></i>EpiGenome</b><a href="/">Panel privado</a><a href="/apps/Asistente15.html">Asistente ↗</a><a href="/r/EpiGenome-Catalogo15.md">Método ↓</a></nav></header>
+<main><div class="row"><div><div class="over">Biblioteca científica · Fase 15</div><h1>Mapa de genes</h1><p class="muted">Explora qué términos aparecen juntos y consulta las publicaciones originales.</p></div><b id="summary">Cargando índice…</b></div>
+<div id="loading" role="status">Comprobando el catálogo…</div><div id="content" hidden>
+<div class="tools"><label>Gen central<select id="gene"></select></label><label>Texto analizado<select id="scope"><option value="all">Título y resumen</option><option value="title">Solo título</option></select></label><label>Área prioritaria<select id="area"><option value="">Todas</option><option value="CA">Cáncer y edad</option></select></label><label>Tejido o contexto<select id="tissue"><option value="">Todos</option></select></label><label>Publicación<select id="type"><option value="">Todas</option><option value="orig">Excluir Review</option><option value="rev">Solo Review</option></select></label><label>Desde el año<select id="since"><option value="">Todo el periodo</option></select></label><button id="reset">Restablecer</button></div>
+<div class="layout"><section class="panel"><div class="pad"><div class="row"><h2 id="title"></h2><span id="total" class="muted"></span></div><div id="mode"></div></div>
+<div class="field" id="field"><svg width="100%" height="100%" aria-hidden="true" id="paths"></svg><div id="left" class="column"></div><div id="core"></div><div id="right" class="column"></div></div>
+<div class="row pad foot"><p class="muted" id="tip"></p><button id="more">Ver todos</button></div></section>
+<section class="panel"><div class="info pad"><div class="row"><div class="over">Fuentes · PMID únicos</div><button class="primary" id="csv">CSV ↓</button></div><h2 id="pair"></h2><p id="metrics" aria-live="polite"></p></div><div class="list" id="list"></div><div class="row pager"><button id="prev">← Anterior</button><span id="page"></span><button id="next">Siguiente →</button></div></section></div>
+<details class="panel pad"><summary>Qué significan las conexiones</summary><p>Las líneas representan coapariciones en el mismo documento. El grosor aumenta con el número de PMID distintos. Cada panel muestra primero hasta diez conexiones. La versión móvil agrupa los mismos vecinos en dos columnas. Elige una conexión para ver las fuentes o vuelve a pulsarla para quitar la selección.</p><p>El vocabulario incluye 22 símbolos y variantes. Una sigla puede tener más de un significado. Los tejidos pueden ser comparadores. El filtro de revisiones usa la etiqueta editorial Review. Cada artículo puede contribuir a varias conexiones. Los conteos no miden regulación, causalidad, riesgo ni independencia de las cohortes. La selección bibliográfica por cupos condiciona los resultados.</p></details></div></main>
+<script>
+'use strict';
+const $=id=>document.getElementById(id),val=id=>$(id).value;
+const categories={b:['Áreas','#027969'],g:['Otros genes','#694cb5'],s:['Tejidos','#146e9b'],m:['Mecanismos','#b16218']};
+let data,mode='b',choice=null,page=0,expanded=false,visible=[],matches=[],edges=[];
+function add(p,t,s){const e=document.createElement(t);e.textContent=s;p.append(e);return e}
+function values(r,k){const key=val('scope')==='title'?({b:'a',s:'st',g:'gt',m:'mt'})[k]:k;return k==='b'?r[key].map(x=>data.areas[x]):r[key]}
+function lines(){
+ const f=$('field').getBoundingClientRect(),svg=$('paths');svg.replaceChildren();
+ if(innerWidth<=600)return;
+ const center=$('core').getBoundingClientRect(),x=center.left+center.width/2-f.left,y=center.top+center.height/2-f.top;
+ for(const el of document.querySelectorAll('.edge')){
+  const b=el.getBoundingClientRect(),ex=(b.left-f.left<x?b.right:b.left)-f.left,ey=b.top+b.height/2-f.top;
+  const line=document.createElementNS('http://www.w3.org/2000/svg','path');
+  line.setAttribute('d','M'+x+','+y+' C'+(x+ex)/2+','+y+' '+(x+ex)/2+','+ey+' '+ex+','+ey);
+  line.setAttribute('stroke',categories[mode][1]);line.setAttribute('stroke-width',1+5*Math.sqrt(+el.dataset.count/edges[0][1]));line.setAttribute('opacity',el.getAttribute('aria-pressed')==='true'?1:.34);line.setAttribute('fill','none');svg.append(line)
+ }
+}
+function draw(){
+ const gene=val('gene'),t=val('tissue'),type=val('type'),area=val('area');
+ visible=data.rows.filter(r=>values(r,'g').includes(gene)&&(!t||values(r,'s').includes(t))&&(!type||r.rev===(type==='rev'))&&+r.y>=+val('since')&&[...area].every(k=>values(r,'b').includes(data.areas[k])));
+ const counts=new Map();
+ for(const r of visible)for(const key of new Set(values(r,mode)))if(key!==gene)counts.set(key,(counts.get(key)||0)+1);
+ edges=[...counts].sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0],'es'));
+ $('title').textContent=gene+' · '+categories[mode][0];$('total').textContent=edges.length+' conexiones';
+ $('core').replaceChildren();add($('core'),'b',gene);add($('core'),'span',visible.length+' PMID');
+ $('left').replaceChildren();$('right').replaceChildren();
+ for(const [i,[name,n]] of edges.slice(0,expanded?edges.length:10).entries()){
+  const el=add($(i%2?'right':'left'),'button','');el.className='edge';el.style.setProperty('--color',categories[mode][1]);el.dataset.count=n;el.dataset.name=name;add(el,'span',name);add(el,'b',String(n));
+  el.onclick=()=>{choice=choice===name?null:name;page=0;render()}
+ }
+ for(const el of $('mode').children)el.setAttribute('aria-pressed',el.dataset.kind===mode);
+ $('tip').textContent=!edges.length?'Sin conexiones para estos filtros.':(expanded||edges.length<=10?'Todas las conexiones':'Las 10 más frecuentes')+' · Selecciona una para filtrar';
+ $('more').hidden=edges.length<=10;$('more').textContent=expanded?'Mostrar diez':'Ver todas';render()
+}
+function render(){
+ for(const el of document.querySelectorAll('.edge'))el.setAttribute('aria-pressed',String(choice===el.dataset.name));
+ requestAnimationFrame(lines);
+ matches=visible.filter(r=>!choice||values(r,mode).includes(choice)).sort((a,b)=>+b.y- +a.y||+b.id- +a.id);
+ const n=matches.length;
+ $('pair').textContent=val('gene')+(choice?' + '+choice:' · selección completa');
+ $('metrics').textContent=n+' publicaciones · '+matches.filter(r=>r.rev).length+' revisiones'+(n?' · '+matches[n-1].y+'–'+matches[0].y:'');
+ const list=$('list');list.replaceChildren();list.scrollTop=0;
+ for(const r of matches.slice(page*8,page*8+8)){
+  const art=add(list,'article','');add(art,'small',r.y+' · '+r.j+(r.rev?' · Review':''));add(art,'strong',r.t);
+  const a=add(art,'a','PMID '+r.id+' ↗');a.href='https://pubmed.ncbi.nlm.nih.gov/'+r.id+'/';a.rel='noopener noreferrer';a.target='_blank';
+  add(art,'span','　');add(art,'a','Leer en asistente').href='/apps/Asistente15.html#'+r.id
+ }
+ if(!n)add(list,'p','No hay fuentes con esta combinación. Cambia un filtro.').id='empty';
+ $('csv').disabled=!n;$('page').textContent=(n?page+1:0)+' / '+Math.ceil(n/8);$('prev').disabled=page===0;$('next').disabled=page*8+8>=n
+}
+function update(){expanded=false;choice=null;page=0;draw()}
+$('prev').onclick=()=>{page--;render()};$('next').onclick=()=>{page++;render()};$('more').onclick=()=>{expanded=!expanded;choice=null;page=0;draw()};
+$('csv').onclick=()=>{
+ const cell=x=>{let s=String(x);if(/^[=+@-]/.test(s.trimStart()))s="'"+s;return '"'+s.replaceAll('"','""')+'"'};
+ const csv=[['Gen','Conexión','PMID','Año','Título','Revista','Fuente'],...matches.map(r=>[val('gene'),choice||'',r.id,r.y,r.t,r.j,'https://pubmed.ncbi.nlm.nih.gov/'+r.id+'/'])].map(row=>row.map(cell).join(';')).join('\r\n');
+ const a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\ufeff'+csv],{type:'text/csv;charset=utf-8'}));a.download='EpiGenome-'+val('gene')+'.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),15000)
+};
+function reset(){for(const el of document.querySelectorAll('select'))el.selectedIndex=0;$('gene').value='SFRP1';mode='b';update()}
+async function start(){
+ const res=await fetch('/motor15/indice');if(!res.ok)throw Error();data=await res.json();
+ for(const x of data.genes)$('gene').add(new Option(x,x));
+ for(const [k,v] of Object.entries(data.areas))$('area').add(new Option(v,k));
+ for(const t of [...new Set(data.rows.flatMap(r=>r.s))].sort())$('tissue').add(new Option(t,t));
+ for(const y of [...new Set(data.rows.map(r=>r.y))].sort().reverse())$('since').add(new Option(y,y));
+ for(const [k,[name]] of Object.entries(categories)){let b=add($('mode'),'button',name);b.dataset.kind=k;b.onclick=()=>{mode=k;update()}}
+ for(const el of document.querySelectorAll('select'))el.onchange=update;
+ $('reset').onclick=reset;$('loading').hidden=true;$('content').hidden=false;
+ $('summary').textContent=data.genes.length+' genes · '+data.rows.length.toLocaleString('es-MX')+' publicaciones';
+ reset();new ResizeObserver(lines).observe($('field'))
+}
+start().catch(()=>{$('loading').textContent='No se pudo cargar el índice. Vuelve a iniciar sesión o revisa la integridad del corte.'})
+</script></body></html>

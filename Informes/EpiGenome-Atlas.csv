@@ -1,0 +1,10 @@
+﻿gen;alias;R_edad;p_edad;mediana_mucosa_pct;mediana_tumor_pct;p_tumor;R_edad_Shen;delta_pp;contraste;supera_sensibilidad;PMID_principal;PMID_contraste_externo
+SFRP1;SFRP1;0.532;<0.001;1.90;8.86;1.61e-6;0.45;6.96;Concordante;Sí;18542073;18003927
+TMEFF2;HPP1;0.484;<0.001;1.00;16.22;1.18e-11;0.33;15.22;Concordante;Sí;18542073;18003927
+TUSC3;N33;0.356;0.008;17.63;37.89;0.0040;0.45;20.26;Concordante;No;18542073;18003927
+SFRP2;SFRP2;0.345;0.011;2.11;15.49;9.74e-10;;13.38;Concordante;No;18542073;
+AXIN2;AXIN2;0.334;0.014;2.68;0.91;4.72e-6;;-1.77;Opuesta;No;18542073;
+APC;APC;0.331;0.015;1.24;2.59;0.137;;1.35;Sin diferencia significativa;No;18542073;
+DKK1;DKK1;0.341;0.012;0.21;0.21;0.637;;0.00;Sin diferencia significativa;No;18542073;
+CDKN2A;p16;0.355;0.008;0.33;0.52;0.284;;0.19;Sin diferencia significativa;No;18542073;
+SFRP4;SFRP4;0.325;0.018;0.96;0.94;0.987;;-0.02;Sin diferencia significativa;No;18542073;

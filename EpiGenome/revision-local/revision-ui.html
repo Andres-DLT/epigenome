@@ -1,0 +1,83 @@
+<section class="hero"><div class="tag">Cáncer y envejecimiento · Control de selección</div><h1>¿Qué estudios omite la búsqueda por frase?</h1>
+<p id="story"></p><p>Dos pasadas del mismo tipo de modelo leyeron los resúmenes por separado. Sus decisiones son provisionales. La coincidencia entre ambas no mide su exactitud.</p></section>
+<div class="sides">
+<section><h2>Resultados de las dos pasadas</h2><p>Los 40 artículos siguen en la biblioteca.</p>
+<table id="counts"><thead><tr><th>Frase</th><th>Incluir</th><th>Excluir</th><th>Duda</th><th>Dif.</th><th>Total</th></tr></thead><tbody></tbody></table>
+<p class="hint">«Frase» indica si una oración del resumen contiene términos de cáncer y envejecimiento. Las tres primeras decisiones requieren acuerdo. «Dif.» indica decisiones distintas.</p>
+</section>
+<section><h2>Qué conviene leer primero</h2><p id="important" class="highlight"></p><p id="kinds"></p>
+<div class="actions"><button id="missed" class="primary">Candidatos sin coincidencia</button><button id="unsure">Casos dudosos</button></div>
+</section></div>
+<section><div class="row"><h2>Motivos por publicación</h2><button id="print">Imprimir / PDF</button></div>
+<div class="filter"><input id="query" type="search" placeholder="Buscar título, motivo o PMID" aria-label="Título, motivo o PMID">
+<select id="view" aria-label="Resultado"><option value="">Todos los registros</option><option value="noPhrase">Incluir sin coincidencia</option><option value="yesPhrase">Excluir con coincidencia</option><option value="unclear">Duda o discrepancia</option><option value="incluir">Incluir</option><option value="excluir">Excluir</option></select><button id="reset">Restablecer</button></div>
+<p id="total" class="hint" role="status"></p><div id="list"></div></section>
+<details class="panel"><summary>Cómo interpretar estos resultados</summary>
+<p>La regla de vocabulario y el cribado de pertinencia responden preguntas diferentes. La regla comprueba si los dos temas aparecen en una misma oración. El cribado evalúa si la relación entre cáncer y envejecimiento biológico se estudia explícitamente. Incluye riesgo, supervivencia, tratamientos y revisiones centradas en el vínculo. Una mención incidental no basta.</p>
+<p>Las dos pasadas recibieron los mismos títulos y resúmenes con órdenes inversos, sin etiquetas de la regla. Pueden compartir sesgos. No se han leído todos los textos completos, comprobado solapamientos de cohortes ni validado criterios con dos personas. El CSV adjunto conserva los 40 pares de decisiones.</p>
+<p>Para evitar influir en los lectores, facilita únicamente Lector.html antes de que terminen el ejercicio. No compartas este informe ni las sugerencias de la IA con ellos durante la lectura.</p>
+</details>
+<section id="human"><h2>Comparar dos lecturas humanas</h2><p>Abre los dos archivos completos guardados desde el lector. Se comprueban los códigos, los motivos y la versión del lote. No se certifica quién hizo las lecturas.</p>
+<div class="actions"><label class="pick">Abrir A<input type="file" id="openA" accept=".json"></label><label class="pick">Abrir B<input type="file" id="openB" accept=".json"></label><button id="compare" disabled class="primary">Comparar lecturas</button></div>
+<p class="hint" id="loaded"></p><div class="status" role="status" id="status"></div><div id="comparison"></div>
+</section>
+<script>
+const count=(v,p)=>v.filter(p).length;
+const missed=rows.filter(r=>!r.phrase&&r.label==='incluir');
+const skip=count(rows,r=>r.phrase&&r.label==='excluir');
+const pending=count(rows,r=>r.priority==='Revisar criterio');
+const both=count(rows,r=>r.label==='incluir');
+$('story').textContent='En '+missed.length+' de los '+both+' artículos que ambas pasadas de IA proponen leer, la búsqueda por frase no detectó la relación. Otros '+skip+' artículos sí reunieron los términos, pero ambas lecturas propusieron excluirlos.';
+$('important').textContent='Primero revisa los '+pending+' registros con duda o discrepancia y los '+missed.length+' candidatos que quedarían fuera al exigir coincidencia en una frase.';
+const kind=t=>count(rows,x=>x.label==='incluir'&&x.a.tipo===t&&x.b.tipo===t);
+$('kinds').textContent='Entre las inclusiones coincidentes, ambas pasadas clasificaron '+kind('original')+' trabajos como originales y '+kind('revision')+' como revisiones. No deben sumarse como evidencia independiente.';
+for(const [title,data] of [['Sí',rows.filter(r=>r.phrase)],['No',rows.filter(r=>!r.phrase)],['Total',rows]]){
+ const tr=el('tr','');
+ for(const v of [title,...[...choices,'discrepancia'].map(t=>count(data,r=>r.label===t)),data.length])tr.append(el('td',v));
+ $('counts').tBodies[0].append(tr);
+}
+function mode(m){$('view').value=m;$('query').value='';draw();$('view').scrollIntoView({block:'center'})}
+const normalize=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
+const names={original:'estudio original',revision:'revisión',otro:'otro diseño',incierto:'diseño incierto'};
+function draw(){
+ const q=normalize($('query').value.trim()),m=$('view').value;
+ const filtered=rows.filter(r=>normalize([r.id,r.title,r.a.motivo,r.b.motivo].join(' ')).includes(q)&&(!m||m===r.label||(m==='noPhrase'&&missed.includes(r))||(m==='yesPhrase'&&r.phrase&&r.label==='excluir')||(m==='unclear'&&r.priority==='Revisar criterio')));
+ $('total').textContent=filtered.length+' de 40 referencias. El PDF imprime la lista filtrada y el resumen general.';
+ $('list').replaceChildren();$('list').scrollTop=0;
+ if(!filtered.length)$('list').append(el('p','Sin resultados. Cambia la búsqueda o restablece el filtro.'));
+ for(const r of filtered){
+ const node=el('article',''),top=el('div','','row');
+ top.append(link(r.id),el('span',r.priority,'badge'+(r.priority==='Coincidencia'?'':' flag')));
+ node.append(top,el('h3',r.title),el('small',r.phrase?'Ambos temas en una frase':'Sin coincidencia en una frase'));
+ for(const k of ['a','b']){
+ const p=el('p','');p.append(el('b','IA '+k.toUpperCase()+' · '+r[k].decision+' · '+names[r[k].tipo]+'. '),r[k].motivo);node.append(p)
+ }
+ $('list').append(node);
+ }
+}
+$('missed').onclick=()=>mode('noPhrase');$('unsure').onclick=()=>mode('unclear');$('reset').onclick=()=>mode('');
+$('query').oninput=draw;$('view').onchange=draw;$('print').onclick=()=>print();
+const loaded={};
+function tell(){$('loaded').textContent=['A','B'].map(k=>k+(loaded[k]?' completa':' pendiente')).join(' · ');$('compare').disabled=!(loaded.A&&loaded.B)}
+for(const k of ['A','B'])$('open'+k).onchange=async e=>{
+ delete loaded[k];tell();$('comparison').replaceChildren();$('status').textContent='';e.target.disabled=true;
+ try{loaded[k]=await readSession(e.target.files[0],k,true);$('status').classList.remove('error')}
+ catch(err){$('status').classList.add('error');$('status').textContent=err instanceof SyntaxError?'JSON no válido.':err.message}
+ finally{e.target.value='';e.target.disabled=false;tell()}
+};
+$('compare').onclick=()=>{
+ const results=rows.map(r=>{
+ const a=loaded.A[r.id],b=loaded.B[r.id];
+ const reason=a.decision!==b.decision?'Resolver desacuerdo':a.decision==='incierto'?'Revisar texto completo':a.motivo!==b.motivo?'Revisar motivos':'Acuerdo';
+ return {r,a,b,reason}
+ });
+ const dif=count(results,x=>x.a.decision!==x.b.decision),audit=results.filter(x=>x.reason!=='Acuerdo');
+ const box=$('comparison');box.replaceChildren(el('h3','Comparación de las lecturas cargadas'));
+ box.append(el('p','Acuerdo en la decisión de '+(40-dif)+' de 40 referencias. Casos que requieren revisión por duda, discrepancia o motivos distintos: '+audit.length+'. La comparación no sustituye al consenso.'));
+ const dl=el('button','Exportar comparación CSV');dl.id='compareCSV';
+ dl.onclick=()=>{const lines=[['PMID','Decisión A','Motivo A','Decisión B','Motivo B','Revisión pendiente','Coincidencia en frase','IA A','IA B'],...results.map(({r,a,b,reason})=>[r.id,a.decision,a.motivo,b.decision,b.motivo,reason,r.phrase?'Sí':'No',r.a.decision,r.b.decision])];fileOut('EpiGenome-comparacion.csv','\ufeff'+lines.map(r=>r.join(';')).join('\r\n'),'text/csv;charset=utf-8')};box.append(dl);
+ for(const {r,a,b,reason} of audit){const p=el('p','');p.append(link(r.id),' · '+reason+' · A '+a.motivo+' · B '+b.motivo);box.append(p)}
+};
+draw();tell();
+</script>
+

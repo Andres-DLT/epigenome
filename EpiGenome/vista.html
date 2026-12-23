@@ -1,0 +1,32 @@
+<div class="between intro">
+<div><div class="overline">Estudios en humanos</div><h1>Metilación del ADN</h1></div>
+<button class="btn" id="download">[icon download] Exportar CSV</button>
+</div>
+<p class="lead">La metilación es una marca química que puede influir en la actividad de un gen. Explora qué se ha observado en dos estudios.</p>
+<div class="tabs" role="group" aria-label="Estudio">
+<button id="cancer" aria-pressed="true">[icon microscope] Glioblastoma</button>
+<button id="age" aria-pressed="false">[icon clock-3] Envejecimiento</button></div>
+<div id="results">
+<section class="panel chart">
+<div class="between top"><h2 id="title"></h2>
+<div class="modes" role="group" aria-label="Visualización"><button aria-label="Gráfico" title="Gráfico" aria-pressed="true" id="chart">[icon chart-column]</button>
+<button aria-label="Tabla" title="Tabla" aria-pressed="false" id="table">[icon table-2]</button></div>
+</div>
+<p id="unit"></p>
+<div id="plot"></div>
+</section>
+<aside class="panel">
+<div class="overline">[icon scan-eye] Cómo interpretarlo</div>
+<div id="insight" aria-live="polite"></div>
+<div class="cite"><span class="overline">Fuente primaria</span><p id="reference"></p><a id="source" class="inline" target="_blank" rel="noopener noreferrer">Ver publicación [icon external-link]</a></div>
+</aside>
+</div>
+<div class="note">[icon info] Resultados grupales con fines educativos. No permiten predecir la evolución de una persona ni elegir un tratamiento.</div>
+<details class="panel"><summary>Datos, métodos y limitaciones</summary><div id="methods"></div></details>
+<dialog id="help" aria-labelledby="g-title">
+<div class="between"><h2 id="g-title">Guía de lectura</h2><button class="close" aria-label="Cerrar">[icon x]</button></div>
+<p><strong>Glioblastoma.</strong> Es un tumor cerebral. El promotor de <i>MGMT</i> es una región que ayuda a regular la actividad de este gen. Las marcas de metilación en esta región pueden reducir su actividad. Compara las barras dentro de cada grupo de metilación.</p>
+<p><strong>Envejecimiento.</strong> Un reloj epigenético es un modelo que estima la edad a partir de marcas en el ADN. Elige un tejido para ver el error en años y su correlación con la edad cronológica.</p>
+<p><strong>Consulta los valores exactos.</strong> Cambia del gráfico a la tabla. Puedes exportar todo el estudio activo a CSV, separado por punto y coma, con decimales en formato español.</p>
+<p>Los enlaces a los artículos requieren internet. El resto del explorador funciona sin conexión si descargas el HTML.</p>
+</dialog>

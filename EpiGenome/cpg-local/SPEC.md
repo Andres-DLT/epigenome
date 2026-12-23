@@ -1,0 +1,4 @@
+# Fase 5 · Comparación de promotores
+Corte dirigido de UALCAN, TCGA. Intersección por identificador Illumina y anotación TSS para BRCA, PRAD y BLCA. COAD sirve de referencia al trabajo previo y se separa de las tres cohortes objetivo. Se excluyen los datos individuales. No interpretar cobertura común como cambio individual de la sonda.
+
+Extraer medianas beta, tamaños y p publicados de tejido normal frente a tumor primario y, por separado, de tumores de 41–60 frente a 61–80 años. Se escogen esos intervalos porque están representados en próstata. Sin imputar valores ausentes. Contrastar los seis pares gen-tumor por familia aplicando Bonferroni a seis comparaciones para cada pregunta. Interpretación exploratoria. No es un protocolo prerregistrado. No atribuir las p publicadas a las diferencias de medianas. No confundir edad cronológica de donantes con seguimiento, edad epigenética o causas del cáncer.

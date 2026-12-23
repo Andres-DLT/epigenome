@@ -1,0 +1,16 @@
+{
+  "referencia": "Perry et al. 2017. Short-Course Radiation plus Temozolomide in Elderly Patients with Glioblastoma.",
+  "doi":"10.1056/NEJMoa1611977",
+  "pmid":28296618,
+  "consulta":"2026-12-20",
+  "localizacion":"Resumen, resultados de supervivencia global por estado MGMT y métodos del ensayo",
+  "total":562,
+  "evaluables":354,
+  "edad_minima":65,
+  "semanas_rt":3,
+  "p_interaccion":0.08,
+  "grupos":[
+    {"estado":"Metilado","n":165,"rt":7.7,"combinado":13.5,"hr_muerte":0.53,"ic95_hr":[0.38,0.73]},
+    {"estado":"No metilado","n":189,"rt":7.9,"combinado":10.0,"hr_muerte":0.75,"ic95_hr":[0.56,1.01]}
+  ]
+}

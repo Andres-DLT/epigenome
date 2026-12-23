@@ -1,0 +1,9 @@
+# Evidencia independiente de edad en sangre · Fase 8
+
+**cg17816908 de SFRP1** aparece en la tabla S1, página 72, fila TSS200 Island, con coeficiente +0,013 y p = 0,0000714. [Li y colaboradores](https://pmc.ncbi.nlm.nih.gov/articles/PMC5557932/) seleccionaron señales de Lothian con dirección concordante y p nominal menor de 0,05 tanto en gemelos daneses de corte transversal como en seguimiento longitudinal. El [suplemento](https://pmc-oa-opendata.s3.amazonaws.com/PMC5557932.1/41598_2017_8346_MOESM1_ESM.pdf) informa una sola estimación por posición. No permite reconstruir cada efecto danés por separado.
+
+La misma posición en el reanálisis de [GSE40279](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE40279) por [EWAS Catalog](https://www.ewascatalog.org/download/) tiene pendiente +0,0004 en escala beta por año, p = 0,000018, 656 muestras. El catálogo expresa la primera pendiente en escala M. No se promedian. Son conjuntos publicados diferentes. No se dispuso de identificadores para verificar solapamiento individual.
+
+**Alcance.** Una coincidencia de 23 en dos listas filtradas. Ambas p son inferiores a 0,05/23 en una comprobación retrospectiva. La coincidencia ya era conocida en fase 6. La novedad es el cotejo directo de la doble réplica publicada. No es validación prospectiva. Las otras 22, incluida cg10406295, carecen de par comparable en esos cortes. La hipótesis principal para sangre adulta sigue abierta. Una diferencia pancreática en otro estudio no demuestra asociación con cáncer ajustada por edad ni utilidad clínica.
+
+Desde LABORATORIO, ejecutar node EpiGenome/validacion8/extraer.mjs para consultar de nuevo el PDF con pypdf. SHA-256 f85f6c18d5c66ea65f685343297be3aef9929a65df34410fb1605f38778e65a8. Luego Edicion/.venv/Scripts/python.exe EpiGenome/validacion8/validar.py verifica el corte del catálogo y genera o coteja el CSV. Las ausencias quedan vacías.

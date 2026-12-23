@@ -1,0 +1,3 @@
+# Reproducción en la X1
+Desde LABORATORIO ejecutar `Edicion\.venv\Scripts\python.exe EpiGenome/atlas-local/generar.py` y después `Edicion\.venv\Scripts\python.exe Edicion/verificar-fase3.py`. El generador verifica la huella del corte y solo crea salidas nuevas o acepta las idénticas. Para otra revisión utilizar una carpeta de salida nueva. No hace peticiones externas. El CSV delimitado por punto y coma usa punto decimal. La columna de Shen vacía indica ausencia del gen de su lista de cinco, nunca un cero. Las comprobaciones automáticas no sustituyen el segundo cotejo humano de transcripción.
+Las fuentes y sus límites están en Informes/EpiGenome-Atlas.md. Los enlaces a PubMed solo se abren por decisión del lector.

@@ -1,0 +1,46 @@
+.intro{align-items:end}
+.tabs{margin:28px 0 20px}
+#results{display:grid;grid-template-columns:1.9fr 1fr;gap:20px;align-items:stretch}
+#results .panel{padding:28px}
+.chart{min-width:0}
+.top h2{font-size:22px}
+.modes{display:flex;border:1px solid var(--line);border-radius:10px;padding:3px}
+.modes button{padding:7px;display:grid;place-items:center;color:var(--soft);border-radius:7px}
+.modes [aria-pressed=true]{color:var(--a);background:var(--tint)}
+#unit{font-size:14px;margin:5px 0 24px}
+#plot{font-size:14px}
+.legend{display:flex;flex-wrap:wrap;align-items:center;gap:6px 18px;font-size:13px}
+.legend span{display:flex;align-items:center;gap:7px}
+.legend b{width:10px;height:10px;border-radius:3px;background:var(--a)}
+.legend span:first-child b,.fill.alt{background:#83a6c0}
+.labels{margin:26px 0 4px;display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;line-height:1.3}
+.labels strong{font-size:16px}
+.labels small{color:var(--soft);font-size:13px}
+.barline{height:36px;display:flex;align-items:center;gap:10px;font:var(--mon);font-size:14px}
+.bands{background:repeating-linear-gradient(to right,#d8e2ea 0px,#d8e2ea 1px,transparent 1px,transparent 25%);border-right:1px solid var(--line);margin:12px 29px 0 0}
+.fill{display:block;background:var(--a);border-radius:0 4px 4px 0;height:23px}
+.axis{display:flex;justify-content:space-between;margin:7px 22px 0 0;font:var(--mon);color:var(--soft)}
+aside{display:flex;flex-direction:column}
+#insight strong{font-size:28px;letter-spacing:-.04em;line-height:1.2}
+#insight p,.cite p,#methods p{margin-top:12px;font-size:14px}
+#insight{padding-bottom:22px}
+.cite{margin-top:auto;border-top:1px solid var(--line);padding-top:18px}
+.cite .overline{margin:0;color:var(--soft)}
+.cite p{margin:7px 0 0;font-size:13px}
+.cite svg{width:15px}
+.note{margin:23px 0}
+details.panel{padding:18px 25px;border-radius:12px}
+summary{cursor:pointer;font-weight:800}
+.scroll{max-width:100%;overflow:auto}th,td{font-size:13px;padding:10px 8px}
+td{font-variant-numeric:tabular-nums}
+.tissue{display:grid;grid-template-columns:155px 1fr 39px;align-items:center;gap:12px;text-align:left;padding:9px;width:100%;border-radius:8px;line-height:1.35;font-size:13px;font-weight:700}
+.tissue span{background:#e1e9ee;border-radius:6px}.tissue .fill{height:12px;border-radius:6px;background:#6a96aa}
+.tissue b{font:var(--mon);text-align:right;font-size:13px}
+.tissue:hover{background:var(--bg)}.tissue[aria-pressed=true]{color:#025049;background:var(--tint)}
+.tissue[aria-pressed=true] .fill{background:var(--a)}.tissue:focus-visible{outline-offset:0}
+#plot .tip{font-size:13px;margin-top:17px}
+@media(max-width:950px){#results{grid-template-columns:1.5fr 1fr;gap:15px}#results .panel{padding:21px}.top h2{font-size:19px}.tissue{grid-template-columns:130px 1fr 36px;gap:7px}}
+@media(max-width:770px){#results{grid-template-columns:1fr}.intro{align-items:center}#insight strong{font-size:24px}.tissue{grid-template-columns:128px 1fr 32px}}
+@media(max-width:540px){.intro{align-items:flex-start;gap:9px}.intro .btn{font-size:12px;padding:9px;gap:4px;flex-shrink:0}.intro .btn svg{width:14px}.tabs button svg{display:none}.intro h1{font-size:28px}.overline{font-size:10px}.modes button{padding:6px}.top{gap:7px}.bands{margin-right:21px}.barline{gap:5px;font-size:13px}.axis{margin-right:14px}.labels{margin-top:20px}#results .panel{padding:18px}.tissue{padding:8px 4px;font-size:12px;grid-template-columns:91px 1fr 30px}.tissue b{font-size:12px}.scroll td,.scroll th{padding:7px 4px;font-size:12px}}
+.barline .fill{flex-shrink:0}
+@media(max-width:540px){.bands{margin-right:32px}.axis{margin-right:25px}}

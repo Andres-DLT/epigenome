@@ -1,0 +1,5 @@
+# Fase 4 · Contraste transversal
+Pregunta exploratoria posterior a la búsqueda del 21 de diciembre de 2026. ¿Se observa metilación en otros cánceres y se asocia con la edad en la misma matriz biológica? Unidad de análisis por gen, órgano, muestra y fuente. Unir el colon de la fase 3 con estudios primarios humanos localizados en PubMed y PMC con SFRP1, TMEFF2, HPP1, methylation, age y gastric, esophageal o lung cancer. Selección dirigida sin pretensión de exhaustividad. No modificar el corte de 40 ni sumar participantes entre estudios.
+
+Etiquetar por separado la correlación positiva con edad cronológica, la asociación por intervalos, las pruebas no significativas y la ausencia de un contraste en el dato extraído. No inferir edad biológica, causalidad ni predicción individual. La reproducción exacta exigiría concordancia de región CpG, matriz, técnica y ajuste, además de población independiente. No combinar frecuencias de positividad, PMR y nivel de metilación. Validar ocho enlaces gen-órgano, filtros y fuentes.
+

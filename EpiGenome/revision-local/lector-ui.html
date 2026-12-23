@@ -1,0 +1,80 @@
+<section class="hero"><div class="tag">Lectura humana · Sin etiquetas previas</div><h1>¿Qué artículos merecen una lectura completa?</h1><p>Incluye trabajos que estudian la relación entre cáncer y envejecimiento biológico, epigenético o celular asociado a la edad. Considera también el riesgo, la supervivencia y el tratamiento oncológico.</p></section>
+<section><h2>Prepara tu lectura</h2><p>Usa un código distinto al de la otra persona. Puedes abrir cada resumen en PubMed o cargar el archivo local <b>Edicion/epi-ia/qa/records.json</b> de la X1.</p>
+<div class="actions"><select id="who" aria-label="Código de lector"><option value="A">Lector A</option><option value="B">Lector B</option></select><label class="pick">Cargar resúmenes<input id="raw" type="file" accept=".json"></label><label class="pick">Retomar lectura<input id="restore" type="file" accept=".json"></label><button id="save" class="primary">Guardar lectura</button></div>
+<p class="hint">La lectura queda en memoria. Guarda el JSON antes de salir. Para cambiar de lector abre otra copia en blanco.</p><div role="status" id="status" class="status"></div></section>
+<section><div class="row"><b id="progress"></b><a id="pmid" target="_blank" rel="noreferrer"></a></div><progress max="40" value="0" id="bar" aria-label="Artículos evaluados"></progress>
+<p id="position" class="tag"></p><h2 id="title" lang="en"></h2>
+<p id="abstract" tabindex="0" lang="en"></p>
+<p class="highlight">Excluye menciones de contexto, solo edad cronológica o riesgo especulativo sin evaluación. Incluye revisiones centradas en el vínculo. Si no basta el resumen, marca «Incierto».</p>
+<div class="actions"><select aria-label="Decisión" id="vote"><option value="">Decisión pendiente</option><option value="incluir">Incluir</option><option value="excluir">Excluir</option><option value="incierto">Incierto</option></select><select aria-label="Motivo" id="reason"></select></div>
+<p class="hint" id="line" role="status"></p>
+<div class="row"><button id="prev">← Anterior</button><button id="pending">Ir a pendiente</button><button class="primary" id="next">Siguiente →</button></div>
+</section>
+<script>
+let pos=0,src=null,answers={},dirty=false,draft=false;
+function msg(m,e=false){$('status').textContent=m;$('status').classList.toggle('error',e)}
+function arr(){return $('who').value==='A'?rows:rows.slice().reverse()}
+function item(){return arr()[pos]}
+function progress(){
+ const n=Object.keys(answers).length;
+ $('bar').value=n;$('progress').textContent=n+' de 40 evaluados';
+ $('pending').disabled=n===40;
+ $('who').disabled=!!n||draft;
+ $('save').disabled=!n||draft;
+ $('restore').disabled=!!n||draft;
+ $('line').textContent=draft?'Elige un motivo para registrar tu decisión.':n===40?'Lectura completa. Guarda el archivo para la comparación.':answers[item().id]?'Decisión registrada en memoria.':'Pendiente de evaluación.';
+}
+function reasons(){
+ const v=$('vote').value;
+ $('reason').replaceChildren(new Option('Elige el motivo',''));
+ for(const c of codes[v]||[])$('reason').add(new Option(c,c));
+ $('reason').disabled=!v;
+}
+function show(){
+ const r=item(),a=answers[r.id];
+ $('pmid').href=link(r.id).href;$('pmid').textContent='PMID '+r.id+' ↗';
+ $('position').textContent='Artículo '+(pos+1)+' de 40';
+ $('title').textContent=r.title;
+ $('abstract').textContent=src?src[r.id].abstract:'Consulta el resumen antes de decidir.';$('abstract').scrollTop=0;
+ $('prev').disabled=pos===0;$('next').disabled=pos===39;
+ $('vote').value=a?.decision||'';reasons();$('reason').value=a?.motivo||'';
+ progress();
+}
+function update(){
+ const id=item().id, entry={decision:$('vote').value,motivo:$('reason').value};
+ delete answers[id];draft=!!entry.decision&&!valid(entry);
+ if(valid(entry))answers[id]=entry;
+ dirty=true;progress();msg('');
+}
+function go(n){if(draft){$('reason').focus();return}pos=n;show();$('progress').scrollIntoView({block:'start'})}
+$('prev').onclick=()=>go(pos-1);$('next').onclick=()=>go(pos+1);
+$('pending').onclick=()=>go(arr().findIndex(r=>!answers[r.id]));
+$('who').onchange=()=>{pos=0;show()};
+$('vote').onchange=()=>{reasons();update()};$('reason').onchange=update;
+$('save').onclick=()=>{
+ const reader=$('who').value;
+ fileOut('EpiGenome-Lector-'+reader+'.json',JSON.stringify({version,fp,reader,answers},null,2),'application/json');
+ dirty=false;msg('Descarga solicitada. Comprueba el archivo antes de cerrar.');
+};
+$('raw').onchange=async e=>{
+ try{
+  const f=e.target.files[0];if(!f||f.size>1000000)throw Error();
+  const bytes=await f.arrayBuffer();
+  const hash=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',bytes)),x=>x.toString(16).padStart(2,'0')).join('');
+  if(hash!==fp)throw Error();
+  src=JSON.parse(new TextDecoder().decode(bytes));
+  $('abstract').textContent=src[item().id].abstract;msg('40 resúmenes cargados. Huella del lote verificada.');
+ }catch{msg('Este archivo no coincide con el lote o el navegador no permite verificar la huella. Puedes consultar PubMed.',true)}
+ finally{e.target.value=''}
+};
+$('restore').onchange=async e=>{
+ try{
+  const who=$('who').value,a=await readSession(e.target.files[0],who);
+  if($('who').value!==who||draft||Object.keys(answers).length)throw Error('Abre una copia en blanco para continuar.');
+  answers=a;pos=Math.max(0,arr().findIndex(r=>!answers[r.id]));dirty=false;show();msg('Sesión restaurada para el lector '+who+'.');
+ }catch(err){msg(err instanceof SyntaxError?'JSON no válido.':err.message,true)}
+ finally{e.target.value=''}
+};
+window.addEventListener('beforeunload',e=>{if(dirty){e.preventDefault();e.returnValue=''}});
+show();
+</script>

@@ -21,3 +21,8 @@ El árbol EpiGenome conserva el código científico y las interfaces de laborato
 
 El [kit de escritorio](Nodo-RTX5090-F13.zip) usa títulos de prueba del corte F13. Sigue las [instrucciones](IA_Local/nodo13/INICIO.md) y verifica la huella por un canal independiente. Las pruebas de referencia de CPU no prueban ejecución en GPU. No subir resultados privados al repositorio.
 
+## Licencia y autoría
+
+Creado por **Andres De La Torre F.** ([Andres-DLT](https://github.com/Andres-DLT)). Código e informes propios bajo [licencia MIT](LICENSE). Toda copia o trabajo derivado debe conservar el aviso de copyright con el nombre del autor.
+
+La licencia no cubre material de terceros. Los títulos y metadatos de Europe PMC y PubMed, y los datos de los estudios citados, mantienen las condiciones de sus fuentes. Los iconos Lucide conservan la licencia ISC.

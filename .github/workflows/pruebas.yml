@@ -1,0 +1,22 @@
+name: Pruebas
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  epigenome:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+      - name: Búsqueda pública
+        run: node --test "pruebas/*.test.mjs"
+      - name: Catálogo y datos transcritos
+        run: |
+          python3 fase16.py
+          python3 -m unittest discover -s EpiGenome -p 'test*.py'

@@ -67,6 +67,14 @@ test('ordena por relevancia y no solo por fecha', () => {
   assert.ok(ver('SFRP1 cáncer de colon').filas[0].gt.includes('SFRP1'));
 });
 
+test('los suplementos de congreso no encabezan el listado y siguen localizables', () => {
+  const suplementos = ['43209890', '43215852'], enOrden = q => ver(q).filas.map(r => r.id), todos = enOrden('');
+  assert.equal(todos.length, 10000);
+  assert.deepEqual(todos.slice(-2).sort(), suplementos);
+  for (const id of suplementos) assert.deepEqual(ids(id), [id]);
+  assert.ok(enOrden('abstract supplement').slice(0, PAGINA).includes('43215852'));
+});
+
 test('el artículo esperado aparece en la primera página', t => {
   const {consultas} = JSON.parse(leer('consultas.json'));
   let aciertos = 0, vacias = 0;

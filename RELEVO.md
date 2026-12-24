@@ -18,4 +18,4 @@ Pendiente probar con consultas de usuarios reales. Sigue pendiente revisar cohor
 
 Los suplementos 43209890 y 43215852 ya no encabezan el listado sin búsqueda. A igual relevancia van al final. Siguen en el catálogo y se encuentran por PMID o por título. Pasaron las 10 pruebas de búsqueda, fase16.py y las 5 pruebas de EpiGenome.
 
-Hay un borrador local de cohortes y criterios de inclusión para los 60 PMID de SFRP1 y TMEFF2, hecho con lectura asistida por IA. No está en el repositorio. Pendiente aprobar el criterio de inclusión y registrar la decisión humana de cada PMID antes de publicar resultados.
+Hay un borrador local de cohortes y criterios de inclusión para los 60 PMID de SFRP1 y TMEFF2, hecho con lectura asistida por IA. No está en el repositorio. Criterio de inclusión aprobado por el autor el 24 dic 2026. Se incluyen estudios que midan metilación del ADN de SFRP1 o TMEFF2 en muestras humanas de cáncer o lesión precursora, con N conocido. Se excluyen tejido sano y lesiones benignas. Pendiente registrar la decisión humana de cada PMID antes de publicar resultados.

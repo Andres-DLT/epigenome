@@ -245,6 +245,9 @@ function terminos(ix, consulta) {
   return out.filter(t => !vistos.has(t.etiqueta || t.palabra) && vistos.add(t.etiqueta || t.palabra));
 }
 
+// Recopilaciones de resúmenes de congreso, sin un estudio propio. A igual relevancia van al final.
+const esSuplemento = r => /^abstract supplement\b/i.test(r.t);
+
 /** Devuelve las filas ordenadas por relevancia y cómo se leyó la consulta. */
 export function buscar(ix, consulta, filtro = () => true) {
   const todos = terminos(ix, consulta), sinCoincidencia = todos.filter(t => !t.pesos.size).map(t => t.palabra);
@@ -263,6 +266,6 @@ export function buscar(ix, consulta, filtro = () => true) {
     if (mejor) { parcial = true; ids = [...cuenta].filter(([i, c]) => c === mejor && filtro(ix.filas[i])).map(x => x[0]); }
   }
   const nota = i => Math.round((puntos.get(i) || 0) * 1000);
-  ids.sort((a, b) => nota(b) - nota(a) || ix.filas[a].rev - ix.filas[b].rev || ix.filas[b].y - ix.filas[a].y || ix.filas[b].id - ix.filas[a].id);
+  ids.sort((a, b) => nota(b) - nota(a) || esSuplemento(ix.filas[a]) - esSuplemento(ix.filas[b]) || ix.filas[a].rev - ix.filas[b].rev || ix.filas[b].y - ix.filas[a].y || ix.filas[b].id - ix.filas[a].id);
   return {filas: ids.map(i => ix.filas[i]), terminos: utiles.map(({palabra, etiqueta, opcional, pesos}) => ({palabra, etiqueta, opcional: !!opcional, total: pesos.size})), sinCoincidencia, parcial};
 }

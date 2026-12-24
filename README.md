@@ -25,4 +25,4 @@ El [kit de escritorio](Nodo-RTX5090-F13.zip) usa títulos de prueba del corte F1
 
 Creado por **Andres De La Torre F.** ([Andres-DLT](https://github.com/Andres-DLT)). Código e informes propios bajo [licencia MIT](LICENSE). Toda copia o trabajo derivado debe conservar el aviso de copyright con el nombre del autor.
 
-La licencia no cubre material de terceros. Los títulos y metadatos de Europe PMC y PubMed, y los datos de los estudios citados, mantienen las condiciones de sus fuentes. Los iconos Lucide conservan la licencia ISC.
+La licencia no cubre material de terceros. Los títulos y metadatos de Europe PMC y PubMed, y los datos de los estudios citados, mantienen las condiciones de sus fuentes. Los iconos Lucide conservan la licencia ISC, y las tipografías Manrope e IBM Plex Mono, la SIL OFL 1.1.

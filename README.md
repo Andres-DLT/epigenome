@@ -1,6 +1,6 @@
 # EpiGenome · Fase 15
 
-[Abrir el copiloto](https://andres-dlt.github.io/epigenome/) · [Mapa de genes](https://andres-dlt.github.io/epigenome/mapa.html) · [Método](metodo.md) · [Catálogo CSV](catalogo.csv)
+[Abrir el copiloto](https://andres-dlt.github.io/epigenome/) · [Mapa de genes](https://andres-dlt.github.io/epigenome/mapa.html) · [Método](metodo.md) · [Catálogo CSV](catalogo.csv) · [Cohortes por PMID](cohortes.md)
 
 Exploración científica de 10.000 registros de Europe PMC con 22 genes y 536 relaciones bibliográficas. Prueba «SFRP1 cáncer edad» y selecciona «Colon y recto». Descarga la matriz para registrar cohortes, efectos e intervalos. Los filtros se basan en menciones y no acreditan causalidad ni validez clínica.
 

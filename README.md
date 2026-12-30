@@ -1,6 +1,6 @@
 # EpiGenome · Explorador de literatura sobre metilación y edad
 
-**[Explorar los estudios](https://andres-dlt.github.io/epigenome/)** · [Ficha en el portafolio](https://andres-dlt.github.io/?lang=es&q=epigenome)
+**[Explorar los estudios](https://andres-dlt.github.io/epigenome/)** · [Ficha en el portafolio](https://andres-dlt.github.io/?lang=es&q=epigenome) · [English guide](README.en.md)
 
 Busca un gen y abre una referencia por su PMID, el identificador del artículo en PubMed. El buscador filtra registros bibliográficos y conserva el enlace a la fuente para que puedas distinguir una mención en el título de un hallazgo respaldado por el estudio.
 

@@ -1,10 +1,12 @@
 # EpiGenome · Explorador de literatura sobre metilación y edad
 
-[Panel del portafolio](https://andres-dlt.github.io/?lang=es) · [Ver ficha de epigenome](https://andres-dlt.github.io/?lang=es&q=epigenome)
+**[Explorar los estudios](https://andres-dlt.github.io/epigenome/)** · [Ficha en el portafolio](https://andres-dlt.github.io/?lang=es&q=epigenome)
+
+Busca un gen y abre una referencia por su PMID, el identificador del artículo en PubMed. El buscador filtra registros bibliográficos y conserva el enlace a la fuente para que puedas distinguir una mención en el título de un hallazgo respaldado por el estudio.
 
 [Código](#guía-del-código) · [Inicio local](#ejecución) · [Verificar el catálogo](#verificar-el-catálogo) · [Desarrollo acumulado](#desarrollo-acumulado)
 
-[Abrir el copiloto](https://andres-dlt.github.io/epigenome/) · [Mapa de genes](https://andres-dlt.github.io/epigenome/mapa.html) · [Método](metodo.md) · [Catálogo CSV](catalogo.csv) · [Cohortes por PMID](cohortes.md)
+[Mapa de genes](https://andres-dlt.github.io/epigenome/mapa.html) · [Método](metodo.md) · [Catálogo CSV](catalogo.csv) · [Cohortes por PMID](cohortes.md)
 
 Exploración científica de 10.000 registros de Europe PMC con 22 genes y 536 relaciones bibliográficas. Prueba «SFRP1 cáncer edad» y selecciona «Colon y recto». Descarga la matriz para registrar cohortes, efectos e intervalos. Los filtros se basan en menciones y no acreditan causalidad ni validez clínica.
 

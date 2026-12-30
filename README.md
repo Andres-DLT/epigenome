@@ -1,6 +1,8 @@
-# EpiGenome · Fase 15
+# EpiGenome · Explorador de literatura sobre metilación y edad
 
 [Panel del portafolio](https://andres-dlt.github.io/?lang=es) · [Ver ficha de epigenome](https://andres-dlt.github.io/?lang=es&q=epigenome)
+
+[Código](#guía-del-código) · [Inicio local](#ejecución) · [Verificar el catálogo](#verificar-el-catálogo) · [Desarrollo acumulado](#desarrollo-acumulado)
 
 [Abrir el copiloto](https://andres-dlt.github.io/epigenome/) · [Mapa de genes](https://andres-dlt.github.io/epigenome/mapa.html) · [Método](metodo.md) · [Catálogo CSV](catalogo.csv) · [Cohortes por PMID](cohortes.md)
 
@@ -10,9 +12,25 @@ Exploración científica de 10.000 registros de Europe PMC con 22 genes y 536 re
 
 El buscador de [`busqueda.js`](busqueda.js) consulta el material bibliográfico del proyecto. Para auditar [`catalogo.csv`](catalogo.csv), ejecuta `python fase16.py` desde la raíz. El control de [`fase16.py`](fase16.py) exige 10 000 PMID numéricos únicos y cuenta menciones de SFRP1 y TMEFF2 en títulos. Esas menciones por sí solas no demuestran una asociación clínica.
 
+### Comprobación práctica
+
+Si dos búsquedas devuelven cifras distintas, comprueba primero los filtros y el campo consultado. El recuento de `fase16.py` se limita a títulos. Abre el PMID de un resultado para revisar su fuente antes de interpretarlo.
+
 ## Ejecución
 
 Desde esta carpeta ejecuta `python3 -m http.server 8080 --bind 127.0.0.1` y abre http://127.0.0.1:8080/. La web estática usa títulos, etiquetas y enlaces PMID. Los textos completos y resúmenes originales se consultan en las fuentes. El buscador público aplica reglas y no envía preguntas a modelos externos.
+
+## Verificar el catálogo
+
+Con Python 3 y Node.js 24, desde la raíz del repositorio, ejecuta los mismos controles que [GitHub Actions](.github/workflows/pruebas.yml).
+
+```sh
+python fase16.py
+python -m unittest discover -s EpiGenome -p "test*.py"
+node --test "pruebas/*.test.mjs"
+```
+
+El primer comando comprueba los identificadores del catálogo. Los demás revisan los módulos de Python y el buscador web. No necesitas Ollama para estos controles.
 
 ## Desarrollo acumulado
 
